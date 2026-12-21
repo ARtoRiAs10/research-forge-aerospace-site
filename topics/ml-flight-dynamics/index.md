@@ -2,12 +2,13 @@
 
 Learned surrogates, system identification and RL for aerospace dynamics.
 
-- [Autonomous Six-Degree-of-Freedom Spacecraft Docking Maneuvers via Reinforcement Learning](/research-forge-aerospace-site/papers/2008-03215/index.md) — score 0.065
-- [Why physics-informed neural networks smear shocks: an analysis of the $L^2$ residual loss](/research-forge-aerospace-site/papers/2612-29023/index.md) — score 0.269
-- [PEAR-Go: Learning to Use Robots Efficiently](/research-forge-aerospace-site/papers/2612-29072/index.md) — score 0.368
-- [Transfer Learning of a Neural Ship Hydrodynamics Surrogate across Vessel Families](/research-forge-aerospace-site/papers/2612-29083/index.md) — score 0.271
-- [MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models](/research-forge-aerospace-site/papers/2612-29267/index.md) — score 0.264
-- [Flow Policy Optimization with Steerable Editing](/research-forge-aerospace-site/papers/2612-29330/index.md) — score 0.279
-- [WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming](/research-forge-aerospace-site/papers/2612-29333/index.md) — score 0.303
-- [Verifying Invariance of ReLU Neural Network Control Systems via Constrained Zonotopes](/research-forge-aerospace-site/papers/2612-29361/index.md) — score 0.276
-- [Hybrid Analytic Differentiability for Physics Simulation](/research-forge-aerospace-site/papers/2612-29429/index.md) — score 0.288
+- [REPEAT: A Real-World Evaluation Platform for Extensive Autonomous Trials](/research-forge-aerospace-site/papers/2612-30665/index.md) — score 0.318
+- [Tracking advanced planetary systems (TAPAS) with HARPS-N IX. On the number of planets orbiting HD 102272](/research-forge-aerospace-site/papers/2612-30673/index.md) — score 0.271
+- [A Stochastic Approximation Method with Gradient Reuse and Optimal Convergence Rates](/research-forge-aerospace-site/papers/2612-30759/index.md) — score 0.287
+- [Probabilistic Reconstruction of Cosmic Fields from Galaxy Point-Cloud Data](/research-forge-aerospace-site/papers/2612-30936/index.md) — score 0.274
+- [Onboard 3D Spatial Reasoning for Safe and Interactive Language-Guided UAV Planning](/research-forge-aerospace-site/papers/2612-30970/index.md) — score 0.287
+- [Learning-Based Cost Functions for Improved Autonomous Navigation in Confined Terrains](/research-forge-aerospace-site/papers/2612-31010/index.md) — score 0.275
+- [Extended Period Motion Concept and Single Nonlinear Mode Theory: An overview](/research-forge-aerospace-site/papers/2612-31025/index.md) — score 0.295
+- [The R-Matrix Method: Future Applications for Laboratory and Astrophysical Plasma Sources](/research-forge-aerospace-site/papers/2612-31044/index.md) — score 0.304
+- [A Multi-Compartment Pickup and Delivery Problem: Parallel and Reinforcement Learning-Guided ALNS Approach](/research-forge-aerospace-site/papers/2612-31324/index.md) — score 0.290
+- [Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis](/research-forge-aerospace-site/papers/2612-31359/index.md) — score 0.273

@@ -2,15 +2,15 @@
 
 > Aerospace research: aerodynamics and CFD, guidance/navigation/control, orbital mechanics, structures and composites, UAV autonomy, space systems, hypersonics, aeroacoustics, and machine learning for flight dynamics.
 
-Week: 2026-W52 · Papers: 54 · Prototypes: 5 · Topics: 9
+Week: 2026-W52 · Papers: 68 · Prototypes: 2 · Topics: 9
 
 ## Top picks
 
-- [1. ForceLab: A Benchmark for Exploring Force Integration in Contact-Rich Manipulation](/research-forge-aerospace-site/papers/2612-28978/index.md) — score 0.390
-- [2. TETHER: Causal Plug-and-Play Refinement for Frozen Surgical Stereo Estimators](/research-forge-aerospace-site/papers/2612-29012/index.md) — score 0.390
-- [3. DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising](/research-forge-aerospace-site/papers/2612-29037/index.md) — score 0.378
-- [4. PEAR-Go: Learning to Use Robots Efficiently](/research-forge-aerospace-site/papers/2612-29072/index.md) — score 0.368
-- [5. Life in Higher Dimensions](/research-forge-aerospace-site/papers/2612-29177/index.md) — score 0.366
+- [1. AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation](/research-forge-aerospace-site/papers/2612-30655/index.md) — score 0.401
+- [2. Latent-Space Action Optimization under Implicit Constraints for Robotic Manipulation](/research-forge-aerospace-site/papers/2612-30861/index.md) — score 0.375
+- [3. Walking and Running on Yielding and Fluidizing Ground](/research-forge-aerospace-site/papers/2612-31180/index.md) — score 0.360
+- [4. WFR-FM Revisited: Incorporating Pure Birth and Death Trajectories of Single Cells](/research-forge-aerospace-site/papers/2612-31067/index.md) — score 0.324
+- [5. Beam-weighted mirror surface representation using Hermite-Gauss functions: an alternative to Zernike polynomials](/research-forge-aerospace-site/papers/2612-30671/index.md) — score 0.319
 
 ## Pages
 

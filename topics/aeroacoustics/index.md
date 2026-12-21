@@ -2,7 +2,8 @@
 
 Noise generation and propagation from aerodynamic flows and rotors.
 
-- [DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising](/research-forge-aerospace-site/papers/2612-29037/index.md) — score 0.378
-- [The Geometry of Turbulence](/research-forge-aerospace-site/papers/2612-29079/index.md) — score 0.325
-- [MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models](/research-forge-aerospace-site/papers/2612-29267/index.md) — score 0.264
-- [Acoustic focusing of millimetre-scale particles at finite Reynolds number](/research-forge-aerospace-site/papers/2612-29335/index.md) — score 0.269
+- [DS-GRPO: Noise-Space Adaptation of Diffusion Policies with Action-Space Verification](/research-forge-aerospace-site/papers/2612-30695/index.md) — score 0.270
+- [A Kyle-Back mean-field model with a large population of insiders](/research-forge-aerospace-site/papers/2612-30973/index.md) — score 0.274
+- [Robust neural inference for gravitational waves through test-time adaptation](/research-forge-aerospace-site/papers/2612-31042/index.md) — score 0.279
+- [MockKATs: Comparing mock MeerKAT HI-21cm samples to MIGHTEE-HI galaxies](/research-forge-aerospace-site/papers/2612-31050/index.md) — score 0.273
+- [GFC: Geometry-First Corruption for Generative Imitation Learning](/research-forge-aerospace-site/papers/2612-31145/index.md) — score 0.285

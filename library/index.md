@@ -2,7 +2,9 @@
 
 ## Datasets mentioned
 
-- MATH (1 papers)
+- MATH (4 papers)
+- GLUE (1 papers)
+- PhysicalAI-AV (1 papers)
 
 ## Tool stack
 

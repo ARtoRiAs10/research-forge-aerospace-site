@@ -2,16 +2,17 @@
 
 Unmanned aerial vehicles, planning, perception and multi-agent autonomy.
 
-- [Autonomous Six-Degree-of-Freedom Spacecraft Docking Maneuvers via Reinforcement Learning](/research-forge-aerospace-site/papers/2008-03215/index.md) — score 0.065
-- [Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction](/research-forge-aerospace-site/papers/2612-28983/index.md) — score 0.284
-- [TETHER: Causal Plug-and-Play Refinement for Frozen Surgical Stereo Estimators](/research-forge-aerospace-site/papers/2612-29012/index.md) — score 0.390
-- [Some Robots Downstairs: Do robots have a place in Sterile Processing?](/research-forge-aerospace-site/papers/2612-29047/index.md) — score 0.284
-- [PEAR-Go: Learning to Use Robots Efficiently](/research-forge-aerospace-site/papers/2612-29072/index.md) — score 0.368
-- [EMCoP: Efficient Multi-Task Cooperative Perception](/research-forge-aerospace-site/papers/2612-29142/index.md) — score 0.298
-- [Closed-Loop Post-Training of Flow-Matching Policies for Autonomous Driving](/research-forge-aerospace-site/papers/2612-29249/index.md) — score 0.275
-- [Imitative Autonomous Play for Robotic World Model Data Collection](/research-forge-aerospace-site/papers/2612-29261/index.md) — score 0.267
-- [MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models](/research-forge-aerospace-site/papers/2612-29267/index.md) — score 0.264
-- [DexLoop: A Scalable, Generalizable, Asynchronous Learning System for Real-World Robot Post-Training](/research-forge-aerospace-site/papers/2612-29272/index.md) — score 0.269
-- [Flow Policy Optimization with Steerable Editing](/research-forge-aerospace-site/papers/2612-29330/index.md) — score 0.279
-- [DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies](/research-forge-aerospace-site/papers/2612-29367/index.md) — score 0.277
-- [MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning](/research-forge-aerospace-site/papers/2612-29441/index.md) — score 0.256
+- [AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation](/research-forge-aerospace-site/papers/2612-30655/index.md) — score 0.401
+- [REPEAT: A Real-World Evaluation Platform for Extensive Autonomous Trials](/research-forge-aerospace-site/papers/2612-30665/index.md) — score 0.318
+- [Do World-Action Models Need Dense World Context? Progressive Sparse Forcing for Action DiTs](/research-forge-aerospace-site/papers/2612-30683/index.md) — score 0.303
+- [ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing](/research-forge-aerospace-site/papers/2612-30834/index.md) — score 0.280
+- [A mazing swarm transports a payload to target using embodied and decentralized interactions](/research-forge-aerospace-site/papers/2612-30835/index.md) — score 0.268
+- [PIONEER: Panoramic Imagined Occupancy-guided Active Mapping for Efficient Aerial Exploration](/research-forge-aerospace-site/papers/2612-30857/index.md) — score 0.286
+- [Onboard 3D Spatial Reasoning for Safe and Interactive Language-Guided UAV Planning](/research-forge-aerospace-site/papers/2612-30970/index.md) — score 0.287
+- [Learning-Based Cost Functions for Improved Autonomous Navigation in Confined Terrains](/research-forge-aerospace-site/papers/2612-31010/index.md) — score 0.275
+- [From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation](/research-forge-aerospace-site/papers/2612-31068/index.md) — score 0.288
+- [Refusal Does Not Reliably Generalize When Models Are Embodied](/research-forge-aerospace-site/papers/2612-31228/index.md) — score 0.269
+- [Bifurcation & Stability of Wave Trains in Dispersion Generalized Ostrovsky Equations](/research-forge-aerospace-site/papers/2612-31281/index.md) — score 0.267
+- [A Multi-Compartment Pickup and Delivery Problem: Parallel and Reinforcement Learning-Guided ALNS Approach](/research-forge-aerospace-site/papers/2612-31324/index.md) — score 0.290
+- [AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning](/research-forge-aerospace-site/papers/2612-31345/index.md) — score 0.275
+- [Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis](/research-forge-aerospace-site/papers/2612-31359/index.md) — score 0.273

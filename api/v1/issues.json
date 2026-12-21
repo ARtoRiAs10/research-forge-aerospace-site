@@ -6,120 +6,125 @@
       "title": "Weekly Letter — 2026-W52",
       "date": "2026-12-21",
       "paper_ids": [
-        "2612.28978",
-        "2612.29012",
-        "2612.29037",
-        "2612.29072",
-        "2612.29177",
-        "2612.29342",
-        "2612.29079",
-        "2612.29333",
-        "2612.29142",
-        "2612.29429",
-        "2612.28983",
-        "2612.29047",
-        "2612.29337",
-        "2612.29330",
-        "2612.29392",
-        "2612.29112",
-        "2612.28951",
-        "2612.29367",
-        "2612.29106",
-        "2612.29230",
-        "2612.29361",
-        "2612.29055",
-        "2612.29249",
-        "2612.29101",
-        "2612.28995",
-        "2612.29351",
-        "2612.29375",
-        "2612.29049",
-        "2612.29296",
-        "2612.29083",
-        "2612.29023",
-        "2612.29272",
-        "2612.29335",
-        "2612.29277",
-        "2612.29099",
-        "2612.29261",
-        "2612.28994",
-        "2612.29294",
-        "2612.29411",
-        "2612.29267",
-        "2612.29191",
-        "2612.29310",
-        "2612.29206",
-        "2612.29109",
-        "2612.29163",
-        "2612.29158",
-        "2612.29141",
-        "2612.29441",
-        "2612.28982",
-        "2612.29036",
-        "2501.17018",
-        "2008.03215",
-        "2101.08160",
-        "1508.02243"
+        "2612.30655",
+        "2612.30861",
+        "2612.31180",
+        "2612.31067",
+        "2612.30671",
+        "2612.30920",
+        "2612.30665",
+        "2612.30996",
+        "2612.31044",
+        "2612.30683",
+        "2612.31196",
+        "2612.31025",
+        "2612.31070",
+        "2612.31324",
+        "2612.30883",
+        "2612.31068",
+        "2612.30970",
+        "2612.30759",
+        "2612.30857",
+        "2612.31136",
+        "2612.31145",
+        "2612.31259",
+        "2612.30815",
+        "2612.30880",
+        "2612.30728",
+        "2612.31099",
+        "2612.30834",
+        "2612.31165",
+        "2612.31059",
+        "2612.31042",
+        "2612.31137",
+        "2612.31235",
+        "2612.30703",
+        "2612.31008",
+        "2612.31181",
+        "2612.31010",
+        "2612.31345",
+        "2612.30806",
+        "2612.31283",
+        "2612.30936",
+        "2612.30973",
+        "2612.31359",
+        "2612.31050",
+        "2612.30667",
+        "2612.30865",
+        "2612.30900",
+        "2612.30640",
+        "2612.30673",
+        "2612.30695",
+        "2612.31039",
+        "2612.30686",
+        "2612.31228",
+        "2612.30837",
+        "2612.30835",
+        "2612.30666",
+        "2612.30814",
+        "2612.31281",
+        "2612.30877",
+        "2612.30832",
+        "2612.30932"
       ],
       "top_picks": [
         {
-          "paper_id": "2612.28978",
+          "paper_id": "2612.30655",
           "rank": 1,
-          "title": "ForceLab: A Benchmark for Exploring Force Integration in Contact-Rich Manipulation",
-          "score": 0.390143,
+          "title": "AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation",
+          "score": 0.400861,
           "topics": [
-            "guidance-navigation-control"
-          ],
-          "one_line": "With a fixed architecture, multi-step force inputs boost eight-task mean success by 11.50 percentage points (pp) over a single step."
-        },
-        {
-          "paper_id": "2612.29012",
-          "rank": 2,
-          "title": "TETHER: Causal Plug-and-Play Refinement for Frozen Surgical Stereo Estimators",
-          "score": 0.39006,
-          "topics": [
-            "guidance-navigation-control",
             "uav-autonomy",
+            "guidance-navigation-control",
             "aerodynamics-cfd"
           ],
-          "one_line": "We present TETHER, a 154,874-parameter causal plug-and-play refiner that uses only a frozen estimator's disparity and shared motion evidence to predict a per-pixel mixing weight that bounds the refine"
+          "one_line": "We relate the choice of descent site to the final hover position and analyze 1,750 decisions to distinguish tracking errors from missed approaches and incorrect stops."
         },
         {
-          "paper_id": "2612.29037",
-          "rank": 3,
-          "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
-          "score": 0.378011,
+          "paper_id": "2612.30861",
+          "rank": 2,
+          "title": "Latent-Space Action Optimization under Implicit Constraints for Robotic Manipulation",
+          "score": 0.374864,
           "topics": [
-            "aerodynamics-cfd",
-            "guidance-navigation-control",
-            "aeroacoustics"
+            "aerodynamics-cfd"
           ],
-          "one_line": "Can direct prediction reduce computation while preserving control performance?"
+          "one_line": "Experiments on the real-world and contact-rich block assembly task demonstrate that the learned decoder preserves constraints' feasibility at high rates of about more than 97% across all phases."
+        },
+        {
+          "paper_id": "2612.31180",
+          "rank": 3,
+          "title": "Walking and Running on Yielding and Fluidizing Ground",
+          "score": 0.359998,
+          "topics": [
+            "guidance-navigation-control",
+            "aerodynamics-cfd"
+          ],
+          "one_line": "We study the detailed locomotor mechanics of a small, lightweight robot (DynaRoACH, 10 cm, 25 g) which can move on a granular substrate of closely packed 3 mm diameter glass particles at speeds up to "
         }
       ],
       "rising_topics": [
         {
-          "topic": "aerodynamics-cfd",
-          "count": 40
+          "topic": "guidance-navigation-control",
+          "count": 39
         },
         {
-          "topic": "guidance-navigation-control",
+          "topic": "aerodynamics-cfd",
           "count": 38
         },
         {
           "topic": "uav-autonomy",
-          "count": 13
+          "count": 14
         },
         {
           "topic": "ml-flight-dynamics",
-          "count": 9
+          "count": 10
         },
         {
-          "topic": "orbital-mechanics",
-          "count": 7
+          "topic": "structures-composites",
+          "count": 9
         }
       ],
-      "text": "Weekly Letter 2026-W52: 54 papers ranked. Top picks: #1 ForceLab: A Benchmark for Exploring Force Integration in Contact-Rich Manipulation; #2 TETHER: Causal Plug-and-Play Refinement for Frozen Surgical Stereo Estimators; #3 DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising. Active topics: aerodynamics-cfd (40), guidance-navigation-control (38), uav-autonomy (13), ml-flight-dynamics (9), orbital-mechanics (7).",
+      "text": "Weekly Letter 2026-W52: 60 papers ranked. Top picks: #1 AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation; #2 Latent-Space Action Optimization under Implicit Constraints for Robotic Manipulation; #3 Walking and Running on Yielding and Fluidizing Ground. Active topics: guidance-navigation-control (39), aerodynamics-cfd (38), uav-autonomy (14), ml-flight-dynamics (10), structures-composites (9).",
       "issue_number": 1
     }
   ]

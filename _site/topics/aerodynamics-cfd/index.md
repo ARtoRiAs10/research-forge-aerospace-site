@@ -1,0 +1,42 @@
+# Aerodynamics & CFD
+
+Fluid dynamics, CFD methods, airfoils, wings and flow control.
+
+- [AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation](/research-forge-aerospace-site/papers/2612-30655/index.md) — score 0.401
+- [REPEAT: A Real-World Evaluation Platform for Extensive Autonomous Trials](/research-forge-aerospace-site/papers/2612-30665/index.md) — score 0.318
+- [High-resolution latitude survey of cosmic ray intensity and cross-calibration of PolarquEEEst detectors aboard the Amerigo Vespucci training ship](/research-forge-aerospace-site/papers/2612-30666/index.md) — score 0.267
+- [GaiaXPy: a Python package for Gaia XP spectra](/research-forge-aerospace-site/papers/2612-30667/index.md) — score 0.273
+- [Beam-weighted mirror surface representation using Hermite-Gauss functions: an alternative to Zernike polynomials](/research-forge-aerospace-site/papers/2612-30671/index.md) — score 0.319
+- [Tracking advanced planetary systems (TAPAS) with HARPS-N IX. On the number of planets orbiting HD 102272](/research-forge-aerospace-site/papers/2612-30673/index.md) — score 0.271
+- [Do World-Action Models Need Dense World Context? Progressive Sparse Forcing for Action DiTs](/research-forge-aerospace-site/papers/2612-30683/index.md) — score 0.303
+- [Flow-GRO: A Conditioned-Source Action Head for Flow-Matching Vision-Language-Action Models](/research-forge-aerospace-site/papers/2612-30686/index.md) — score 0.269
+- [DS-GRPO: Noise-Space Adaptation of Diffusion Policies with Action-Space Verification](/research-forge-aerospace-site/papers/2612-30695/index.md) — score 0.270
+- [MiND-SLAM: A Microcontroller-deployable Neural Dense SLAM](/research-forge-aerospace-site/papers/2612-30703/index.md) — score 0.278
+- [Building AI Agents for Nonstationary Environments in Finance and Beyond](/research-forge-aerospace-site/papers/2612-30728/index.md) — score 0.281
+- [Equipment-Aware Whole-Body Learning for Humanoid Maneuvering of Nonholonomic Wheeled Equipment](/research-forge-aerospace-site/papers/2612-30814/index.md) — score 0.267
+- [A memory-efficient general variable neighborhood search for the fair max--min diversity problem](/research-forge-aerospace-site/papers/2612-30815/index.md) — score 0.282
+- [Res-JEPA: Residual Prediction for Latent World Modeling](/research-forge-aerospace-site/papers/2612-30832/index.md) — score 0.264
+- [A mazing swarm transports a payload to target using embodied and decentralized interactions](/research-forge-aerospace-site/papers/2612-30835/index.md) — score 0.268
+- [SlotFlow-Max: Amortizing Source Discovery in the LISA Global Fit](/research-forge-aerospace-site/papers/2612-30837/index.md) — score 0.269
+- [Latent-Space Action Optimization under Implicit Constraints for Robotic Manipulation](/research-forge-aerospace-site/papers/2612-30861/index.md) — score 0.375
+- [Force-Aware Keypoint Policies: Visuo-Tactile Generalization for Tool-Use](/research-forge-aerospace-site/papers/2612-30865/index.md) — score 0.272
+- [A laboratory study of the depth-resolved wave-induced mean flow in a rotating frame](/research-forge-aerospace-site/papers/2612-30877/index.md) — score 0.266
+- [MAGI v1.0: Fast multi-stage Monte Carlo particle simulations via a conditional variational autoencoder](/research-forge-aerospace-site/papers/2612-30880/index.md) — score 0.281
+- [Positive bases of size $2n-1$ with maximal cosine measure](/research-forge-aerospace-site/papers/2612-30920/index.md) — score 0.318
+- [Probabilistic Reconstruction of Cosmic Fields from Galaxy Point-Cloud Data](/research-forge-aerospace-site/papers/2612-30936/index.md) — score 0.274
+- [A Kyle-Back mean-field model with a large population of insiders](/research-forge-aerospace-site/papers/2612-30973/index.md) — score 0.274
+- [Extended Period Motion Concept and Single Nonlinear Mode Theory: An overview](/research-forge-aerospace-site/papers/2612-31025/index.md) — score 0.295
+- [A Residential Heat-Pump Virtual Power Plant: Scalable Flexibility Aggregation and Dispatch for Wholesale Markets](/research-forge-aerospace-site/papers/2612-31039/index.md) — score 0.270
+- [MockKATs: Comparing mock MeerKAT HI-21cm samples to MIGHTEE-HI galaxies](/research-forge-aerospace-site/papers/2612-31050/index.md) — score 0.273
+- [WFR-FM Revisited: Incorporating Pure Birth and Death Trajectories of Single Cells](/research-forge-aerospace-site/papers/2612-31067/index.md) — score 0.324
+- [From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation](/research-forge-aerospace-site/papers/2612-31068/index.md) — score 0.288
+- [KPG193-cem: A Synthetic Korean Power Grid Test System for Capacity Expansion Modeling](/research-forge-aerospace-site/papers/2612-31099/index.md) — score 0.280
+- [Scaling N-1 Topology Control by Area Decomposition with a Bounded Interaction](/research-forge-aerospace-site/papers/2612-31137/index.md) — score 0.279
+- [GFC: Geometry-First Corruption for Generative Imitation Learning](/research-forge-aerospace-site/papers/2612-31145/index.md) — score 0.285
+- [Walking and Running on Yielding and Fluidizing Ground](/research-forge-aerospace-site/papers/2612-31180/index.md) — score 0.360
+- [Scheduling Independent Tasks on a Platform only Supplied by Solar Panels and a Battery](/research-forge-aerospace-site/papers/2612-31181/index.md) — score 0.275
+- [An analytic model of the vortex coronagraph](/research-forge-aerospace-site/papers/2612-31235/index.md) — score 0.278
+- [Mirror-Prox for Episodic Mean-Field Games: Linear and Last-Iterate Convergence](/research-forge-aerospace-site/papers/2612-31259/index.md) — score 0.283
+- [A Multi-Compartment Pickup and Delivery Problem: Parallel and Reinforcement Learning-Guided ALNS Approach](/research-forge-aerospace-site/papers/2612-31324/index.md) — score 0.290
+- [AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning](/research-forge-aerospace-site/papers/2612-31345/index.md) — score 0.275
+- [Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis](/research-forge-aerospace-site/papers/2612-31359/index.md) — score 0.273
