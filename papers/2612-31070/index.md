@@ -4,7 +4,7 @@
 - Authors: John R. Kitchin, Johannes P. Dürholt, Richard Pattison, David E. Bernal Neira, Germán Heim, Frederik Geth, Devin Griffith
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #13 · Score: 0.2912
+- Rank: #30 · Score: 0.2876
 - Topics: Structures & Composites
 
 ## Abstract

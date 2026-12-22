@@ -4,7 +4,7 @@
 - Authors: Yi Wang, Ko Ayusawa, Gentiane Venture, Eiichi Yoshida
 - Published: 2026-12-18 · Venue: 2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Pittsburgh, PA, USA, 2026, pp. 4033-4040
 - Citations: 0 (0 influential)
-- Rank: #2 · Score: 0.3749
+- Rank: #3 · Score: 0.3712
 - Topics: Aerodynamics & CFD
 
 ## Abstract

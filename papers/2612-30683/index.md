@@ -4,7 +4,7 @@
 - Authors: Hua Hu, Zikang Zhou, Chengtai Cao, Peiliang Li, Xiaozhi Chen, Jianping Wang
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #10 · Score: 0.3030
+- Rank: #17 · Score: 0.2994
 - Topics: Aerodynamics & CFD, UAV & Autonomy, Guidance, Navigation & Control
 
 ## Abstract

@@ -4,7 +4,7 @@
 - Authors: Mikele Gajda, Bissan Ghaddar, Olivier Gallay
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #14 · Score: 0.2901
+- Rank: #34 · Score: 0.2864
 - Topics: UAV & Autonomy, ML for Flight Dynamics, Guidance, Navigation & Control, Aerodynamics & CFD
 
 ## Abstract

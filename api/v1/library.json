@@ -4,14 +4,26 @@
     "datasets": [
       {
         "name": "MATH",
-        "count": 4
+        "count": 6
       },
       {
         "name": "GLUE",
         "count": 1
       },
       {
+        "name": "ImageNet",
+        "count": 1
+      },
+      {
         "name": "PhysicalAI-AV",
+        "count": 1
+      },
+      {
+        "name": "TRTM",
+        "count": 1
+      },
+      {
+        "name": "This",
         "count": 1
       }
     ],

@@ -4,7 +4,7 @@
 - Authors: Chenxin Ma, Xin Liu, Hao Jing, Zhihao Zhang, Zeyu Zhang, Ziyuan Jiao
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #16 · Score: 0.2879
+- Rank: #40 · Score: 0.2843
 - Topics: Guidance, Navigation & Control, Aerodynamics & CFD, UAV & Autonomy
 
 ## Abstract

@@ -4,7 +4,7 @@
 - Authors: F. A. Feldmann, A. Bianchi, A. Soflau, A. Freise, A. C. Green
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #5 · Score: 0.3194
+- Rank: #9 · Score: 0.3158
 - Topics: Guidance, Navigation & Control, Aerodynamics & CFD
 
 ## Abstract

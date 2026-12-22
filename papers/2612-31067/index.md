@@ -4,7 +4,7 @@
 - Authors: Sui Wang, Peijie Zhou, Tiejun Li
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #4 · Score: 0.3239
+- Rank: #8 · Score: 0.3203
 - Topics: Aerodynamics & CFD, Guidance, Navigation & Control
 
 ## Abstract

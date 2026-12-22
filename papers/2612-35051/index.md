@@ -1,0 +1,38 @@
+# Preparing for Humanoid Robot Integration in Construction Sites: Autonomy, Operational Integration, and Safety Management
+
+- Paper: [2612.35051](https://arxiv.org/abs/2612.35051v1)
+- Authors: Sihoo Yoon, Kanghyeok Yang, Changbum Ryan Ahn, Namgyun Kim
+- Published: 2026-12-21 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #25 · Score: 0.2902
+- Topics: Aerodynamics & CFD, UAV & Autonomy, Guidance, Navigation & Control, Structures & Composites
+
+## Abstract
+
+Rapid advances in physical AI and humanoid robotics are opening new possibilities for construction automation. Their integration into construction sites raises fundamental questions about industry preparedness. While previous studies have examined construction robot adoption and technical capabilities, limited evidence is available on how expectations regarding humanoid robots translate into site management arrangements. To this end, this study examined construction practitioner perspectives on humanoid robot autonomy, operational integration, and safety management. Six critical management dimensions were identified through a two-round expert review. Survey responses from 56 experienced construction practitioners were examined using descriptive, cross-tabulation, and exploratory subgroup analyses. The findings revealed that practitioners valued task flexibility while favoring clearly defined boundaries on autonomous decision-making. Practitioners distinguished stakeholder responsibilities for task assignment, coordination, emergency intervention, and restart authorization. They also emphasized workforce training, supporting infrastructure, and work-planning adjustments while generally favoring robots that adapt to existing construction processes. These findings were synthesized into six integrated management principles and a conceptual framework, whose application was illustrated through a hypothetical material handling and on-site transportation scenario. This study provides practitioner-based insights into how the construction industry and its jobsites need to evolve, what capabilities humanoid robots should possess, and how their autonomy, authority, and operations should be governed. The proposed framework integrates these considerations into task-specific operating arrangements to support the effective and safe integration of humanoid robots into construction practice.
+
+## Summary (pipeline, original wording)
+
+- **Problem:** Rapid advances in physical AI and humanoid robotics are opening new possibilities for construction automation.
+- **Method:** Their integration into construction sites raises fundamental questions about industry preparedness.
+- **Key result:** Survey responses from 56 experienced construction practitioners were examined using descriptive, cross-tabulation, and exploratory subgroup analyses.
+- **Claimed novelty:** Rapid advances in physical AI and humanoid robotics are opening new possibilities for construction automation.
+- **Confidence:** 0.95
+- **Unsupported claims flagged:** none
+- **Assumptions:** Not explicitly stated in the abstract.
+- **Limitations:** Not explicitly stated in the abstract.
+- **Datasets:** none
+- **Equations (LaTeX):** none
+- **Source:** https://arxiv.org/abs/2612.35051v1
+- **Key numbers:**
+  - 56 reported value — Survey responses from 56 experienced construction practitioners were examined using descriptive, cross-tabulation, and exploratory subgroup analyses. (source: https://arxiv.org/abs/2612.35051v1)
+
+## Buildability
+
+- Method family: None
+- Reproducibility difficulty: 4/5 — baseline: method requires re-implementation from the abstract; +1: no code link found
+- Application potential: 3/5 — baseline: potential for adaptation is plausible but unverified; +1: practical cues: application
+- Compute: CPU-sufficient prototype; original compute not fully specified in the abstract.
+- Algorithm steps: Rapid advances in physical AI and humanoid robotics are opening new possibilities for construction automation.; Their integration into construction sites raises fundamental questions about industry preparedness.; While previous studies have examined construction robot adoption and technical capabilities, limited evidence is available on how expectations regarding humanoid robots translate into site management arrangements.
+- Inputs: paper abstract and metadata
+- Outputs: measured properties / benchmark results; REPRODUCTION_REPORT.md

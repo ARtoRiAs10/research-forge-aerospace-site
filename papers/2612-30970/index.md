@@ -4,7 +4,7 @@
 - Authors: Rongqian Chen, Beomyeol Yu, Jingshuo Li, Ruijie Li, Zeyu Fang, Yiwen Liang, Chuchu Chen, Weidong Cao, Taeyoung Lee, Mahdi Imani, Tian Lan
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #17 · Score: 0.2873
+- Rank: #42 · Score: 0.2836
 - Topics: UAV & Autonomy, ML for Flight Dynamics
 
 ## Abstract

@@ -4,7 +4,7 @@
 - Authors: Johannes Hechtl, William Hebberd, Cesar Maximiliano Colmonero Martinez, Momen Khalil, Philine Meister, Philipp Schmitt, Ioannis Havoutis, Wolfram Burgard
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #7 · Score: 0.3178
+- Rank: #11 · Score: 0.3142
 - Topics: UAV & Autonomy, ML for Flight Dynamics, Aerodynamics & CFD, Structures & Composites
 
 ## Abstract

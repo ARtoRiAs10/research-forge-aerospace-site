@@ -4,7 +4,7 @@
 - Authors: Avirup Das, Jaeyoung Lee, Samuel Kaski
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #20 · Score: 0.2856
+- Rank: #49 · Score: 0.2820
 - Topics: Guidance, Navigation & Control, Structures & Composites
 
 ## Abstract

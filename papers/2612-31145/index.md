@@ -4,7 +4,7 @@
 - Authors: Sheng Liu, Yanhao Huang, Heng Zhang, Fan Ye, Arash Ajoudani, Ding Zhao, Xiaocong Li
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #21 · Score: 0.2853
+- Rank: #51 · Score: 0.2817
 - Topics: Aerodynamics & CFD, Aeroacoustics, Orbital Mechanics, Guidance, Navigation & Control
 
 ## Abstract
