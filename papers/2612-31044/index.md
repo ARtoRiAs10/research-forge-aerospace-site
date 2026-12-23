@@ -4,7 +4,7 @@
 - Authors: Anil K. Pradhan, Sultana N. Nahar, Man Mohan, Alok Kumar Singh Jha, Zher Samak, Rahla Naghma, Narendra Singh, Arun Goyal, Falta Yadav, Narendra Kumar, Mayank Dimri, Dishu Dawra, Divya Chari, Alain Ward, Raiden Sipes, Vidit Bhandari, Mingyi Xu
 - Published: 2026-12-18 · Venue: Atoms, 2026, 14, 93
 - Citations: 0 (0 influential)
-- Rank: #16 · Score: 0.3005
+- Rank: #30 · Score: 0.2969
 - Topics: Guidance, Navigation & Control, ML for Flight Dynamics, Hypersonics
 
 ## Abstract

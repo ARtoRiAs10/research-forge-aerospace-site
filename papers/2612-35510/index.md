@@ -4,7 +4,7 @@
 - Authors: Anxing Xiao, David Hsu
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #23 · Score: 0.2918
+- Rank: #49 · Score: 0.2880
 - Topics: Guidance, Navigation & Control
 
 ## Abstract

@@ -4,7 +4,7 @@
 - Authors: Malte Krack, Tobias Weidemann, Johann Gross
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #24 · Score: 0.2910
+- Rank: #52 · Score: 0.2874
 - Topics: ML for Flight Dynamics, Aerodynamics & CFD
 
 ## Abstract

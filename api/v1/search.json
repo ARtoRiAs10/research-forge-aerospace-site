@@ -11,7 +11,65 @@
         "aerodynamics-cfd"
       ],
       "abstract": "In aerial vision-language navigation, a landmark that distinguishes a target may leave the camera's field of view before the target's finer details become visible. We present AeroDive, a zero-shot framework that enables Skydive to pilot a simulated drone as a robot-use agent. Given a language instruction, Skydive combines five synchronized views with motion feedback to plan short paths, select a s",
-      "score": 0.397212,
+      "score": 0.393619,
+      "citations": 0
+    },
+    {
+      "id": "2612.37206",
+      "title": "When World Models Stall: Execution-Conditioned Planning in Latent Space",
+      "url": "/research-forge-aerospace-site/papers/2612-37206/",
+      "topics": [
+        "guidance-navigation-control",
+        "aerodynamics-cfd"
+      ],
+      "abstract": "Latent world models can plan directly from image goals, yet their objective remains Markovian and memoryless: it measures only the predicted distance to the goal and keeps no record of what the controller has already tried. When model mismatch, non-convex latent geometry, or multi-branch scale asymmetries prevent a plan from making progress, replanning from nearly the same state minimizes the same",
+      "score": 0.392313,
+      "citations": 0
+    },
+    {
+      "id": "2612.37516",
+      "title": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
+      "url": "/research-forge-aerospace-site/papers/2612-37516/",
+      "topics": [
+        "aerodynamics-cfd"
+      ],
+      "abstract": "Robot-Use Agents (RUAs) pair a foundation model with a software harness of code, skills, and memory, enabling iterative self-improvement through physical trial and error. Existing robotics benchmarks mainly compare models under one fixed harness or examine self-improvement within a single system, leaving open how competing harnesses transfer beyond their practice environments. We introduce RUA-Are",
+      "score": 0.389909,
+      "citations": 0
+    },
+    {
+      "id": "2612.37416",
+      "title": "Distributed sequential simulation-based inference for massive black hole binaries",
+      "url": "/research-forge-aerospace-site/papers/2612-37416/",
+      "topics": [
+        "guidance-navigation-control",
+        "aerodynamics-cfd"
+      ],
+      "abstract": "Massive black hole binaries (MBHBs) are one of the key target sources for the Laser Interferometer Space Antenna (LISA). The main data analysis challenge for this source class resides in the very large prior-to-posterior volume ratio that comes with the accurate determination of the parameters of these loud sources. In this work, we present LISA-Falcon for MBHBs, a distributed simulation-based inf",
+      "score": 0.38721,
+      "citations": 0
+    },
+    {
+      "id": "2612.37237",
+      "title": "Exploring Simple Emergent Intelligence through Organic Learning",
+      "url": "/research-forge-aerospace-site/papers/2612-37237/",
+      "topics": [
+        "guidance-navigation-control"
+      ],
+      "abstract": "The strongest AI models today use paradigms which result in optimized performances for a narrow scope, which hinders the potential of real world robotic applications, but real brains can achieve a wider scope of tasks with biological architectures. We explore if this concept of emergent biological capabilities is what allows an architecture to improve generalization and at what scale can we expect",
+      "score": 0.386826,
+      "citations": 0
+    },
+    {
+      "id": "2612.37232",
+      "title": "StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents",
+      "url": "/research-forge-aerospace-site/papers/2612-37232/",
+      "topics": [
+        "guidance-navigation-control",
+        "aerodynamics-cfd"
+      ],
+      "abstract": "A streaming robot-use agent moves while its large language model (LLM) is still deciding what to do. Because of model latency, the motion comes before the answer and uses up the robot's ability to carry the answer out. We ask which future requests stay within its power. Under a fixed reporting protocol, the sets of requests that one policy can keep achievable, the robot's physical choices, determi",
+      "score": 0.371172,
       "citations": 0
     },
     {
@@ -23,7 +81,7 @@
         "aerodynamics-cfd"
       ],
       "abstract": "Isotropic circular polarization of the gravitational-wave background offers a clean and valuable probe of fundamental physics imprinted by parity violation in the early Universe, as astrophysical populations produce no net Stokes $V$ on average. We consider networks of terrestrial cold-atom interferometers, spanning operating, planned, and proposed facilities, to identify the detector geometries a",
-      "score": 0.371691,
+      "score": 0.367928,
       "citations": 0
     },
     {
@@ -34,7 +92,7 @@
         "aerodynamics-cfd"
       ],
       "abstract": "Robot manipulation tasks can often be formulated as a constrained optimization problem, where the feasibility constraints are imposed by dynamics, object contacts, and kinematic requirements. However, effectively formulating these implicit and hybrid constraints for the real-world tasks presents significant challenges. In this work, we propose a data-driven reparameterization approach that enables",
-      "score": 0.371215,
+      "score": 0.367622,
       "citations": 0
     },
     {
@@ -46,7 +104,7 @@
         "aerodynamics-cfd"
       ],
       "abstract": "Agricultural robots need perception that works in the field, runs onboard with limited compute and energy, and learns from few labels. General-purpose vision foundation models (VFMs) transfer well, and agricultural VFMs have recently emerged, but each is evaluated under its own protocol and rarely on embedded hardware. We introduce AgriVFMBench, an open benchmark of five in-field tasks on nine dat",
-      "score": 0.36765,
+      "score": 0.363887,
       "citations": 0
     },
     {
@@ -58,8 +116,21 @@
         "aerodynamics-cfd"
       ],
       "abstract": "We study the detailed locomotor mechanics of a small, lightweight robot (DynaRoACH, 10 cm, 25 g) which can move on a granular substrate of closely packed 3 mm diameter glass particles at speeds up to 50 cm/s (5 body length/s), approaching the performance of small, high-performing, desert-dwelling lizards. To reveal how the robot achieves this high performance, we use high speed imaging to capture ",
-      "score": 0.356349,
+      "score": 0.352756,
       "citations": 7
+    },
+    {
+      "id": "2612.37523",
+      "title": "Prospects for Exoplanet Atmospheric Characterization with the Proposed 13.7 m National Large Optical-Infrared Telescope (NLOT)",
+      "url": "/research-forge-aerospace-site/papers/2612-37523/",
+      "topics": [
+        "aerodynamics-cfd",
+        "aeroacoustics",
+        "guidance-navigation-control"
+      ],
+      "abstract": "The proposed 13.7 m National Large Optical--Infrared Telescope (NLOT) at Hanle, India, would be the largest optical-infrared telescope in the Eastern Hemisphere, filling a geographical gap in high-resolution cross-correlation spectroscopy (HRCCS) of exoplanet atmospheres. We present nlotsim, a fast, open-source optimistic detectability calculator, and use it to predict which confirmed exoplanets a",
+      "score": 0.339094,
+      "citations": 0
     },
     {
       "id": "2612.35292",
@@ -70,7 +141,44 @@
         "aerodynamics-cfd"
       ],
       "abstract": "Closed-loop cloth manipulation needs the full 3D state of the cloth, including its self-occluded layers, from a single depth view at camera rate. Diffusion-based estimators can represent this ambiguity, but their iterative sampling is too slow for control. We present FlowCloth, a 4-step conditional flow-matching estimator that predicts the full cloth mesh from a partial point cloud. On the test se",
-      "score": 0.342692,
+      "score": 0.338929,
+      "citations": 0
+    },
+    {
+      "id": "2612.37490",
+      "title": "Conditional Gradient Methods with Weighted Averaged Gradients for Multiobjective Optimization",
+      "url": "/research-forge-aerospace-site/papers/2612-37490/",
+      "topics": [
+        "guidance-navigation-control",
+        "structures-composites"
+      ],
+      "abstract": "We propose a multiobjective conditional gradient method with weighted averages of gradients (MCondG-WAG), which replaces the current gradients in the min-max linear subproblem by weighted averages of historical gradients. The method preserves the projection-free structure of the multiobjective conditional gradient method and uses three averaging schemes for the historical gradients: short-term ave",
+      "score": 0.332007,
+      "citations": 0
+    },
+    {
+      "id": "2612.37467",
+      "title": "Fast Machine Learning for Science: A Roadmap",
+      "url": "/research-forge-aerospace-site/papers/2612-37467/",
+      "topics": [
+        "ml-flight-dynamics",
+        "guidance-navigation-control",
+        "aerodynamics-cfd",
+        "hypersonics"
+      ],
+      "abstract": "The fast machine learning (ML) community has demonstrated that ML can operate within the real-time constraints of scientific experiments. This roadmap draws on 65 contributions to the 7th Fast Machine Learning for Science Conference and looks ahead 5-10 years. Over this period, the field is expanding beyond particle physics into many other domains such as fusion energy, quantum computing, neutrino",
+      "score": 0.330611,
+      "citations": 0
+    },
+    {
+      "id": "2612.37721",
+      "title": "Development and Validation of an Ex Vivo Porcine Uterine Model for Hysteroscopic Myomectomy",
+      "url": "/research-forge-aerospace-site/papers/2612-37721/",
+      "topics": [
+        "hypersonics"
+      ],
+      "abstract": "We developed an ex vivo porcine uterine model for hysteroscopic myomectomy and evaluated its anatomic, hysteroscopic, and biomechanical realism and potential utility for surgical training and device evaluation. We constructed the model using porcine stomach, bladder, and cervix with an embedded hydrogel fibroid. At a university research laboratory, six attending gynecologists and two fellows speci",
+      "score": 0.328673,
       "citations": 0
     },
     {
@@ -81,7 +189,7 @@
         "ml-flight-dynamics"
       ],
       "abstract": "We present xAct_bench, a benchmark that measures how capable current large language models (LLMs) are at research-level calculations in theoretical cosmology and gravitational wave physics. The benchmark contains 20 tasks - manually written, solved and checked - and we assess how well 21 LLMs (e.g. Astra 6.3, Fable 5.2, and Neon) solve these tasks by producing a reproducible, verifiable and explic",
-      "score": 0.330266,
+      "score": 0.326503,
       "citations": 0
     },
     {
@@ -93,7 +201,30 @@
         "guidance-navigation-control"
       ],
       "abstract": "Wasserstein-Fisher-Rao flow matching (WFR-FM) combines dynamic unbalanced optimal transport with simulation-free regression. It is well suited to developmental processes, where cells change state while proliferation and apoptosis alter population mass. We refine the theoretical formulation of WFR-FM in two aspects. First, the semi-coupling used in the original formulation omits the singular residu",
-      "score": 0.320301,
+      "score": 0.316708,
+      "citations": 0
+    },
+    {
+      "id": "2612.37695",
+      "title": "Validating Gaia's Cold Jupiters around Hot Stars with Pulsation Timing",
+      "url": "/research-forge-aerospace-site/papers/2612-37695/",
+      "topics": [
+        "orbital-mechanics",
+        "guidance-navigation-control"
+      ],
+      "abstract": "The demographics of giant planets as a function of orbital separation and stellar mass provide clues about the physics of planet formation. Surveys have discovered hundreds of giant planets orbiting Sun-like stars at distances from 1-10 au, a range spanning the water-ice line of protoplanetary disks. However, little is known about such planets orbiting intermediate-mass main-sequence stars. Gaia's",
+      "score": 0.315743,
+      "citations": 0
+    },
+    {
+      "id": "2612.37220",
+      "title": "Euclid Data Release 1 (DR1) SIR spectroscopic processing and data products",
+      "url": "/research-forge-aerospace-site/papers/2612-37220/",
+      "topics": [
+        "aerodynamics-cfd"
+      ],
+      "abstract": "Within the Euclid survey mission, spectroscopic data provide fundamental input for one of the primary cosmological probes, namely the study of large-scale galaxy clustering, while also allowing a large range of studies, targeting different objects and different epochs in the evolution of the Universe, from stellar populations in our Galaxy to distant galaxies and AGNs. This work provides a summary",
+      "score": 0.315413,
       "citations": 0
     },
     {
@@ -105,7 +236,7 @@
         "aerodynamics-cfd"
       ],
       "abstract": "High-resolution mirror surface maps are routinely incorporated into optical simulations of interferometers to predict scattering, optical loss, and higher-order mode generation, with particular relevance to the performance of gravitational-wave detectors such as the next-generation Einstein Telescope. These maps are commonly analysed using Zernike polynomials, whose orthogonality over the full mir",
-      "score": 0.315767,
+      "score": 0.312174,
       "citations": 0
     },
     {
@@ -117,7 +248,7 @@
         "structures-composites"
       ],
       "abstract": "Direct-search methods poll the objective along a set of directions. This set is usually a positive basis. A positive basis is a set that positively spans the space and has no redundant element. The cosine measure of the set provides worst-case guarantees for these methods. It is the cosine of the largest angle between a direction of the space and its nearest element of the set. A positive basis of",
-      "score": 0.314262,
+      "score": 0.310669,
       "citations": 0
     },
     {
@@ -131,143 +262,7 @@
         "structures-composites"
       ],
       "abstract": "Evaluating robot policies at the reliability levels required for industrial deployment demands thousands of consecutive real-world episodes, a scale made impractical by the human labor of manual environment resets. We present REPEAT, a Real-World Evaluation Platform for Extensive Autonomous Trials, built around a suite of self-resetting manipulation tasks that eliminate per-episode human intervent",
-      "score": 0.314187,
-      "citations": 0
-    },
-    {
-      "id": "2612.35350",
-      "title": "Project MoMaInf: Towards Scaling and Standardizing Sandbox Infrastructure for Embodied Agents",
-      "url": "/research-forge-aerospace-site/papers/2612-35350/",
-      "topics": [
-        "uav-autonomy",
-        "ml-flight-dynamics",
-        "guidance-navigation-control",
-        "aerodynamics-cfd"
-      ],
-      "abstract": "Advances in foundation models show that embodied agents can move beyond tabletop manipulation to reason and act as a scene-level intelligence. Realizing this potential requires infrastructure that supports large-scale interaction with diverse environments and consistent evaluation across them. We present MoMaInf, a platform for building and running standardized simulation sandboxes for embodied ag",
-      "score": 0.309432,
-      "citations": 0
-    },
-    {
-      "id": "2612.35238",
-      "title": "From Dive to Rise: Motion-Driven Humanoid Goalkeeping with Diving Saves and Whole-Body Recovery",
-      "url": "/research-forge-aerospace-site/papers/2612-35238/",
-      "topics": [
-        "guidance-navigation-control"
-      ],
-      "abstract": "Humanoid goalkeeping needs fast ball prediction, dynamic whole-body saves that may end on the ground, and a way back up for the next shot. We present a goalkeeping system for the Booster K1 humanoid that dives for hand-thrown balls, gets up after the dive, and hands over to walking, without motion capture and without a camera in the loop. A LiDAR behind the goal tracks the ball and three markers o",
-      "score": 0.306795,
-      "citations": 0
-    },
-    {
-      "id": "2612.30996",
-      "title": "Invisible solutions for Schrödinger and wave equations II. Geometric control",
-      "url": "/research-forge-aerospace-site/papers/2612-30996/",
-      "topics": [
-        "guidance-navigation-control"
-      ],
-      "abstract": "We construct nontrivial solutions to the wave and Schrödinger equations, in bounded planar domains, which vanish for all times on a subdomain $ω$ satisfying the Geometric Control Condition (GCC) of Bardos-Lebeau-Rauch-Taylor. The equations have a potential with critical Gevrey regularity in time. The proof relies on $(i)$ similar solutions on the disk, constructed in the companion paper [FLL26], $",
-      "score": 0.30631,
-      "citations": 0
-    },
-    {
-      "id": "2612.35039",
-      "title": "Port-Hamiltonian Electromagnetics: Interconnecting Circuits, Cables and Fields",
-      "url": "/research-forge-aerospace-site/papers/2612-35039/",
-      "topics": [
-        "aerodynamics-cfd"
-      ],
-      "abstract": "We survey the port-Hamiltonian formulation and interconnection of electrical circuits, transmission lines and electromagnetic fields. The resulting models involve differential-algebraic equations, partial differential equations in different space dimensions and partial differential-algebraic equations. A common input-output framework allows us to describe the exchange of power between these system",
-      "score": 0.302548,
-      "citations": 0
-    },
-    {
-      "id": "2612.31044",
-      "title": "The R-Matrix Method: Future Applications for Laboratory and Astrophysical Plasma Sources",
-      "url": "/research-forge-aerospace-site/papers/2612-31044/",
-      "topics": [
-        "guidance-navigation-control",
-        "ml-flight-dynamics",
-        "hypersonics"
-      ],
-      "abstract": "R-matrix method has long been employed as a powerful and versatile approach to treat a variety of atomic processes. Its main application has been in spectral analysis and modeling of astrophysical and laboratory sources. We describe up-to-date developments and R-matrix calculations for radiative and collisional processes in complex atomic systems and plasma effects for numerical simulations under ",
-      "score": 0.300458,
-      "citations": 0
-    },
-    {
-      "id": "2612.30683",
-      "title": "Do World-Action Models Need Dense World Context? Progressive Sparse Forcing for Action DiTs",
-      "url": "/research-forge-aerospace-site/papers/2612-30683/",
-      "topics": [
-        "aerodynamics-cfd",
-        "uav-autonomy",
-        "guidance-navigation-control"
-      ],
-      "abstract": "World-Action Models (WAMs) built on Diffusion Transformers (DiTs) have become a powerful framework for embodied control, generating actions by denoising action tokens conditioned on visual world states. Across diverse visual conditioning layouts, existing WAMs typically ground action prediction through dense action-to-world attention at every DiT layer. This raises an underexplored question: which",
-      "score": 0.299373,
-      "citations": 0
-    },
-    {
-      "id": "2612.31196",
-      "title": "Oracle complexity lower bounds for approximating fixed points of weakly contractive $\\ell_p$ maps",
-      "url": "/research-forge-aerospace-site/papers/2612-31196/",
-      "topics": [
-        "guidance-navigation-control"
-      ],
-      "abstract": "We prove oracle lower bounds for approximating fixed-point residuals of maps $\\mathbf{T}: [0,1]^d \\to [0,1]^d$ that are nonexpansive in any fixed $\\ell_p$ norm, namely, which satisfy $\\|\\mathbf{T}(\\mathbf{x})-\\mathbf{T}(\\mathbf{y})\\|_p \\leq \\|\\mathbf{x}-\\mathbf{y}\\|_p$ for some $p \\in [1,\\infty]$. Our lower bounds establish that, given $ε> 0,$ any possibly randomized algorithm that with constant p",
-      "score": 0.299306,
-      "citations": 0
-    },
-    {
-      "id": "2612.35513",
-      "title": "Driving-LRM: 4D Large Reconstruction Model for Driving Scenes",
-      "url": "/research-forge-aerospace-site/papers/2612-35513/",
-      "topics": [
-        "uav-autonomy",
-        "guidance-navigation-control",
-        "aerodynamics-cfd"
-      ],
-      "abstract": "High-fidelity driving simulation is essential for advancing autonomous driving systems in perception, planning, and policy learning. As simulation becomes a scalable alternative to real-world data collection, photorealistic and spatio-temporally consistent rendering is critical for bridging the sim-to-real gap. However, achieving such realism is challenging due to complex motion dynamics, diverse ",
-      "score": 0.294669,
-      "citations": 0
-    },
-    {
-      "id": "2612.35204",
-      "title": "HoloAgent-1 Technical Report",
-      "url": "/research-forge-aerospace-site/papers/2612-35204/",
-      "topics": [
-        "guidance-navigation-control",
-        "aerodynamics-cfd"
-      ],
-      "abstract": "HoloAgent-0 demonstrated how large language models can orchestrate expert skills and learned policies for long-horizon robotic tasks. However, the model focused on initial planning, leaving most subsequent decisions to predefined workflows. We introduce HoloAgent-1, a unified Robot-Use Agent (RUA) framework for navigation and manipulation. Throughout execution, the model uses observations, tool fe",
-      "score": 0.293003,
-      "citations": 0
-    },
-    {
-      "id": "2612.35226",
-      "title": "STORM: Semantic Topological Object Retrieval and Mapping using Vision-Language Models",
-      "url": "/research-forge-aerospace-site/papers/2612-35226/",
-      "topics": [
-        "guidance-navigation-control",
-        "aeroacoustics",
-        "aerodynamics-cfd",
-        "orbital-mechanics"
-      ],
-      "abstract": "Open-vocabulary 3D scene graphs enable rich semantic querying, yet while they excel in simulation, they remain fragile in physical deployments. Dense geometric-semantic fusion tightly couples open-set features with metric geometry, leaving representations vulnerable to real-world localization noise, depth artifacts, and segmentation errors. These unmodeled perturbations trigger cascading metric fa",
-      "score": 0.292811,
-      "citations": 0
-    },
-    {
-      "id": "2612.35249",
-      "title": "A unified non-equilibrium thermodynamic relative-entropy theory of instability mechanisms in continuum and rarefied flows",
-      "url": "/research-forge-aerospace-site/papers/2612-35249/",
-      "topics": [
-        "aerodynamics-cfd",
-        "aeroacoustics",
-        "hypersonics"
-      ],
-      "abstract": "Transition prediction from linear modal or non-modal growth of disturbances relies on N-factors and optimal energy growth, respectively. In compressible flow, Chu's energy norm is justified by the cancellation of pressure work rather than derived, and has no established kinetic counterpart. Once thermochemical non-equilibrium and rarefaction enter, neither the norm nor the energy sources are obvio",
-      "score": 0.291998,
+      "score": 0.310594,
       "citations": 0
     },
     {
@@ -282,14 +277,14 @@
       "citations": 0
     },
     {
-      "id": "2612.35510",
-      "title": "Adaptability-Aware Task and Motion Planning for Reliable Execution under Uncertainty",
-      "url": "/research-forge-aerospace-site/papers/2612-35510/",
+      "id": "2612.37428",
+      "title": "Diameter rigidity and sharp regularity threshold for Riemannian metrics",
+      "url": "/research-forge-aerospace-site/papers/2612-37428/",
       "topics": [
-        "guidance-navigation-control"
+        "aerodynamics-cfd"
       ],
-      "abstract": "We consider task and motion planning (TAMP) under uncertain state estimates and action outcomes. Nominal feasibility alone does not predict closed-loop performance when execution involves sensing and repair. We propose adaptability-aware TAMP as a new formulation to find nominally feasible plans with low expected execution costs under a fixed sensing-and-repair strategy. We hypothesize that adapta",
-      "score": 0.291784,
+      "abstract": "For radial conformal metrics on $\\mathbb R^n$, with $n\\geq 2$, we prove that $C^{1,α}$ regularity, for any $α\\in(0,1]$, ensures that sufficiently small balls have diameter equal to twice their radius, locally uniformly in the center. We then construct two complete Riemannian metrics on $\\mathbb R^2$ for which the diameter of every ball centered at the origin is strictly less than twice its radius.",
+      "score": 0.306168,
       "citations": 0
     },
     {
@@ -304,15 +299,17 @@
       "citations": 0
     },
     {
-      "id": "2612.31025",
-      "title": "Extended Period Motion Concept and Single Nonlinear Mode Theory: An overview",
-      "url": "/research-forge-aerospace-site/papers/2612-31025/",
+      "id": "2612.35350",
+      "title": "Project MoMaInf: Towards Scaling and Standardizing Sandbox Infrastructure for Embodied Agents",
+      "url": "/research-forge-aerospace-site/papers/2612-35350/",
       "topics": [
+        "uav-autonomy",
         "ml-flight-dynamics",
+        "guidance-navigation-control",
         "aerodynamics-cfd"
       ],
-      "abstract": "On its 10th anniversary, we review the Extended Periodic Motion Concept (EPMC), which defines amplitude-dependent modal frequency, damping ratio, and periodic modal oscillation while accounting for secondary harmonic and modal contributions. To maintain periodicity under dissipation, the EPMC introduces a negative damping term; this work analyzes the extent to which this artificial term distorts t",
-      "score": 0.291006,
+      "abstract": "Advances in foundation models show that embodied agents can move beyond tabletop manipulation to reason and act as a scene-level intelligence. Realizing this potential requires infrastructure that supports large-scale interaction with diverse environments and consistent evaluation across them. We present MoMaInf, a platform for building and running standardized simulation sandboxes for embodied ag",
+      "score": 0.305669,
       "citations": 0
     },
     {
@@ -328,17 +325,14 @@
       "citations": 0
     },
     {
-      "id": "2612.35051",
-      "title": "Preparing for Humanoid Robot Integration in Construction Sites: Autonomy, Operational Integration, and Safety Management",
-      "url": "/research-forge-aerospace-site/papers/2612-35051/",
+      "id": "2612.37229",
+      "title": "A Big BARK for a TinyDog: Kinematic Instinct for Locomotion and Recovery",
+      "url": "/research-forge-aerospace-site/papers/2612-37229/",
       "topics": [
-        "aerodynamics-cfd",
-        "uav-autonomy",
-        "guidance-navigation-control",
-        "structures-composites"
+        "guidance-navigation-control"
       ],
-      "abstract": "Rapid advances in physical AI and humanoid robotics are opening new possibilities for construction automation. Their integration into construction sites raises fundamental questions about industry preparedness. While previous studies have examined construction robot adoption and technical capabilities, limited evidence is available on how expectations regarding humanoid robots translate into site ",
-      "score": 0.290246,
+      "abstract": "We present BARK (Barlow Alignment and Rank Regularization for Joint Kinematics), a recurrent locomotion policy for TinyDog, a 12-degree-of-freedom quadruped that uses joint position feedback from encoders as its only source of measured robot state. We call the capability it targets kinematic instinct: inferring foot contact, body attitude, and ground height from joint-motion history without inerti",
+      "score": 0.303461,
       "citations": 0
     },
     {
@@ -354,15 +348,14 @@
       "citations": 0
     },
     {
-      "id": "2612.35449",
-      "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
-      "url": "/research-forge-aerospace-site/papers/2612-35449/",
+      "id": "2612.35238",
+      "title": "From Dive to Rise: Motion-Driven Humanoid Goalkeeping with Diving Saves and Whole-Body Recovery",
+      "url": "/research-forge-aerospace-site/papers/2612-35238/",
       "topics": [
-        "guidance-navigation-control",
-        "aerodynamics-cfd"
+        "guidance-navigation-control"
       ],
-      "abstract": "Agentic robotics extends the capabilities of vision-language models (VLMs) from the digital realm to the physical world. However, directly relying on VLMs for physical execution often incurs high computational overhead and leads to open-loop control, which is particularly problematic in dexterous manipulation. We advocate for a two-level architecture for agentic dexterous manipulation, with a gene",
-      "score": 0.290062,
+      "abstract": "Humanoid goalkeeping needs fast ball prediction, dynamic whole-body saves that may end on the ground, and a way back up for the next shot. We present a goalkeeping system for the Booster K1 humanoid that dives for hand-thrown balls, gets up after the dive, and hands over to walking, without motion capture and without a camera in the loop. A LiDAR behind the goal tracks the ball and three markers o",
+      "score": 0.303032,
       "citations": 0
     },
     {
@@ -377,15 +370,14 @@
       "citations": 0
     },
     {
-      "id": "2612.35038",
-      "title": "Measuring progress in embodied AI for autonomous scientific experimentation",
-      "url": "/research-forge-aerospace-site/papers/2612-35038/",
+      "id": "2612.30996",
+      "title": "Invisible solutions for Schrödinger and wave equations II. Geometric control",
+      "url": "/research-forge-aerospace-site/papers/2612-30996/",
       "topics": [
-        "guidance-navigation-control",
-        "uav-autonomy"
+        "guidance-navigation-control"
       ],
-      "abstract": "Artificial intelligence advances scientific discovery along two disconnected tracks: computational AI scientists reasoning over literature and code, and self-driving laboratories built on bespoke automation. Can embodied agents execute a prescribed experiment and produce the evidence needed to answer its scientific question? Here we introduce LabAtlas, a physics-grounded benchmark of 45 reproducib",
-      "score": 0.288262,
+      "abstract": "We construct nontrivial solutions to the wave and Schrödinger equations, in bounded planar domains, which vanish for all times on a subdomain $ω$ satisfying the Geometric Control Condition (GCC) of Bardos-Lebeau-Rauch-Taylor. The equations have a potential with critical Gevrey regularity in time. The proof relies on $(i)$ similar solutions on the disk, constructed in the companion paper [FLL26], $",
+      "score": 0.302717,
       "citations": 0
     },
     {
@@ -397,6 +389,17 @@
       ],
       "abstract": "Developing reliable manipulation policies requires human effort to collect demonstrations, reset scenes, and diagnose deployment failures. ManiCycle autonomously runs this cycle after task and workstation configuration. A coding agent develops task and reset programs, collects verified demonstrations, and trains an initial visuomotor policy. It uses rollout evidence to choose between fine-tuning o",
       "score": 0.28,
+      "citations": 0
+    },
+    {
+      "id": "2612.35039",
+      "title": "Port-Hamiltonian Electromagnetics: Interconnecting Circuits, Cables and Fields",
+      "url": "/research-forge-aerospace-site/papers/2612-35039/",
+      "topics": [
+        "aerodynamics-cfd"
+      ],
+      "abstract": "We survey the port-Hamiltonian formulation and interconnection of electrical circuits, transmission lines and electromagnetic fields. The resulting models involve differential-algebraic equations, partial differential equations in different space dimensions and partial differential-algebraic equations. A common input-output framework allows us to describe the exchange of power between these system",
+      "score": 0.298785,
       "citations": 0
     },
     {
@@ -420,6 +423,18 @@
       ],
       "abstract": "We study the client drift issue in the federated LQR problem with heterogeneous dynamical systems. In federated learning, agents perform multiple updates on their local servers and periodically communicate with the central server for privacy and communication efficiency. However, these local updates induce client drift under heterogeneous dynamics, causing local iterates to move toward locally opt",
       "score": 0.279563,
+      "citations": 0
+    },
+    {
+      "id": "2612.37427",
+      "title": "Human-Inspired Perception Memory for Service Robots: Learning Places and Exit Views from a Single Guided Tour",
+      "url": "/research-forge-aerospace-site/papers/2612-37427/",
+      "topics": [
+        "uav-autonomy",
+        "guidance-navigation-control"
+      ],
+      "abstract": "A service robot should work like a new assistant: shown the workplace once, it remembers what is where and which door leads where, and afterwards needs only a short request such as \"bring a glass of water\". We present a perception memory that a robot learns in one guided tour. Each node is a 360-degree image set at a decision point with its name and a text file of visible objects and passages writ",
+      "score": 0.297305,
       "citations": 0
     },
     {
@@ -447,6 +462,19 @@
       "citations": 0
     },
     {
+      "id": "2612.31044",
+      "title": "The R-Matrix Method: Future Applications for Laboratory and Astrophysical Plasma Sources",
+      "url": "/research-forge-aerospace-site/papers/2612-31044/",
+      "topics": [
+        "guidance-navigation-control",
+        "ml-flight-dynamics",
+        "hypersonics"
+      ],
+      "abstract": "R-matrix method has long been employed as a powerful and versatile approach to treat a variety of atomic processes. Its main application has been in spectral analysis and modeling of astrophysical and laboratory sources. We describe up-to-date developments and R-matrix calculations for radiative and collisional processes in complex atomic systems and plasma effects for numerical simulations under ",
+      "score": 0.296865,
+      "citations": 0
+    },
+    {
       "id": "2612.31070",
       "title": "POUNCE: a pure-Rust solver for nonlinear, linear, quadratic and complementarity-constrained optimization",
       "url": "/research-forge-aerospace-site/papers/2612-31070/",
@@ -467,6 +495,19 @@
       ],
       "abstract": "We improve the efficiency, robustness, and scope of neural gravitational-wave inference. Building on networks pretrained on simulations, we develop two techniques that refine their predictions at test time, using the likelihood for the specific observation of interest. First, we introduce unchaining, a neural framework for likelihood marginalization, which here averages out network errors on all p",
       "score": 0.278816,
+      "citations": 0
+    },
+    {
+      "id": "2612.37317",
+      "title": "Procedural Small-Body Generation and Camera-Driven Image Modeling",
+      "url": "/research-forge-aerospace-site/papers/2612-37317/",
+      "topics": [
+        "space-systems",
+        "guidance-navigation-control",
+        "aerodynamics-cfd"
+      ],
+      "abstract": "Small-body missions rely on their cameras for both science and navigation. Images may be used to reconstruct the shape of the target, count its boulders, map its albedo, and estimate the position of the spacecraft. Before arrival, however, most characteristics of the target are unknown. Ground-based observations may constrain its spin state, a coarse shape, and its spectral type, but cannot resolv",
+      "score": 0.296085,
       "citations": 0
     },
     {
@@ -495,6 +536,20 @@
       "citations": 0
     },
     {
+      "id": "2612.37736",
+      "title": "Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction",
+      "url": "/research-forge-aerospace-site/papers/2612-37736/",
+      "topics": [
+        "uav-autonomy",
+        "ml-flight-dynamics",
+        "guidance-navigation-control",
+        "aerodynamics-cfd"
+      ],
+      "abstract": "Contact-rich interaction is central to physical assistance and close cooperation, yet poses a challenging coordination problem: agents must make intentional contact, avoid interpenetration, and continually adapt to one another while using only partial, egocentric observations. We formulate this problem as a decentralized multi-agent control task involving two virtual human agents. Each agent has a",
+      "score": 0.295895,
+      "citations": 0
+    },
+    {
       "id": "2612.35050",
       "title": "The role of cm-scale mixing for very fast cloud microphysical reactions",
       "url": "/research-forge-aerospace-site/papers/2612-35050/",
@@ -519,6 +574,19 @@
       "citations": 0
     },
     {
+      "id": "2612.30683",
+      "title": "Do World-Action Models Need Dense World Context? Progressive Sparse Forcing for Action DiTs",
+      "url": "/research-forge-aerospace-site/papers/2612-30683/",
+      "topics": [
+        "aerodynamics-cfd",
+        "uav-autonomy",
+        "guidance-navigation-control"
+      ],
+      "abstract": "World-Action Models (WAMs) built on Diffusion Transformers (DiTs) have become a powerful framework for embodied control, generating actions by denoising action tokens conditioned on visual world states. Across diverse visual conditioning layouts, existing WAMs typically ground action prediction through dense action-to-world attention at every DiT layer. This raises an underexplored question: which",
+      "score": 0.29578,
+      "citations": 0
+    },
+    {
       "id": "2612.35023",
       "title": "On the Effect of Pixel Latency and Low-Pass Filtering in Event-Based Flow Visualization",
       "url": "/research-forge-aerospace-site/papers/2612-35023/",
@@ -540,6 +608,17 @@
       ],
       "abstract": "We present MiND-SLAM, the first neural dense SLAM system that runs entirely on an ultra-low-power microcontroller unit (MCU): a device 3-4 orders of magnitude less capable than the GPUs required for existing approaches. Neural SLAM algorithms track camera poses and learn a signed distance function to encode the map implicitly in the network parameters, requiring up to several GB of memory. MiND-SL",
       "score": 0.277675,
+      "citations": 0
+    },
+    {
+      "id": "2612.31196",
+      "title": "Oracle complexity lower bounds for approximating fixed points of weakly contractive $\\ell_p$ maps",
+      "url": "/research-forge-aerospace-site/papers/2612-31196/",
+      "topics": [
+        "guidance-navigation-control"
+      ],
+      "abstract": "We prove oracle lower bounds for approximating fixed-point residuals of maps $\\mathbf{T}: [0,1]^d \\to [0,1]^d$ that are nonexpansive in any fixed $\\ell_p$ norm, namely, which satisfy $\\|\\mathbf{T}(\\mathbf{x})-\\mathbf{T}(\\mathbf{y})\\|_p \\leq \\|\\mathbf{x}-\\mathbf{y}\\|_p$ for some $p \\in [1,\\infty]$. Our lower bounds establish that, given $ε> 0,$ any possibly randomized algorithm that with constant p",
+      "score": 0.295713,
       "citations": 0
     },
     {
@@ -568,6 +647,18 @@
       "citations": 0
     },
     {
+      "id": "2612.37450",
+      "title": "From confined active rotors to vortex tripoles, self-rotating droplets with edge currents, and gyromers",
+      "url": "/research-forge-aerospace-site/papers/2612-37450/",
+      "topics": [
+        "aerodynamics-cfd",
+        "aeroacoustics"
+      ],
+      "abstract": "Soft confinement, in which a deformable droplet confines one fluid inside another, is important in many physical and biological settings, especially for active fluids. We develop a minimal model for confined active rotors and show that it yields intriguing and experimentally verifiable predictions, namely, self-assembled vortex tripoles, spontaneous droplet rotation and self-propulsion, an edge cu",
+      "score": 0.294096,
+      "citations": 0
+    },
+    {
       "id": "2612.30883",
       "title": "Formal Assurance Case Semantics",
       "url": "/research-forge-aerospace-site/papers/2612-30883/",
@@ -589,6 +680,20 @@
       ],
       "abstract": "Powering computing platforms with renewable energy only is a way to reduce their carbon footprint. However, renewable energy is intermittent by nature: solar panels, for instance, produce energy only during the day, when machines can run. This paper addresses the non-preemptive scheduling of independent tasks on identical machines supplied only by solar panels and by a battery, with the objective ",
       "score": 0.275285,
+      "citations": 0
+    },
+    {
+      "id": "2612.37328",
+      "title": "AgenDexGrasp: Universal Dexterous Grasping with Agent-Learned Skills",
+      "url": "/research-forge-aerospace-site/papers/2612-37328/",
+      "topics": [
+        "guidance-navigation-control",
+        "uav-autonomy",
+        "aerodynamics-cfd",
+        "structures-composites"
+      ],
+      "abstract": "Despite substantial progress in dexterous grasping, existing approaches remain largely task-specific, requiring extensive engineering across tasks, environments, and robot embodiments. We present AgenDexGrasp, a unified framework for general-purpose dexterous grasping that enables autonomous skill acquisition, reuse, and transfer. Built on a shared infrastructure for perception, control, simulatio",
+      "score": 0.294094,
       "citations": 0
     },
     {
@@ -617,6 +722,19 @@
       "citations": 0
     },
     {
+      "id": "2612.37446",
+      "title": "Multimodal Unstructured Drive (MUDrive)",
+      "url": "/research-forge-aerospace-site/papers/2612-37446/",
+      "topics": [
+        "uav-autonomy",
+        "guidance-navigation-control",
+        "structures-composites"
+      ],
+      "abstract": "Research in autonomous driving has largely focused on structured, on-road environments in densely populated urban areas, leaving off-road autonomy comparatively underexplored despite its importance for applications such as search and rescue, agriculture, and defense. Progress in developing solutions for off-road autonomy is heavily constrained by the high cost, safety risks, and limited coverage o",
+      "score": 0.293829,
+      "citations": 0
+    },
+    {
       "id": "2612.35284",
       "title": "Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration",
       "url": "/research-forge-aerospace-site/papers/2612-35284/",
@@ -642,6 +760,19 @@
       "citations": 0
     },
     {
+      "id": "2612.35513",
+      "title": "Driving-LRM: 4D Large Reconstruction Model for Driving Scenes",
+      "url": "/research-forge-aerospace-site/papers/2612-35513/",
+      "topics": [
+        "uav-autonomy",
+        "guidance-navigation-control",
+        "aerodynamics-cfd"
+      ],
+      "abstract": "High-fidelity driving simulation is essential for advancing autonomous driving systems in perception, planning, and policy learning. As simulation becomes a scalable alternative to real-world data collection, photorealistic and spatio-temporally consistent rendering is critical for bridging the sim-to-real gap. However, achieving such realism is challenging due to complex motion dynamics, diverse ",
+      "score": 0.290906,
+      "citations": 0
+    },
+    {
       "id": "2612.35391",
       "title": "Touch Has Memory: Learning Shared Response Models for Few-Shot Calibration of Soft Tactile Sensors",
       "url": "/research-forge-aerospace-site/papers/2612-35391/",
@@ -661,6 +792,18 @@
       ],
       "abstract": "Studies on SDSS galaxy classification have explored multiple image classification strategies, such as different CNN-based approaches, with increasing levels of detail. However, research in astronomy using CNNs faces several limitations, including a frequent reliance on large pretrained architectures, which require substantial computational resources. In addition, these models tend to achieve extre",
       "score": 0.274716,
+      "citations": 0
+    },
+    {
+      "id": "2612.37209",
+      "title": "Perfect adaptation, fluctuations and causal ordering: Regime 2b for nonlinear dynamical systems",
+      "url": "/research-forge-aerospace-site/papers/2612-37209/",
+      "topics": [
+        "aeroacoustics",
+        "aerodynamics-cfd"
+      ],
+      "abstract": "Causal ordering turns the equilibrium equations of a dynamical model into two graphs: a causal ordering graph for the effects of interventions and a Markov ordering graph for the conditional independences of the equilibrium distribution. Blom and Mooij used these graphs to identify perfect adaptation and to explain why causal discovery on protein-signalling data can return edges that point the wro",
+      "score": 0.290757,
       "citations": 0
     },
     {
@@ -685,6 +828,18 @@
       ],
       "abstract": "Discrete collision checks can miss contact during a soft robot's motion. We couple a fitted tensor Bernstein shape map with smooth activation planning and an interval bound over continuous time and every segment of its predicted polygonal body. Coefficient differences bound shape derivatives; temporal control hulls and subdivision bound swept motion. The independently fitted map predicts 100 cente",
       "score": 0.274533,
+      "citations": 0
+    },
+    {
+      "id": "2612.37292",
+      "title": "Error analysis of PINNs for HJB equations via forward-backward splitting",
+      "url": "/research-forge-aerospace-site/papers/2612-37292/",
+      "topics": [
+        "ml-flight-dynamics",
+        "guidance-navigation-control"
+      ],
+      "abstract": "We combine physics-informed neural networks (PINNs) with forward-backward (FB) splitting to solve Hamilton--Jacobi--Bellman (HJB) equations in stochastic optimal control. We establish consistency using universal approximation in weighted Sobolev spaces and derive quantitative rates assuming spectral Barron regularity. Under suitable ellipticity and regularity conditions, we obtain $L^2$-stability ",
+      "score": 0.290598,
       "citations": 0
     },
     {
@@ -715,6 +870,20 @@
       "citations": 0
     },
     {
+      "id": "2612.37560",
+      "title": "CooperTrace: Cooperative Multi-Modal End-to-End Motion Prediction via V2X Communication",
+      "url": "/research-forge-aerospace-site/papers/2612-37560/",
+      "topics": [
+        "uav-autonomy",
+        "aerodynamics-cfd",
+        "aeroacoustics",
+        "guidance-navigation-control"
+      ],
+      "abstract": "Modern autonomous driving stacks transition from modular pipelines to end-to-end learning frameworks. Equipped with diverse sensing modalities, autonomous vehicles are increasingly robust to sensor degradation and long-tail events. In the meantime, leveraging Vehicle-to-everything (V2X) communication, recent cooperative autonomy research also expands from perception to downstream tasks, demonstrat",
+      "score": 0.290427,
+      "citations": 0
+    },
+    {
       "id": "2612.35173",
       "title": "Well-Posedness of Degenerate Equilibrium Hamilton--Jacobi--Bellman Equations",
       "url": "/research-forge-aerospace-site/papers/2612-35173/",
@@ -737,6 +906,18 @@
       ],
       "abstract": "In this paper, we study a continuous-time Kyle-Back model with a large number $N$ of insiders, who receive correlated private Gaussian signals and face quadratic trading costs. The demand from noise traders includes a common component related to the asset's fundamental value. By using Kalman-Bucy filtering techniques, we construct a mean-field equilibrium by reducing the problem to a two-dimension",
       "score": 0.273808,
+      "citations": 0
+    },
+    {
+      "id": "2612.37699",
+      "title": "Shape from Radar: Panoramic Point Splatting for 3D Geometry and Novel Views from Rotating mmWave Radar Apertures",
+      "url": "/research-forge-aerospace-site/papers/2612-37699/",
+      "topics": [
+        "guidance-navigation-control",
+        "aerodynamics-cfd"
+      ],
+      "abstract": "Millimeter-wave radar sees through adverse weather that breaks cameras and LiDAR, but forward-facing deployments view a scene from few angles, record sparse specular returns and cannot resolve geometry. Rotating radar apertures instead record hundreds of 360-degree views. Existing differentiable radar renderers synthesize novel views and geometry but render only real-valued power and ignore the ro",
+      "score": 0.290377,
       "citations": 0
     },
     {
@@ -766,6 +947,18 @@
       "citations": 0
     },
     {
+      "id": "2612.37522",
+      "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
+      "url": "/research-forge-aerospace-site/papers/2612-37522/",
+      "topics": [
+        "guidance-navigation-control",
+        "aerodynamics-cfd"
+      ],
+      "abstract": "We focus on whole-body coordination, a central problem in mobile manipulation. Body motion shapes what the hands can reach and exert, while physical interaction constrains how the body can move. For example, a good position for reaching a door handle may leave little room to pull it open, so the robot must start off to one side or move back as it pulls. Prior surveys largely study mobile manipulat",
+      "score": 0.290101,
+      "citations": 0
+    },
+    {
       "id": "2612.35069",
       "title": "Whencananoptimal control be learned from noisy data? Adichotomy for parabolic equations with an unknown potential",
       "url": "/research-forge-aerospace-site/papers/2612-35069/",
@@ -789,6 +982,19 @@
       ],
       "abstract": "MeerKAT surveys of the atomic hydrogen (HI) content of galaxies, such as the MeerKAT International GigaHertz Tiered Extragalactic Exploration-HI (MIGHTEE-HI), are producing samples of hundreds of HI detections, enabling new tests of galaxy evolution models employed in hydrodynamical simulations. Using published MIGHTEE-HI catalogues, we create mock samples of HI galaxies from the Simba and Simba-C",
       "score": 0.273265,
+      "citations": 0
+    },
+    {
+      "id": "2612.37662",
+      "title": "Exoplanet atmospheric characterization with ELT/MICADO through simulated long-slit spectroscopy of AF Lep b",
+      "url": "/research-forge-aerospace-site/papers/2612-37662/",
+      "topics": [
+        "aerodynamics-cfd",
+        "aeroacoustics",
+        "guidance-navigation-control"
+      ],
+      "abstract": "MICADO will be the first Extremely Large Telescope (ELT) instrument to enable direct near-infrared observations of exoplanets. MICADO's Long-Slit Spectrograph (LSS) will deliver high-spectral-resolution observations (R~20000) in the IzY, J, and HK bands. Here, we present MICADO LSS HK band simulations to evaluate the instrument's performance and inform future observational strategies. In practice,",
+      "score": 0.29004,
       "citations": 0
     },
     {
@@ -817,6 +1023,18 @@
       "citations": 0
     },
     {
+      "id": "2612.35204",
+      "title": "HoloAgent-1 Technical Report",
+      "url": "/research-forge-aerospace-site/papers/2612-35204/",
+      "topics": [
+        "guidance-navigation-control",
+        "aerodynamics-cfd"
+      ],
+      "abstract": "HoloAgent-0 demonstrated how large language models can orchestrate expert skills and learned policies for long-horizon robotic tasks. However, the model focused on initial planning, leaving most subsequent decisions to predefined workflows. We introduce HoloAgent-1, a unified Robot-Use Agent (RUA) framework for navigation and manipulation. Throughout execution, the model uses observations, tool fe",
+      "score": 0.28924,
+      "citations": 0
+    },
+    {
       "id": "2612.30759",
       "title": "A Stochastic Approximation Method with Gradient Reuse and Optimal Convergence Rates",
       "url": "/research-forge-aerospace-site/papers/2612-30759/",
@@ -837,6 +1055,20 @@
       ],
       "abstract": "Generalizing robotic tool-use skills across different tools remains challenging, since differences in geometry and compliance change the force needed for successful manipulation. Existing imitation learning methods perform well on a specific tool, but even small changes in tong shape, mass, or stiffness often require collecting new training data. In this paper, we propose Force-Aware Keypoint Poli",
       "score": 0.272152,
+      "citations": 0
+    },
+    {
+      "id": "2612.35226",
+      "title": "STORM: Semantic Topological Object Retrieval and Mapping using Vision-Language Models",
+      "url": "/research-forge-aerospace-site/papers/2612-35226/",
+      "topics": [
+        "guidance-navigation-control",
+        "aeroacoustics",
+        "aerodynamics-cfd",
+        "orbital-mechanics"
+      ],
+      "abstract": "Open-vocabulary 3D scene graphs enable rich semantic querying, yet while they excel in simulation, they remain fragile in physical deployments. Dense geometric-semantic fusion tightly couples open-set features with metric geometry, leaving representations vulnerable to real-world localization noise, depth artifacts, and segmentation errors. These unmodeled perturbations trigger cascading metric fa",
+      "score": 0.289048,
       "citations": 0
     },
     {
@@ -863,6 +1095,19 @@
       "citations": 0
     },
     {
+      "id": "2612.37544",
+      "title": "Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model",
+      "url": "/research-forge-aerospace-site/papers/2612-37544/",
+      "topics": [
+        "guidance-navigation-control",
+        "orbital-mechanics",
+        "aerodynamics-cfd"
+      ],
+      "abstract": "World models can plan towards goals a few steps away, but a goal far away requires knowing where to go over the whole distance and how to act along the way. Existing methods answer both by training additional models. We show that two components suffice. A diffusion planner, trained on observations without actions, proposes several paths to the goal, and a frozen world model turns them into actions",
+      "score": 0.288297,
+      "citations": 0
+    },
+    {
       "id": "2612.30857",
       "title": "PIONEER: Panoramic Imagined Occupancy-guided Active Mapping for Efficient Aerial Exploration",
       "url": "/research-forge-aerospace-site/papers/2612-30857/",
@@ -882,6 +1127,19 @@
       ],
       "abstract": "Network functionality remains a critical yet understudied dimension in social network analysis, leaving a key gap in edge evaluation as traditional metrics rely strictly on topology. To address this, we present a cooperative game-theoretic framework integrating functionality with strategic interests through the edge v-Shapley centrality family. We provide a decomposition of these metrics into conn",
       "score": 0.271071,
+      "citations": 0
+    },
+    {
+      "id": "2612.35249",
+      "title": "A unified non-equilibrium thermodynamic relative-entropy theory of instability mechanisms in continuum and rarefied flows",
+      "url": "/research-forge-aerospace-site/papers/2612-35249/",
+      "topics": [
+        "aerodynamics-cfd",
+        "aeroacoustics",
+        "hypersonics"
+      ],
+      "abstract": "Transition prediction from linear modal or non-modal growth of disturbances relies on N-factors and optimal energy growth, respectively. In compressible flow, Chu's energy norm is justified by the cancellation of pressure work rather than derived, and has no established kinetic counterpart. Once thermochemical non-equilibrium and rarefaction enter, neither the norm nor the energy sources are obvio",
+      "score": 0.288235,
       "citations": 0
     },
     {
@@ -910,6 +1168,17 @@
       "citations": 0
     },
     {
+      "id": "2612.35510",
+      "title": "Adaptability-Aware Task and Motion Planning for Reliable Execution under Uncertainty",
+      "url": "/research-forge-aerospace-site/papers/2612-35510/",
+      "topics": [
+        "guidance-navigation-control"
+      ],
+      "abstract": "We consider task and motion planning (TAMP) under uncertain state estimates and action outcomes. Nominal feasibility alone does not predict closed-loop performance when execution involves sensing and repair. We propose adaptability-aware TAMP as a new formulation to find nominally feasible plans with low expected execution costs under a fixed sensing-and-repair strategy. We hypothesize that adapta",
+      "score": 0.288021,
+      "citations": 0
+    },
+    {
       "id": "2612.31136",
       "title": "Designing JEPAs for Control: Spectral Geometry and Controllable Affine Dynamics",
       "url": "/research-forge-aerospace-site/papers/2612-31136/",
@@ -935,6 +1204,19 @@
       "citations": 0
     },
     {
+      "id": "2612.37400",
+      "title": "Sparse Identification of Nonlinear Dynamics with Depth-Adaptive Libraries of Composed Elementary Functions",
+      "url": "/research-forge-aerospace-site/papers/2612-37400/",
+      "topics": [
+        "aeroacoustics",
+        "orbital-mechanics",
+        "aerodynamics-cfd"
+      ],
+      "abstract": "Sparse identification of nonlinear dynamics (SINDy) regresses derivatives on a library, usually of monomials, which cannot represent composed nonlinearities like sigmoids or Gaussians. We study the library of compositions of at most three atoms from six elementary families. First, we determine all linear relations among its depth-one entries on the experimental grid. Data from spread initial condi",
+      "score": 0.287962,
+      "citations": 0
+    },
+    {
       "id": "2612.35153",
       "title": "REARVIEW: A Memory-Augmented World-Action Model with Key-Moment Lookahead for Humanoid Whole-Body Manipulation",
       "url": "/research-forge-aerospace-site/papers/2612-35153/",
@@ -956,6 +1238,17 @@
       ],
       "abstract": "Power systems with a growing share of intermittent renewable generation need increasing amounts of flexibility. Heat pumps create such a resource: the thermal inertia of buildings allows the heat pump's consumption to be shifted in time without sacrificing comfort. This flexibility can be exploited on wholesale energy markets by actively managing a fleet's day-ahead and imbalance market positions.",
       "score": 0.269684,
+      "citations": 0
+    },
+    {
+      "id": "2612.37610",
+      "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+      "url": "/research-forge-aerospace-site/papers/2612-37610/",
+      "topics": [
+        "aeroacoustics"
+      ],
+      "abstract": "When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic systems remain limited in accounting for interaction history and physical constraints. We introduce Talk2Switch, a benchmark",
+      "score": 0.28761,
       "citations": 0
     },
     {
@@ -985,6 +1278,18 @@
       "citations": 0
     },
     {
+      "id": "2612.31025",
+      "title": "Extended Period Motion Concept and Single Nonlinear Mode Theory: An overview",
+      "url": "/research-forge-aerospace-site/papers/2612-31025/",
+      "topics": [
+        "ml-flight-dynamics",
+        "aerodynamics-cfd"
+      ],
+      "abstract": "On its 10th anniversary, we review the Extended Periodic Motion Concept (EPMC), which defines amplitude-dependent modal frequency, damping ratio, and periodic modal oscillation while accounting for secondary harmonic and modal contributions. To maintain periodicity under dissipation, the EPMC introduces a negative damping term; this work analyzes the extent to which this artificial term distorts t",
+      "score": 0.287413,
+      "citations": 0
+    },
+    {
       "id": "2612.35170",
       "title": "EgoWhale: High-Throughput Ego2Robot Data Synthesis",
       "url": "/research-forge-aerospace-site/papers/2612-35170/",
@@ -1008,6 +1313,20 @@
       "citations": 0
     },
     {
+      "id": "2612.35051",
+      "title": "Preparing for Humanoid Robot Integration in Construction Sites: Autonomy, Operational Integration, and Safety Management",
+      "url": "/research-forge-aerospace-site/papers/2612-35051/",
+      "topics": [
+        "aerodynamics-cfd",
+        "uav-autonomy",
+        "guidance-navigation-control",
+        "structures-composites"
+      ],
+      "abstract": "Rapid advances in physical AI and humanoid robotics are opening new possibilities for construction automation. Their integration into construction sites raises fundamental questions about industry preparedness. While previous studies have examined construction robot adoption and technical capabilities, limited evidence is available on how expectations regarding humanoid robots translate into site ",
+      "score": 0.286484,
+      "citations": 0
+    },
+    {
       "id": "2612.35354",
       "title": "CoLM: Controllable Generation for Text-Driven Humanoid Loco-Manipulation",
       "url": "/research-forge-aerospace-site/papers/2612-35354/",
@@ -1028,6 +1347,18 @@
       ],
       "abstract": "LISA will observe millions of overlapping gravitational-wave signals, of which thousands are expected to be individually resolvable. We show that source discovery can be amortized: SlotFlow-Max uses simulation-trained networks to propose variable-size sets of Galactic binaries and massive-black-hole binary mergers, followed by likelihood-based refinement. On the public Sangria data challenge, it r",
       "score": 0.269318,
+      "citations": 0
+    },
+    {
+      "id": "2612.35449",
+      "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
+      "url": "/research-forge-aerospace-site/papers/2612-35449/",
+      "topics": [
+        "guidance-navigation-control",
+        "aerodynamics-cfd"
+      ],
+      "abstract": "Agentic robotics extends the capabilities of vision-language models (VLMs) from the digital realm to the physical world. However, directly relying on VLMs for physical execution often incurs high computational overhead and leads to open-loop control, which is particularly problematic in dexterous manipulation. We advocate for a two-level architecture for agentic dexterous manipulation, with a gene",
+      "score": 0.286299,
       "citations": 0
     },
     {
@@ -1057,6 +1388,17 @@
       "citations": 0
     },
     {
+      "id": "2612.37315",
+      "title": "Enclosures and Local Lower and Upper Bound Sets in Multiobjective Optimization",
+      "url": "/research-forge-aerospace-site/papers/2612-37315/",
+      "topics": [
+        "uav-autonomy"
+      ],
+      "abstract": "One goal of multiobjective optimization is to approximate the nondominated set in the image space. One widely used approximation concept is that of enclosures. These are unions of closed boxes that cover the nondominated set. The bounds of these boxes form the lower and upper bound sets of the enclosure. The quality of an enclosure is measured by its width. For the bounding sets, a frequently used",
+      "score": 0.285958,
+      "citations": 0
+    },
+    {
       "id": "2612.35134",
       "title": "Vision-Aided IMU Calibrator: Robust On-body IMU Calibration from a Single Video",
       "url": "/research-forge-aerospace-site/papers/2612-35134/",
@@ -1077,6 +1419,18 @@
       ],
       "abstract": "The present paper reports the results of a cosmic ray measurement campaign conducted using a scintillator telescope installed aboard the training ship Amerigo Vespucci of the Italian Navy, while circumnavigating Italy through the Adriatic and Tyrrhenian seas. Cosmic ray rates, corrected for the barometric effect, were measured as a function of the geographical latitude and of the geomagnetic cutof",
       "score": 0.267325,
+      "citations": 0
+    },
+    {
+      "id": "2612.37564",
+      "title": "Toward Disturbance Intelligence: Understanding, Reconstruction, and Utilization of Disturbances in Fixed-Wing Aircraft",
+      "url": "/research-forge-aerospace-site/papers/2612-37564/",
+      "topics": [
+        "guidance-navigation-control",
+        "aerodynamics-cfd"
+      ],
+      "abstract": "A central question in control theory is how to reject disturbances. Because the same disturbance can hinder one task and help another, a broader question is which effects a controller should suppress and which it should exploit. This paper develops a framework for disturbance intelligence that integrates disturbance understanding, reconstruction and utilization for a class of discrete-time nonline",
+      "score": 0.285886,
       "citations": 0
     },
     {
@@ -1105,6 +1459,17 @@
       "citations": 0
     },
     {
+      "id": "2612.37288",
+      "title": "Optimal Oracle Complexity across All Dimensions with Quadratic Work per Iteration",
+      "url": "/research-forge-aerospace-site/papers/2612-37288/",
+      "topics": [
+        "guidance-navigation-control"
+      ],
+      "abstract": "How many queries does convex minimization require when dimension and accuracy vary together? For an $L$-smooth convex function with a minimizer within distance $D$ of the start, let $K=D\\sqrt{L/δ}$ for target error $δ$. We obtain matching bounds of order $1+n\\log(1+K/n)$ for one plus the minimax query count. Under $μ$-strong convexity with $L/μ\\ge2$, the dimension becomes $\\min\\{n,\\sqrt{L/μ}\\}$. A",
+      "score": 0.285822,
+      "citations": 0
+    },
+    {
       "id": "2612.35431",
       "title": "Simultaneous Estimation and Uncertainty Quantification for Physics-Constrained Machine Learning using Variational Inference",
       "url": "/research-forge-aerospace-site/papers/2612-35431/",
@@ -1127,6 +1492,17 @@
       ],
       "abstract": "We consider the influence of fluid rotation on the existence and stability of periodic traveling surface water waves by examining, both analytically and numerically, periodic traveling-wave solutions in the dispersion-generalized Ostrovsky equation. The existence and stability of asymptotically small-amplitude periodic traveling-wave solutions has been studied previously by other authors. In this ",
       "score": 0.266585,
+      "citations": 0
+    },
+    {
+      "id": "2612.37710",
+      "title": "Approximation of deterministic mean field games with state constraints",
+      "url": "/research-forge-aerospace-site/papers/2612-37710/",
+      "topics": [
+        "structures-composites"
+      ],
+      "abstract": "We develop a convergent, fully discrete scheme for time-dependent deterministic mean field games with state constraints. The scheme requires no structured spatial grid and applies to bounded domains with quasiconvex closures, including nonconvex domains with nonsmooth boundaries. By working directly with admissible trajectories, we prove uniform convergence of the discrete value functions and subs",
+      "score": 0.285499,
       "citations": 0
     },
     {
@@ -1153,6 +1529,19 @@
       "citations": 0
     },
     {
+      "id": "2612.37420",
+      "title": "Data-Driven Sizing and Network Feasibility of Electric Regional Aircraft",
+      "url": "/research-forge-aerospace-site/papers/2612-37420/",
+      "topics": [
+        "guidance-navigation-control",
+        "aerodynamics-cfd",
+        "space-systems"
+      ],
+      "abstract": "Electric propulsion could reduce the environmental impact of short-haul air transport, but the low specific energy of current batteries remains the main obstacle to fully electric aircraft. This study examines how far battery-electric regional aircraft could serve Indian short-haul routes. We use 800 Automatic Dependent Surveillance-Broadcast (ADS-B) flight records from FlightRadar24 to model clim",
+      "score": 0.285115,
+      "citations": 0
+    },
+    {
       "id": "2612.35352",
       "title": "RoboVIF: Do Robots Follow What They Are Shown?",
       "url": "/research-forge-aerospace-site/papers/2612-35352/",
@@ -1172,6 +1561,18 @@
       ],
       "abstract": "Latent world models enable visual goal-conditioned planning by predicting future latent representations conditioned on candidate action sequences. Existing latent world models typically predict complete future latent representations entangling persistent scene content with action-induced changes and making it less direct to focus on the changes that determine task progress. To address this limitat",
       "score": 0.264304,
+      "citations": 0
+    },
+    {
+      "id": "2612.35038",
+      "title": "Measuring progress in embodied AI for autonomous scientific experimentation",
+      "url": "/research-forge-aerospace-site/papers/2612-35038/",
+      "topics": [
+        "guidance-navigation-control",
+        "uav-autonomy"
+      ],
+      "abstract": "Artificial intelligence advances scientific discovery along two disconnected tracks: computational AI scientists reasoning over literature and code, and self-driving laboratories built on bespoke automation. Can embodied agents execute a prescribed experiment and produce the evidence needed to answer its scientific question? Here we introduce LabAtlas, a physics-grounded benchmark of 45 reproducib",
+      "score": 0.284499,
       "citations": 0
     },
     {
@@ -1387,6 +1788,249 @@
       "citations": 0
     },
     {
+      "id": "2612.37187",
+      "title": "Physical intelligence through interaction and unified belief-grounded reasoning",
+      "url": "/research-forge-aerospace-site/papers/2612-37187/",
+      "topics": [],
+      "abstract": "Humans can manipulate unfamiliar objects and materials despite incomplete knowledge of their physical properties. For artificial agents, achieving such flexibility remains challenging because the physics governing their behavior is often hidden, changing and different across systems. How can an agent learn enough about the physical world to act effectively beyond familiar conditions? Here we intro",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.37210",
+      "title": "Linear and KAM stability of spatial three-body orbits, and their continuation to unequal masses",
+      "url": "/research-forge-aerospace-site/papers/2612-37210/",
+      "topics": [],
+      "abstract": "Since Lagrange and Poincare, periodic orbits have provided a window into the dynamics of the Newtonian three-body problem (3BP), with stable orbits revealing islands of regular motion amid chaos. We report a computer-assisted framework for proving the existence, linear stability, and Kolmogorov-Arnold-Moser (KAM) stability of periodic solutions to the spatial 3BP. For equal masses, we establish th",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.37212",
+      "title": "Solving gradient flow equations by adaptive space-time finite elements and bilevel variable-metric optimization",
+      "url": "/research-forge-aerospace-site/papers/2612-37212/",
+      "topics": [],
+      "abstract": "The widely used gradient descent algorithm can be viewed as an explicit Euler discretization of a continuous gradient flow equation describing the evolution of an optimization variable in pseudotime. In this work, we formulate gradient flow equations for spatially distributed optimization problems in a continuous space-pseudotime setting and discretize them using space-time finite elements. This a",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.37225",
+      "title": "Agentic Robotic Ultrasound with an LLM Coding Agent",
+      "url": "/research-forge-aerospace-site/papers/2612-37225/",
+      "topics": [],
+      "abstract": "Autonomous robotic ultrasound has relied on organ-specific imitation-learning policies or predesigned scan procedures, so data collection and training, or procedure design, must be repeated whenever the target organ or examination purpose changes. This paper proposes agentic robotic ultrasound, in which a large language model (LLM) coding agent writes the control code itself, instead of calling pr",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.37227",
+      "title": "Learning to Generalize across Visual Domains for Vision-Language-Action Models",
+      "url": "/research-forge-aerospace-site/papers/2612-37227/",
+      "topics": [],
+      "abstract": "While Vision-Language-Action (VLA) models excel at mapping multimodal inputs to complex robotic actions within their training distributions, their success drops sharply under novel visual shifts (e.g., altered lighting or shifted camera poses), where fine-tuning requires costly target-domain data or gradient updates that hinder rapid deployment. To address this, we present COMET, a COndition-aware",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.37273",
+      "title": "LatentTrack: Structured Latent Reasoning for Embodied Visual Tracking",
+      "url": "/research-forge-aerospace-site/papers/2612-37273/",
+      "topics": [],
+      "abstract": "In embodied visual tracking (EVT), robots reason over scenes, target history, and actions to follow a language-specified person amid occlusions and distractors. Textual chain-of-thought (CoT) supports such reasoning at a decoding cost; compact localization or target-selection outputs lack intermediate semantic supervision. We present LatentTrack, a structured latent CoT framework that represents s",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.37301",
+      "title": "Reusing Stochastic Models: Path Experts, Their Interaction, and Competing Instantons",
+      "url": "/research-forge-aerospace-site/papers/2612-37301/",
+      "topics": [],
+      "abstract": "Many stochastic systems come with several models of the same random dynamics, each built for a different purpose: a reduced model of one part of a molecular complex, a camera that resolves one part of a flow, a controller for a power grid. We ask whether such \\emph{path experts} can be reused, without rebuilding them, to describe their combination and to find and sample its rare events. Comparing ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.37306",
+      "title": "Ego4Wrist: What the Wrist Sees from Egocentric Videos",
+      "url": "/research-forge-aerospace-site/papers/2612-37306/",
+      "topics": [],
+      "abstract": "Wrist-mounted observations provide detailed visual information about hand-object interactions and are widely used in robot manipulation policies. However, despite the growing availability of human egocentric videos for manipulation learning, most are captured from head-mounted cameras, leaving wrist-view videos comparatively scarce. To address this gap, we propose Ego4Wrist, a framework that lever",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.37314",
+      "title": "Multi-BF: Multi-candidate Beyond-View Vectorized Map Generation",
+      "url": "/research-forge-aerospace-site/papers/2612-37314/",
+      "topics": [],
+      "abstract": "Safe navigation for autonomous driving requires High Definition (HD) maps, representations of the environment that demand high human and data costs during their creation, maintenance and scalability. Recently, learning-based methods provide a less computationally expensive alternative, generating accurate maps through onboard sensor measurements. However, their predictions are restricted to the ra",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.37350",
+      "title": "Acoustic perturbation equations with a variable-density operator for single-source analysis of combustion noise",
+      "url": "/research-forge-aerospace-site/papers/2612-37350/",
+      "topics": [],
+      "abstract": "The acoustic perturbation equations (APE) can be used to analyze the contribution of the individual sources of a flame to the radiated noise. We show that the left-hand side of the APE-4 formulation biases this analysis. Across a flame front, the APE-4 operator enforces continuity of the mass flux and the ratio of the pressure to the mean density, whereas the physical jump conditions require conti",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.37382",
+      "title": "Data-Driven Model-Free Robust Performance Refinement of Dual-Stage Hard Disk Drive Controllers",
+      "url": "/research-forge-aerospace-site/papers/2612-37382/",
+      "topics": [],
+      "abstract": "This letter presents an algorithm for dual-stage hard disk drive (HDD) controller refinement using a data-driven, model-free zeroth-order framework. Specifically, the closed-loop sensitivity is iterated upon to approach and meet prescribed performance requirements through modification of the controller modes. Robust stability to actuator uncertainty is primarily enforced by a novel phase constrain",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.37398",
+      "title": "Distance Profile Distance Hierarchy for Gromov--Wasserstein",
+      "url": "/research-forge-aerospace-site/papers/2612-37398/",
+      "topics": [],
+      "abstract": "The distance profile distance (DPD) is a computable lower bound on the Gromov--Wasserstein (GW) distance, but it can vanish between non-isomorphic metric measure spaces. In this paper, we introduce a hierarchy of \\emph{higher-order} DPDs, in which the order-$k$ DPD compares the joint law of the distances from a random point to $k$ reference points. For compact metric measure spaces, the hierarchy ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.37401",
+      "title": "Measurement of elastohydrodynamic adhesion in normal lubrication",
+      "url": "/research-forge-aerospace-site/papers/2612-37401/",
+      "topics": [],
+      "abstract": "We present an experimental study of elastohydrodynamic adhesion between a rigid sphere and a soft substrate immersed in a viscous liquid. Using colloidal-probe atomic force microscopy, we measure the hydrodynamic force on the sphere as it approaches and withdraws from three polydimethylsiloxane samples. Pressure in the liquid film deforms the substrate, giving rise to an additional attractive forc",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.37438",
+      "title": "Roll-JEPA: Compressing the World Without Losing Control",
+      "url": "/research-forge-aerospace-site/papers/2612-37438/",
+      "topics": [],
+      "abstract": "Learning compact representations for robot manipulation requires suppressing task-irrelevant variation while preserving information essential for control. We introduce Roll-JEPA, a simple and efficient Joint-Embedding Predictive Architecture for implicit representation compression. Roll-JEPA jointly optimizes two complementary objectives. Future prediction encourages compactness by suppressing unp",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.37494",
+      "title": "What Makes a Link Critical? Shapley and Banzhaf Values for Edge Centrality",
+      "url": "/research-forge-aerospace-site/papers/2612-37494/",
+      "topics": [],
+      "abstract": "A rail segment can rank first under two measures of importance even though its closure leaves all stations connected. We study a cooperative game in which links are players and each coalition is worth the total demand it connects. Single-link calibration and balanced deletion--contraction characterize the probabilistic Banzhaf edge value, while component efficiency and balanced link deletion chara",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.37495",
+      "title": "Gauge-invariant hydrodynamic theory of premixed flames beyond the Markstein approximation",
+      "url": "/research-forge-aerospace-site/papers/2612-37495/",
+      "topics": [],
+      "abstract": "Hydrodynamic theories of premixed flames replace the flame by a moving surface. Where this surface is placed within the flame is arbitrary, and the Markstein number depends on the choice, but the surrounding flow must not. We take this requirement, gauge invariance, as the basis for extending the theory beyond the Markstein approximation. A hierarchy of balances for the moments of the excess mass,",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.37531",
+      "title": "PER: Learning Active Perception for Bimanual Manipulation via Role and Viewpoint Prediction",
+      "url": "/research-forge-aerospace-site/papers/2612-37531/",
+      "topics": [],
+      "abstract": "Vision--language--action (VLA) policies predict robot actions from visual feedback and language instructions. On common bimanual robot platforms, task-relevant regions often occupy few pixels in the distant head-camera view. As the arms move, these regions can also become occluded or fall outside the wrist cameras' fields of view. We propose PER, a bimanual VLA framework that integrates active per",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.37569",
+      "title": "Sensorless Bilateral Force Feedback for Low-Cost Scaled Teleoperation",
+      "url": "/research-forge-aerospace-site/papers/2612-37569/",
+      "topics": [],
+      "abstract": "Low-cost teleoperation has put capable robot arms on ordinary desks, but it leaves the operator numb: the robot can hit a wall and the hand guiding it feels nothing. Restoring touch usually means buying force sensors that can cost more than the robot. We show how far you can get without them. The motors that carry the arm's weight already report the current they draw, which rises when they strain,",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.37582",
+      "title": "Pivot-rule-agnostic finite Gomory methods for pure- and mixed-integer linear optimization",
+      "url": "/research-forge-aerospace-site/papers/2612-37582/",
+      "topics": [],
+      "abstract": "Gomory's finite cutting-plane methods order the solutions of a mixed- or pure-integer linear program lexicographically, and solve a sequence of linear programs with the lexicographic rule for choosing the leaving variable, which orders the basic solutions totally (thus preventing cycling), by the same order. Bland-type pivoting rules also prevent cycling, but they order the basic solutions only pa",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.37604",
+      "title": "Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning",
+      "url": "/research-forge-aerospace-site/papers/2612-37604/",
+      "topics": [],
+      "abstract": "While large language model (LLM)-based coding agents show promise in robotic manipulation, their whole-body physical reasoning capabilities remain poorly understood. We introduce Body-of-Thought (BoT), an integrated benchmark (BoTBench) and deployment framework (BoTSys) examining how coding agents rely on control abstractions at training time and adapt via real-world execution feedback at test tim",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.37619",
+      "title": "RAP: Resolution-Aware World-Model Planning via Error-Guided Early Stopping",
+      "url": "/research-forge-aerospace-site/papers/2612-37619/",
+      "topics": [],
+      "abstract": "World-model planners choose a robot's actions by refining candidate action sequences over a fixed number of search rounds, and each round evaluates every candidate with the world model. However, additional rounds can keep lowering the predicted goal cost while the executed plan gets worse. Choosing the number of rounds for a new task is difficult, because tuning it requires success labels or scene",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.37625",
+      "title": "A Multidimensional Kinetic-Continuum Framework for Sessile-Droplet Evaporation with Interfacial Temperature Discontinuity",
+      "url": "/research-forge-aerospace-site/papers/2612-37625/",
+      "topics": [],
+      "abstract": "Despite extensive experimental and theoretical investigations, the sign and magnitude of the temperature discontinuity across evaporating liquid--vapor interfaces remain controversial, with both positive and negative temperature jumps reported in the literature. Conventional evaporation models typically determine the interfacial mass flux from kinetic theory but do not fully couple interfacial tra",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.37628",
+      "title": "MORSE: Moving-Object Segmentation and Metric Localization via Radar-Visual Bundle Adjustment",
+      "url": "/research-forge-aerospace-site/papers/2612-37628/",
+      "topics": [],
+      "abstract": "In this work we propose MORSE, a real-time pipeline for simultaneous moving object segmentation (MOS), ego motion estimation and mapping that utilizes radar, stereo images and an optional IMU. Radar Doppler measures metric ego velocity independently of vision, so ego motion and object velocities can be estimated in sequence. Doppler also makes the stereo scale observable, so a stereo calibration e",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.37657",
+      "title": "PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh",
+      "url": "/research-forge-aerospace-site/papers/2612-37657/",
+      "topics": [],
+      "abstract": "Real-time robotic manipulation requires rapid action updates, yet the inference latency of vision-language-action (VLA) policies and world-action models (WAMs) constrains closed-loop responsiveness. To address this limitation, we propose PipeKV, a progressive KV refresh framework for robotic policies built on a decoupled architecture comprising a conditional backbone and an action expert, where co",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.37685",
+      "title": "Frontier Models are Strong Closed-Loop Drivers",
+      "url": "/research-forge-aerospace-site/papers/2612-37685/",
+      "topics": [],
+      "abstract": "Recent advances in frontier vision-language models (VLMs) have demonstrated their potential for embodied decision-making, yet their capabilities in closed-loop driving remain largely unexplored. In this work, we systematically evaluate frontier generalist VLMs such as GPT-6.2-Astra and Claude Fable 5.2 as standalone driving agents without driving-specific fine-tuning or architectural modifications",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.37691",
+      "title": "Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video",
+      "url": "/research-forge-aerospace-site/papers/2612-37691/",
+      "topics": [],
+      "abstract": "Recording human demonstrations for every new humanoid loco-manipulation task is costly. A video model can instead generate one from an image and an instruction. Errors in 3D reconstruction and retargeting can shift the hands away from the demonstrated contacts, leaving the policy to rediscover how to grasp each object. We present Keep-In-Touch (KIT), which represents when and where the body contac",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.37738",
+      "title": "Ordered Action Transport for Generative Robot Policies",
+      "url": "/research-forge-aerospace-site/papers/2612-37738/",
+      "topics": [],
+      "abstract": "Generative robot policies, including vision-language-action models (VLAs) and world-action models (WAMs), generate an action chunk by jointly refining a sequence of action tokens, one per future action. These tokens inherit rotary position encoding (RoPE), which relates two tokens by how many steps apart they are. However, existing positional encodings represent action-token relations primarily by",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
       "id": "ntrs-19870031972",
       "title": "Acoustic propagation using computational fluid dynamics",
       "url": "/research-forge-aerospace-site/papers/ntrs-19870031972/",
@@ -1514,9 +2158,21 @@
       "status": "not_attempted"
     },
     {
+      "slug": "2612-37206",
+      "title": "When World Models Stall: Execution-Conditioned Planning in Latent Space",
+      "url": "/research-forge-aerospace-site/prototypes/2612-37206/",
+      "status": "not_attempted"
+    },
+    {
       "slug": "2612-35292",
       "title": "FlowCloth: Real-Time Cloth State Estimation for Robotic Manipulation via Conditional Flow Matching",
       "url": "/research-forge-aerospace-site/prototypes/2612-35292/",
+      "status": "not_attempted"
+    },
+    {
+      "slug": "2612-37467",
+      "title": "Fast Machine Learning for Science: A Roadmap",
+      "url": "/research-forge-aerospace-site/prototypes/2612-37467/",
       "status": "not_attempted"
     },
     {

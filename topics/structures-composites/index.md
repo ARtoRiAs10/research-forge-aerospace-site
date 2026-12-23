@@ -3,13 +3,17 @@
 Lightweight structures, composite materials, aeroelasticity, fatigue.
 
 - [Functionality-driven edge centrality in social networks](/research-forge-aerospace-site/papers/2612-30640/index.md) — score 0.271
-- [REPEAT: A Real-World Evaluation Platform for Extensive Autonomous Trials](/research-forge-aerospace-site/papers/2612-30665/index.md) — score 0.314
+- [REPEAT: A Real-World Evaluation Platform for Extensive Autonomous Trials](/research-forge-aerospace-site/papers/2612-30665/index.md) — score 0.311
 - [Hierarchical CNNs for Imbalanced Galaxy Morphology Classification in SDSS Images](/research-forge-aerospace-site/papers/2612-30806/index.md) — score 0.275
-- [Positive bases of size $2n-1$ with maximal cosine measure](/research-forge-aerospace-site/papers/2612-30920/index.md) — score 0.314
+- [Positive bases of size $2n-1$ with maximal cosine measure](/research-forge-aerospace-site/papers/2612-30920/index.md) — score 0.311
 - [Probabilistic Reconstruction of Cosmic Fields from Galaxy Point-Cloud Data](/research-forge-aerospace-site/papers/2612-30936/index.md) — score 0.274
 - [ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback](/research-forge-aerospace-site/papers/2612-31059/index.md) — score 0.279
 - [POUNCE: a pure-Rust solver for nonlinear, linear, quadratic and complementarity-constrained optimization](/research-forge-aerospace-site/papers/2612-31070/index.md) — score 0.288
 - [Designing JEPAs for Control: Spectral Geometry and Controllable Affine Dynamics](/research-forge-aerospace-site/papers/2612-31136/index.md) — score 0.282
 - [Scaling N-1 Topology Control by Area Decomposition with a Bounded Interaction](/research-forge-aerospace-site/papers/2612-31137/index.md) — score 0.279
-- [Preparing for Humanoid Robot Integration in Construction Sites: Autonomy, Operational Integration, and Safety Management](/research-forge-aerospace-site/papers/2612-35051/index.md) — score 0.290
+- [Preparing for Humanoid Robot Integration in Construction Sites: Autonomy, Operational Integration, and Safety Management](/research-forge-aerospace-site/papers/2612-35051/index.md) — score 0.286
 - [Sharing the Sidewalk by Design: Exploring Universal Design Principles for Last-Mile Delivery Robots with and for People of Diverse Abilities](/research-forge-aerospace-site/papers/2612-35364/index.md) — score 0.283
+- [AgenDexGrasp: Universal Dexterous Grasping with Agent-Learned Skills](/research-forge-aerospace-site/papers/2612-37328/index.md) — score 0.294
+- [Multimodal Unstructured Drive (MUDrive)](/research-forge-aerospace-site/papers/2612-37446/index.md) — score 0.294
+- [Conditional Gradient Methods with Weighted Averaged Gradients for Multiobjective Optimization](/research-forge-aerospace-site/papers/2612-37490/index.md) — score 0.332
+- [Approximation of deterministic mean field games with state constraints](/research-forge-aerospace-site/papers/2612-37710/index.md) — score 0.285

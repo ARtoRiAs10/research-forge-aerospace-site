@@ -10,7 +10,14 @@ Noise generation and propagation from aerodynamic flows and rotors.
 - [Modern Optimizers as Noise-Shaping Mechanisms: A Stochastic Differential Equation Perspective](/research-forge-aerospace-site/papers/2612-35045/index.md) — score 0.288
 - [Whencananoptimal control be learned from noisy data? Adichotomy for parabolic equations with an unknown potential](/research-forge-aerospace-site/papers/2612-35069/index.md) — score 0.284
 - [EgoWhale: High-Throughput Ego2Robot Data Synthesis](/research-forge-aerospace-site/papers/2612-35170/index.md) — score 0.282
-- [STORM: Semantic Topological Object Retrieval and Mapping using Vision-Language Models](/research-forge-aerospace-site/papers/2612-35226/index.md) — score 0.293
+- [STORM: Semantic Topological Object Retrieval and Mapping using Vision-Language Models](/research-forge-aerospace-site/papers/2612-35226/index.md) — score 0.289
 - [CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models](/research-forge-aerospace-site/papers/2612-35237/index.md) — score 0.281
-- [A unified non-equilibrium thermodynamic relative-entropy theory of instability mechanisms in continuum and rarefied flows](/research-forge-aerospace-site/papers/2612-35249/index.md) — score 0.292
-- [Atom Interferometry: Gravitational-Wave Background and Cosmological Chirality](/research-forge-aerospace-site/papers/2612-35281/index.md) — score 0.372
+- [A unified non-equilibrium thermodynamic relative-entropy theory of instability mechanisms in continuum and rarefied flows](/research-forge-aerospace-site/papers/2612-35249/index.md) — score 0.288
+- [Atom Interferometry: Gravitational-Wave Background and Cosmological Chirality](/research-forge-aerospace-site/papers/2612-35281/index.md) — score 0.368
+- [Perfect adaptation, fluctuations and causal ordering: Regime 2b for nonlinear dynamical systems](/research-forge-aerospace-site/papers/2612-37209/index.md) — score 0.291
+- [Sparse Identification of Nonlinear Dynamics with Depth-Adaptive Libraries of Composed Elementary Functions](/research-forge-aerospace-site/papers/2612-37400/index.md) — score 0.288
+- [From confined active rotors to vortex tripoles, self-rotating droplets with edge currents, and gyromers](/research-forge-aerospace-site/papers/2612-37450/index.md) — score 0.294
+- [Prospects for Exoplanet Atmospheric Characterization with the Proposed 13.7 m National Large Optical-Infrared Telescope (NLOT)](/research-forge-aerospace-site/papers/2612-37523/index.md) — score 0.339
+- [CooperTrace: Cooperative Multi-Modal End-to-End Motion Prediction via V2X Communication](/research-forge-aerospace-site/papers/2612-37560/index.md) — score 0.290
+- [Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent](/research-forge-aerospace-site/papers/2612-37610/index.md) — score 0.288
+- [Exoplanet atmospheric characterization with ELT/MICADO through simulated long-slit spectroscopy of AF Lep b](/research-forge-aerospace-site/papers/2612-37662/index.md) — score 0.290

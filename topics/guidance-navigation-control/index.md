@@ -2,10 +2,10 @@
 
 GNC, state estimation, flight control, autopilots.
 
-- [AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation](/research-forge-aerospace-site/papers/2612-30655/index.md) — score 0.397
+- [AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation](/research-forge-aerospace-site/papers/2612-30655/index.md) — score 0.394
 - [GaiaXPy: a Python package for Gaia XP spectra](/research-forge-aerospace-site/papers/2612-30667/index.md) — score 0.273
-- [Beam-weighted mirror surface representation using Hermite-Gauss functions: an alternative to Zernike polynomials](/research-forge-aerospace-site/papers/2612-30671/index.md) — score 0.316
-- [Do World-Action Models Need Dense World Context? Progressive Sparse Forcing for Action DiTs](/research-forge-aerospace-site/papers/2612-30683/index.md) — score 0.299
+- [Beam-weighted mirror surface representation using Hermite-Gauss functions: an alternative to Zernike polynomials](/research-forge-aerospace-site/papers/2612-30671/index.md) — score 0.312
+- [Do World-Action Models Need Dense World Context? Progressive Sparse Forcing for Action DiTs](/research-forge-aerospace-site/papers/2612-30683/index.md) — score 0.296
 - [Flow-GRO: A Conditioned-Source Action Head for Flow-Matching Vision-Language-Action Models](/research-forge-aerospace-site/papers/2612-30686/index.md) — score 0.269
 - [DS-GRPO: Noise-Space Adaptation of Diffusion Policies with Action-Space Verification](/research-forge-aerospace-site/papers/2612-30695/index.md) — score 0.270
 - [MiND-SLAM: A Microcontroller-deployable Neural Dense SLAM](/research-forge-aerospace-site/papers/2612-30703/index.md) — score 0.278
@@ -18,23 +18,23 @@ GNC, state estimation, flight control, autopilots.
 - [On the Time and Energy Optimality Trade-offs in Zero Vibration Input Shaping Design Problems](/research-forge-aerospace-site/papers/2612-30932/index.md) — score 0.260
 - [Probabilistic Reconstruction of Cosmic Fields from Galaxy Point-Cloud Data](/research-forge-aerospace-site/papers/2612-30936/index.md) — score 0.274
 - [A Kyle-Back mean-field model with a large population of insiders](/research-forge-aerospace-site/papers/2612-30973/index.md) — score 0.274
-- [Invisible solutions for Schrödinger and wave equations II. Geometric control](/research-forge-aerospace-site/papers/2612-30996/index.md) — score 0.306
+- [Invisible solutions for Schrödinger and wave equations II. Geometric control](/research-forge-aerospace-site/papers/2612-30996/index.md) — score 0.303
 - [Calibrating $\textit{on-site}$ the nuclear recoil energy scale of dark matter detectors: the ANAIS-112 case](/research-forge-aerospace-site/papers/2612-31008/index.md) — score 0.276
 - [Learning-Based Cost Functions for Improved Autonomous Navigation in Confined Terrains](/research-forge-aerospace-site/papers/2612-31010/index.md) — score 0.275
 - [A Residential Heat-Pump Virtual Power Plant: Scalable Flexibility Aggregation and Dispatch for Wholesale Markets](/research-forge-aerospace-site/papers/2612-31039/index.md) — score 0.270
 - [Robust neural inference for gravitational waves through test-time adaptation](/research-forge-aerospace-site/papers/2612-31042/index.md) — score 0.279
-- [The R-Matrix Method: Future Applications for Laboratory and Astrophysical Plasma Sources](/research-forge-aerospace-site/papers/2612-31044/index.md) — score 0.300
+- [The R-Matrix Method: Future Applications for Laboratory and Astrophysical Plasma Sources](/research-forge-aerospace-site/papers/2612-31044/index.md) — score 0.297
 - [MockKATs: Comparing mock MeerKAT HI-21cm samples to MIGHTEE-HI galaxies](/research-forge-aerospace-site/papers/2612-31050/index.md) — score 0.273
 - [ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback](/research-forge-aerospace-site/papers/2612-31059/index.md) — score 0.279
-- [WFR-FM Revisited: Incorporating Pure Birth and Death Trajectories of Single Cells](/research-forge-aerospace-site/papers/2612-31067/index.md) — score 0.320
+- [WFR-FM Revisited: Incorporating Pure Birth and Death Trajectories of Single Cells](/research-forge-aerospace-site/papers/2612-31067/index.md) — score 0.317
 - [From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation](/research-forge-aerospace-site/papers/2612-31068/index.md) — score 0.284
 - [Designing JEPAs for Control: Spectral Geometry and Controllable Affine Dynamics](/research-forge-aerospace-site/papers/2612-31136/index.md) — score 0.282
 - [Scaling N-1 Topology Control by Area Decomposition with a Bounded Interaction](/research-forge-aerospace-site/papers/2612-31137/index.md) — score 0.279
 - [GFC: Geometry-First Corruption for Generative Imitation Learning](/research-forge-aerospace-site/papers/2612-31145/index.md) — score 0.282
 - [Globally Convergent Federated LQR for Heterogeneous Dynamics](/research-forge-aerospace-site/papers/2612-31165/index.md) — score 0.280
-- [Walking and Running on Yielding and Fluidizing Ground](/research-forge-aerospace-site/papers/2612-31180/index.md) — score 0.356
+- [Walking and Running on Yielding and Fluidizing Ground](/research-forge-aerospace-site/papers/2612-31180/index.md) — score 0.353
 - [Scheduling Independent Tasks on a Platform only Supplied by Solar Panels and a Battery](/research-forge-aerospace-site/papers/2612-31181/index.md) — score 0.275
-- [Oracle complexity lower bounds for approximating fixed points of weakly contractive $\ell_p$ maps](/research-forge-aerospace-site/papers/2612-31196/index.md) — score 0.299
+- [Oracle complexity lower bounds for approximating fixed points of weakly contractive $\ell_p$ maps](/research-forge-aerospace-site/papers/2612-31196/index.md) — score 0.296
 - [Refusal Does Not Reliably Generalize When Models Are Embodied](/research-forge-aerospace-site/papers/2612-31228/index.md) — score 0.269
 - [An analytic model of the vortex coronagraph](/research-forge-aerospace-site/papers/2612-31235/index.md) — score 0.278
 - [Bernstein Shape Maps for Smooth Soft-Robot Planning with Continuous Clearance Bounds](/research-forge-aerospace-site/papers/2612-31283/index.md) — score 0.275
@@ -45,9 +45,9 @@ GNC, state estimation, flight control, autopilots.
 - [Theory and simulation of polychromatic laser guide star return flux](/research-forge-aerospace-site/papers/2612-35026/index.md) — score 0.280
 - [Mixture of Components (MoC): Composable Models and Efficient Serving for Long-Horizon Physical AI Inference](/research-forge-aerospace-site/papers/2612-35034/index.md) — score 0.281
 - [Eigenstate-Aligned Constraint-Typed Quantum Mixers for Hardware-Aware Constrained Optimization](/research-forge-aerospace-site/papers/2612-35036/index.md) — score 0.288
-- [Measuring progress in embodied AI for autonomous scientific experimentation](/research-forge-aerospace-site/papers/2612-35038/index.md) — score 0.288
+- [Measuring progress in embodied AI for autonomous scientific experimentation](/research-forge-aerospace-site/papers/2612-35038/index.md) — score 0.284
 - [The role of cm-scale mixing for very fast cloud microphysical reactions](/research-forge-aerospace-site/papers/2612-35050/index.md) — score 0.287
-- [Preparing for Humanoid Robot Integration in Construction Sites: Autonomy, Operational Integration, and Safety Management](/research-forge-aerospace-site/papers/2612-35051/index.md) — score 0.290
+- [Preparing for Humanoid Robot Integration in Construction Sites: Autonomy, Operational Integration, and Safety Management](/research-forge-aerospace-site/papers/2612-35051/index.md) — score 0.286
 - [Electron neutrinos from a nearby supernova: Spectral reconstruction and mass ordering sensitivity with a ton-scale GAGG detector](/research-forge-aerospace-site/papers/2612-35062/index.md) — score 0.283
 - [Whencananoptimal control be learned from noisy data? Adichotomy for parabolic equations with an unknown potential](/research-forge-aerospace-site/papers/2612-35069/index.md) — score 0.284
 - [Vision-Aided IMU Calibrator: Robust On-body IMU Calibration from a Single Video](/research-forge-aerospace-site/papers/2612-35134/index.md) — score 0.281
@@ -55,18 +55,41 @@ GNC, state estimation, flight control, autopilots.
 - [REARVIEW: A Memory-Augmented World-Action Model with Key-Moment Lookahead for Humanoid Whole-Body Manipulation](/research-forge-aerospace-site/papers/2612-35153/index.md) — score 0.282
 - [Well-Posedness of Degenerate Equilibrium Hamilton--Jacobi--Bellman Equations](/research-forge-aerospace-site/papers/2612-35173/index.md) — score 0.284
 - [DR-JEPA: Dead Reckoning with JEPA World Models for Long-Horizon Manipulation under Unreliable Vision](/research-forge-aerospace-site/papers/2612-35193/index.md) — score 0.282
-- [HoloAgent-1 Technical Report](/research-forge-aerospace-site/papers/2612-35204/index.md) — score 0.293
-- [STORM: Semantic Topological Object Retrieval and Mapping using Vision-Language Models](/research-forge-aerospace-site/papers/2612-35226/index.md) — score 0.293
-- [From Dive to Rise: Motion-Driven Humanoid Goalkeeping with Diving Saves and Whole-Body Recovery](/research-forge-aerospace-site/papers/2612-35238/index.md) — score 0.307
+- [HoloAgent-1 Technical Report](/research-forge-aerospace-site/papers/2612-35204/index.md) — score 0.289
+- [STORM: Semantic Topological Object Retrieval and Mapping using Vision-Language Models](/research-forge-aerospace-site/papers/2612-35226/index.md) — score 0.289
+- [From Dive to Rise: Motion-Driven Humanoid Goalkeeping with Diving Saves and Whole-Body Recovery](/research-forge-aerospace-site/papers/2612-35238/index.md) — score 0.303
 - [Architecting water into silicon and silica](/research-forge-aerospace-site/papers/2612-35275/index.md) — score 0.286
 - [Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration](/research-forge-aerospace-site/papers/2612-35284/index.md) — score 0.286
-- [FlowCloth: Real-Time Cloth State Estimation for Robotic Manipulation via Conditional Flow Matching](/research-forge-aerospace-site/papers/2612-35292/index.md) — score 0.343
-- [Project MoMaInf: Towards Scaling and Standardizing Sandbox Infrastructure for Embodied Agents](/research-forge-aerospace-site/papers/2612-35350/index.md) — score 0.309
+- [FlowCloth: Real-Time Cloth State Estimation for Robotic Manipulation via Conditional Flow Matching](/research-forge-aerospace-site/papers/2612-35292/index.md) — score 0.339
+- [Project MoMaInf: Towards Scaling and Standardizing Sandbox Infrastructure for Embodied Agents](/research-forge-aerospace-site/papers/2612-35350/index.md) — score 0.306
 - [CoLM: Controllable Generation for Text-Driven Humanoid Loco-Manipulation](/research-forge-aerospace-site/papers/2612-35354/index.md) — score 0.282
 - [Sharing the Sidewalk by Design: Exploring Universal Design Principles for Last-Mile Delivery Robots with and for People of Diverse Abilities](/research-forge-aerospace-site/papers/2612-35364/index.md) — score 0.283
 - [Touch Has Memory: Learning Shared Response Models for Few-Shot Calibration of Soft Tactile Sensors](/research-forge-aerospace-site/papers/2612-35391/index.md) — score 0.285
 - [Simultaneous Estimation and Uncertainty Quantification for Physics-Constrained Machine Learning using Variational Inference](/research-forge-aerospace-site/papers/2612-35431/index.md) — score 0.280
-- [DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation](/research-forge-aerospace-site/papers/2612-35449/index.md) — score 0.290
-- [Adaptability-Aware Task and Motion Planning for Reliable Execution under Uncertainty](/research-forge-aerospace-site/papers/2612-35510/index.md) — score 0.292
-- [Driving-LRM: 4D Large Reconstruction Model for Driving Scenes](/research-forge-aerospace-site/papers/2612-35513/index.md) — score 0.295
+- [DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation](/research-forge-aerospace-site/papers/2612-35449/index.md) — score 0.286
+- [Adaptability-Aware Task and Motion Planning for Reliable Execution under Uncertainty](/research-forge-aerospace-site/papers/2612-35510/index.md) — score 0.288
+- [Driving-LRM: 4D Large Reconstruction Model for Driving Scenes](/research-forge-aerospace-site/papers/2612-35513/index.md) — score 0.291
 - [Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots](/research-forge-aerospace-site/papers/2612-35514/index.md) — score 0.287
+- [When World Models Stall: Execution-Conditioned Planning in Latent Space](/research-forge-aerospace-site/papers/2612-37206/index.md) — score 0.392
+- [A Big BARK for a TinyDog: Kinematic Instinct for Locomotion and Recovery](/research-forge-aerospace-site/papers/2612-37229/index.md) — score 0.303
+- [StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents](/research-forge-aerospace-site/papers/2612-37232/index.md) — score 0.371
+- [Exploring Simple Emergent Intelligence through Organic Learning](/research-forge-aerospace-site/papers/2612-37237/index.md) — score 0.387
+- [Optimal Oracle Complexity across All Dimensions with Quadratic Work per Iteration](/research-forge-aerospace-site/papers/2612-37288/index.md) — score 0.286
+- [Error analysis of PINNs for HJB equations via forward-backward splitting](/research-forge-aerospace-site/papers/2612-37292/index.md) — score 0.291
+- [Procedural Small-Body Generation and Camera-Driven Image Modeling](/research-forge-aerospace-site/papers/2612-37317/index.md) — score 0.296
+- [AgenDexGrasp: Universal Dexterous Grasping with Agent-Learned Skills](/research-forge-aerospace-site/papers/2612-37328/index.md) — score 0.294
+- [Distributed sequential simulation-based inference for massive black hole binaries](/research-forge-aerospace-site/papers/2612-37416/index.md) — score 0.387
+- [Data-Driven Sizing and Network Feasibility of Electric Regional Aircraft](/research-forge-aerospace-site/papers/2612-37420/index.md) — score 0.285
+- [Human-Inspired Perception Memory for Service Robots: Learning Places and Exit Views from a Single Guided Tour](/research-forge-aerospace-site/papers/2612-37427/index.md) — score 0.297
+- [Multimodal Unstructured Drive (MUDrive)](/research-forge-aerospace-site/papers/2612-37446/index.md) — score 0.294
+- [Fast Machine Learning for Science: A Roadmap](/research-forge-aerospace-site/papers/2612-37467/index.md) — score 0.331
+- [Conditional Gradient Methods with Weighted Averaged Gradients for Multiobjective Optimization](/research-forge-aerospace-site/papers/2612-37490/index.md) — score 0.332
+- [Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?](/research-forge-aerospace-site/papers/2612-37522/index.md) — score 0.290
+- [Prospects for Exoplanet Atmospheric Characterization with the Proposed 13.7 m National Large Optical-Infrared Telescope (NLOT)](/research-forge-aerospace-site/papers/2612-37523/index.md) — score 0.339
+- [Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model](/research-forge-aerospace-site/papers/2612-37544/index.md) — score 0.288
+- [CooperTrace: Cooperative Multi-Modal End-to-End Motion Prediction via V2X Communication](/research-forge-aerospace-site/papers/2612-37560/index.md) — score 0.290
+- [Toward Disturbance Intelligence: Understanding, Reconstruction, and Utilization of Disturbances in Fixed-Wing Aircraft](/research-forge-aerospace-site/papers/2612-37564/index.md) — score 0.286
+- [Exoplanet atmospheric characterization with ELT/MICADO through simulated long-slit spectroscopy of AF Lep b](/research-forge-aerospace-site/papers/2612-37662/index.md) — score 0.290
+- [Validating Gaia's Cold Jupiters around Hot Stars with Pulsation Timing](/research-forge-aerospace-site/papers/2612-37695/index.md) — score 0.316
+- [Shape from Radar: Panoramic Point Splatting for 3D Geometry and Novel Views from Rotating mmWave Radar Apertures](/research-forge-aerospace-site/papers/2612-37699/index.md) — score 0.290
+- [Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction](/research-forge-aerospace-site/papers/2612-37736/index.md) — score 0.296

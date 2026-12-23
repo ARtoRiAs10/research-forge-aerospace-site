@@ -4,7 +4,7 @@
 - Authors: Iván del Pino, Anaís Garrell, Alberto Sanfeliu
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #21 · Score: 0.2928
+- Rank: #46 · Score: 0.2890
 - Topics: Guidance, Navigation & Control, Aeroacoustics, Aerodynamics & CFD, Orbital Mechanics
 
 ## Abstract

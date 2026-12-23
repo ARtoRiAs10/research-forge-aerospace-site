@@ -4,7 +4,7 @@
 - Authors: Vassilis Theofilis
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #22 · Score: 0.2920
+- Rank: #48 · Score: 0.2882
 - Topics: Aerodynamics & CFD, Aeroacoustics, Hypersonics
 
 ## Abstract

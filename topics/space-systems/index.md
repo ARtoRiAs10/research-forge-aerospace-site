@@ -4,3 +4,5 @@ Spacecraft systems, propulsion, thermal, operations and mission design.
 
 - [A mazing swarm transports a payload to target using embodied and decentralized interactions](/research-forge-aerospace-site/papers/2612-30835/index.md) — score 0.268
 - [A Residential Heat-Pump Virtual Power Plant: Scalable Flexibility Aggregation and Dispatch for Wholesale Markets](/research-forge-aerospace-site/papers/2612-31039/index.md) — score 0.270
+- [Procedural Small-Body Generation and Camera-Driven Image Modeling](/research-forge-aerospace-site/papers/2612-37317/index.md) — score 0.296
+- [Data-Driven Sizing and Network Feasibility of Electric Regional Aircraft](/research-forge-aerospace-site/papers/2612-37420/index.md) — score 0.285

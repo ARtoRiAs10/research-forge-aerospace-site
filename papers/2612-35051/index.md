@@ -4,7 +4,7 @@
 - Authors: Sihoo Yoon, Kanghyeok Yang, Changbum Ryan Ahn, Namgyun Kim
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #25 · Score: 0.2902
+- Rank: #53 · Score: 0.2865
 - Topics: Aerodynamics & CFD, UAV & Autonomy, Guidance, Navigation & Control, Structures & Composites
 
 ## Abstract

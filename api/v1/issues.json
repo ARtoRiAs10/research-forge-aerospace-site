@@ -4,75 +4,75 @@
     {
       "week": "2026-W52",
       "title": "Weekly Letter — 2026-W52",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "paper_ids": [
         "2612.30655",
+        "2612.37206",
+        "2612.37516",
+        "2612.37416",
+        "2612.37237",
+        "2612.37232",
         "2612.35281",
         "2612.30861",
         "2612.35027",
         "2612.31180",
+        "2612.37523",
         "2612.35292",
+        "2612.37490",
+        "2612.37467",
+        "2612.37721",
         "2612.35283",
         "2612.31067",
+        "2612.37695",
+        "2612.37220",
         "2612.30671",
         "2612.30920",
         "2612.30665",
+        "2612.37428",
         "2612.35350",
+        "2612.37229",
         "2612.35238",
         "2612.30996",
         "2612.35039",
+        "2612.37427",
         "2612.31044",
+        "2612.37317",
+        "2612.37736",
         "2612.30683",
         "2612.31196",
+        "2612.37450",
+        "2612.37328",
+        "2612.37446",
         "2612.35513",
+        "2612.37209",
+        "2612.37292",
+        "2612.37560",
+        "2612.37699",
+        "2612.37522",
+        "2612.37662",
         "2612.35204",
         "2612.35226",
+        "2612.37544",
         "2612.35249",
         "2612.35510",
+        "2612.37400",
+        "2612.37610",
         "2612.31025",
         "2612.35051",
         "2612.35449",
-        "2612.35038",
-        "2612.35036",
-        "2612.35045",
-        "2612.31070",
-        "2612.35514",
-        "2612.35050",
-        "2612.35023",
-        "2612.31324",
-        "2612.30883",
-        "2612.35275",
-        "2612.35284",
-        "2612.35391",
-        "2612.35346",
-        "2612.31068",
-        "2612.35173",
-        "2612.30970",
-        "2612.35069",
-        "2612.35364",
-        "2612.30759",
-        "2612.35062",
-        "2612.30857",
-        "2612.35193",
-        "2612.31136",
-        "2612.35153",
-        "2612.31145",
-        "2612.35170",
-        "2612.35354",
-        "2612.35034",
-        "2612.35134",
-        "2612.35237",
-        "2612.35431",
-        "2612.35138",
-        "2612.35352",
-        "2612.35026"
+        "2612.37315",
+        "2612.37564",
+        "2612.37288",
+        "2612.37710",
+        "2612.37420",
+        "2612.35038"
       ],
       "top_picks": [
         {
           "paper_id": "2612.30655",
           "rank": 1,
           "title": "AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation",
-          "score": 0.397212,
+          "score": 0.393619,
           "topics": [
             "uav-autonomy",
             "guidance-navigation-control",
@@ -81,50 +81,50 @@
           "one_line": "We relate the choice of descent site to the final hover position and analyze 1,750 decisions to distinguish tracking errors from missed approaches and incorrect stops."
         },
         {
-          "paper_id": "2612.35281",
+          "paper_id": "2612.37206",
           "rank": 2,
-          "title": "Atom Interferometry: Gravitational-Wave Background and Cosmological Chirality",
-          "score": 0.371691,
+          "title": "When World Models Stall: Execution-Conditioned Planning in Latent Space",
+          "score": 0.392313,
           "topics": [
-            "aeroacoustics",
+            "guidance-navigation-control",
             "aerodynamics-cfd"
           ],
-          "one_line": "We compute the sensitivity of terrestrial detector pairs to the isotropic intensity (Stokes $I$) and circular polarization (Stokes $V$) of the background, comparing configurations drawn from AION-100,"
+          "one_line": "It remembers stalled states to discourage revisits without penalizing the goal, and temporarily increases the weight of unfinished proprioceptive goal components."
         },
         {
-          "paper_id": "2612.30861",
+          "paper_id": "2612.37516",
           "rank": 3,
-          "title": "Latent-Space Action Optimization under Implicit Constraints for Robotic Manipulation",
-          "score": 0.371215,
+          "title": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
+          "score": 0.389909,
           "topics": [
             "aerodynamics-cfd"
           ],
-          "one_line": "Experiments on the real-world and contact-rich block assembly task demonstrate that the learned decoder preserves constraints' feasibility at high rates of about more than 97% across all phases."
+          "one_line": "Robot-Use Agents (RUAs) pair a foundation model with a software harness of code, skills, and memory, enabling iterative self-improvement through physical trial and error."
         }
       ],
       "rising_topics": [
         {
           "topic": "guidance-navigation-control",
-          "count": 42
+          "count": 41
         },
         {
           "topic": "aerodynamics-cfd",
-          "count": 42
+          "count": 41
         },
         {
           "topic": "uav-autonomy",
           "count": 14
         },
         {
-          "topic": "ml-flight-dynamics",
+          "topic": "aeroacoustics",
           "count": 10
         },
         {
-          "topic": "aeroacoustics",
+          "topic": "ml-flight-dynamics",
           "count": 8
         }
       ],
-      "text": "Weekly Letter 2026-W52: 60 papers ranked. Top picks: #1 AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation; #2 Atom Interferometry: Gravitational-Wave Background and Cosmological Chirality; #3 Latent-Space Action Optimization under Implicit Constraints for Robotic Manipulation. Active topics: guidance-navigation-control (42), aerodynamics-cfd (42), uav-autonomy (14), ml-flight-dynamics (10), aeroacoustics (8).",
+      "text": "Weekly Letter 2026-W52: 60 papers ranked. Top picks: #1 AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation; #2 When World Models Stall: Execution-Conditioned Planning in Latent Space; #3 RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents. Active topics: guidance-navigation-control (41), aerodynamics-cfd (41), uav-autonomy (14), aeroacoustics (10), ml-flight-dynamics (8).",
       "issue_number": 1
     }
   ]

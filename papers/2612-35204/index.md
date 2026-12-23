@@ -4,7 +4,7 @@
 - Authors: Xiaolin Zhou, Tingyang Xiao, Pengna Li, Jialiang Han, Boyang Yu, Zhijie Ni, Liu Liu, Yucheng Wang, Zhizhong Su
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #20 · Score: 0.2930
+- Rank: #45 · Score: 0.2892
 - Topics: Guidance, Navigation & Control, Aerodynamics & CFD
 
 ## Abstract

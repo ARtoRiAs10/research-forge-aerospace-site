@@ -2,9 +2,10 @@
 
 ## Datasets mentioned
 
-- MATH (6 papers)
+- MATH (9 papers)
 - GLUE (1 papers)
 - ImageNet (1 papers)
+- MNIST (1 papers)
 - PhysicalAI-AV (1 papers)
 - TRTM (1 papers)
 - This (1 papers)

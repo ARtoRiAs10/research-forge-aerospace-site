@@ -4,36 +4,38 @@
 
 Weekly screened research for the Aerospace Engineering domain. Every page has a Markdown twin (append `index.md` to the route). JSON for everything: `/research-forge-aerospace-site/api/v1/index.json`.
 
-Counts: 128 papers, 9 topics, 4 prototypes, 1 repositories, 1 issue(s).
+Counts: 188 papers, 9 topics, 6 prototypes, 7 repositories, 1 issue(s).
 
 ## This week
 
-- [Weekly Letter — 2026-W52](/research-forge-aerospace-site/issues/2026-W52/index.md): Weekly Letter 2026-W52: 60 papers ranked. Top picks: #1 AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation; #2 Atom Interferometry: Gravitational-Wave Background and Cosmological Chirality; #3 Latent-Space Action Optimization under Implicit Constraints for Robotic Manipulation. Active topics: guidance-navigation-control (42), aerodynamics-cfd (42), uav-autonomy (14), ml-flight-dynamics (10), aeroacoustics (8).
+- [Weekly Letter — 2026-W52](/research-forge-aerospace-site/issues/2026-W52/index.md): Weekly Letter 2026-W52: 60 papers ranked. Top picks: #1 AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation; #2 When World Models Stall: Execution-Conditioned Planning in Latent Space; #3 RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents. Active topics: guidance-navigation-control (41), aerodynamics-cfd (41), uav-autonomy (14), aeroacoustics (10), ml-flight-dynamics (8).
 
 ## Topics
 
-- [Aerodynamics & CFD](/research-forge-aerospace-site/topics/aerodynamics-cfd/index.md): 68 papers. Fluid dynamics, CFD methods, airfoils, wings and flow control.
-- [Guidance, Navigation & Control](/research-forge-aerospace-site/topics/guidance-navigation-control/index.md): 68 papers. GNC, state estimation, flight control, autopilots.
-- [Orbital Mechanics](/research-forge-aerospace-site/topics/orbital-mechanics/index.md): 4 papers. Astrodynamics, orbit determination, transfer design, constellation.
-- [Structures & Composites](/research-forge-aerospace-site/topics/structures-composites/index.md): 11 papers. Lightweight structures, composite materials, aeroelasticity, fatigue.
-- [UAV & Autonomy](/research-forge-aerospace-site/topics/uav-autonomy/index.md): 21 papers. Unmanned aerial vehicles, planning, perception and multi-agent autonomy.
-- [Space Systems](/research-forge-aerospace-site/topics/space-systems/index.md): 2 papers. Spacecraft systems, propulsion, thermal, operations and mission design.
-- [Hypersonics](/research-forge-aerospace-site/topics/hypersonics/index.md): 6 papers. High-speed flows, scramjets, thermal protection and reentry.
-- [Aeroacoustics](/research-forge-aerospace-site/topics/aeroacoustics/index.md): 12 papers. Noise generation and propagation from aerodynamic flows and rotors.
-- [ML for Flight Dynamics](/research-forge-aerospace-site/topics/ml-flight-dynamics/index.md): 14 papers. Learned surrogates, system identification and RL for aerospace dynamics.
+- [Aerodynamics & CFD](/research-forge-aerospace-site/topics/aerodynamics-cfd/index.md): 89 papers. Fluid dynamics, CFD methods, airfoils, wings and flow control.
+- [Guidance, Navigation & Control](/research-forge-aerospace-site/topics/guidance-navigation-control/index.md): 91 papers. GNC, state estimation, flight control, autopilots.
+- [Orbital Mechanics](/research-forge-aerospace-site/topics/orbital-mechanics/index.md): 7 papers. Astrodynamics, orbit determination, transfer design, constellation.
+- [Structures & Composites](/research-forge-aerospace-site/topics/structures-composites/index.md): 15 papers. Lightweight structures, composite materials, aeroelasticity, fatigue.
+- [UAV & Autonomy](/research-forge-aerospace-site/topics/uav-autonomy/index.md): 27 papers. Unmanned aerial vehicles, planning, perception and multi-agent autonomy.
+- [Space Systems](/research-forge-aerospace-site/topics/space-systems/index.md): 4 papers. Spacecraft systems, propulsion, thermal, operations and mission design.
+- [Hypersonics](/research-forge-aerospace-site/topics/hypersonics/index.md): 8 papers. High-speed flows, scramjets, thermal protection and reentry.
+- [Aeroacoustics](/research-forge-aerospace-site/topics/aeroacoustics/index.md): 19 papers. Noise generation and propagation from aerodynamic flows and rotors.
+- [ML for Flight Dynamics](/research-forge-aerospace-site/topics/ml-flight-dynamics/index.md): 17 papers. Learned surrogates, system identification and RL for aerospace dynamics.
 
 ## Top papers
 
-- [AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation](/research-forge-aerospace-site/papers/2612-30655/index.md) — score 0.397, 0 citations
-- [Atom Interferometry: Gravitational-Wave Background and Cosmological Chirality](/research-forge-aerospace-site/papers/2612-35281/index.md) — score 0.372, 0 citations
-- [Latent-Space Action Optimization under Implicit Constraints for Robotic Manipulation](/research-forge-aerospace-site/papers/2612-30861/index.md) — score 0.371, 0 citations
-- [AgriVFMBench: Are Vision Foundation Models Ready for Agricultural Robots in the Field?](/research-forge-aerospace-site/papers/2612-35027/index.md) — score 0.368, 0 citations
-- [Walking and Running on Yielding and Fluidizing Ground](/research-forge-aerospace-site/papers/2612-31180/index.md) — score 0.356, 7 citations
+- [AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation](/research-forge-aerospace-site/papers/2612-30655/index.md) — score 0.394, 0 citations
+- [When World Models Stall: Execution-Conditioned Planning in Latent Space](/research-forge-aerospace-site/papers/2612-37206/index.md) — score 0.392, 0 citations
+- [RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents](/research-forge-aerospace-site/papers/2612-37516/index.md) — score 0.390, 0 citations
+- [Distributed sequential simulation-based inference for massive black hole binaries](/research-forge-aerospace-site/papers/2612-37416/index.md) — score 0.387, 0 citations
+- [Exploring Simple Emergent Intelligence through Organic Learning](/research-forge-aerospace-site/papers/2612-37237/index.md) — score 0.387, 0 citations
 
 ## Prototypes
 
 - [AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation](/research-forge-aerospace-site/prototypes/2612-30655/index.md): template `kalman_navigation`, status not_attempted
+- [When World Models Stall: Execution-Conditioned Planning in Latent Space](/research-forge-aerospace-site/prototypes/2612-37206/index.md): template `kalman_navigation`, status not_attempted
 - [FlowCloth: Real-Time Cloth State Estimation for Robotic Manipulation via Conditional Flow Matching](/research-forge-aerospace-site/prototypes/2612-35292/index.md): template `kalman_navigation`, status not_attempted
+- [Fast Machine Learning for Science: A Roadmap](/research-forge-aerospace-site/prototypes/2612-37467/index.md): template `airfoil_surrogate`, status not_attempted
 - [The R-Matrix Method: Future Applications for Laboratory and Astrophysical Plasma Sources](/research-forge-aerospace-site/prototypes/2612-31044/index.md): template `airfoil_surrogate`, status not_attempted
 - [Well-Posedness of Degenerate Equilibrium Hamilton--Jacobi--Bellman Equations](/research-forge-aerospace-site/prototypes/2612-35173/index.md): template `trajectory_optimizer`, status not_attempted
 

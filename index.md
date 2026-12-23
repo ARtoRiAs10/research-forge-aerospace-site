@@ -2,15 +2,15 @@
 
 > Aerospace research: aerodynamics and CFD, guidance/navigation/control, orbital mechanics, structures and composites, UAV autonomy, space systems, hypersonics, aeroacoustics, and machine learning for flight dynamics.
 
-Week: 2026-W52 · Papers: 128 · Prototypes: 4 · Topics: 9
+Week: 2026-W52 · Papers: 188 · Prototypes: 6 · Topics: 9
 
 ## Top picks
 
-- [1. AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation](/research-forge-aerospace-site/papers/2612-30655/index.md) — score 0.397
-- [2. Atom Interferometry: Gravitational-Wave Background and Cosmological Chirality](/research-forge-aerospace-site/papers/2612-35281/index.md) — score 0.372
-- [3. Latent-Space Action Optimization under Implicit Constraints for Robotic Manipulation](/research-forge-aerospace-site/papers/2612-30861/index.md) — score 0.371
-- [4. AgriVFMBench: Are Vision Foundation Models Ready for Agricultural Robots in the Field?](/research-forge-aerospace-site/papers/2612-35027/index.md) — score 0.368
-- [5. Walking and Running on Yielding and Fluidizing Ground](/research-forge-aerospace-site/papers/2612-31180/index.md) — score 0.356
+- [1. AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation](/research-forge-aerospace-site/papers/2612-30655/index.md) — score 0.394
+- [2. When World Models Stall: Execution-Conditioned Planning in Latent Space](/research-forge-aerospace-site/papers/2612-37206/index.md) — score 0.392
+- [3. RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents](/research-forge-aerospace-site/papers/2612-37516/index.md) — score 0.390
+- [4. Distributed sequential simulation-based inference for massive black hole binaries](/research-forge-aerospace-site/papers/2612-37416/index.md) — score 0.387
+- [5. Exploring Simple Emergent Intelligence through Organic Learning](/research-forge-aerospace-site/papers/2612-37237/index.md) — score 0.387
 
 ## Pages
 

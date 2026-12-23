@@ -4,7 +4,7 @@
     "datasets": [
       {
         "name": "MATH",
-        "count": 6
+        "count": 9
       },
       {
         "name": "GLUE",
@@ -12,6 +12,10 @@
       },
       {
         "name": "ImageNet",
+        "count": 1
+      },
+      {
+        "name": "MNIST",
         "count": 1
       },
       {

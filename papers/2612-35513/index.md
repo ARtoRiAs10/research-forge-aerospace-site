@@ -4,7 +4,7 @@
 - Authors: Junge Zhang, Yanqi Jia, Runze Liao, Xiangbo Gao, Zhengzhong Tu, Jiachen Li
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #19 · Score: 0.2947
+- Rank: #38 · Score: 0.2909
 - Topics: UAV & Autonomy, Guidance, Navigation & Control, Aerodynamics & CFD
 
 ## Abstract
