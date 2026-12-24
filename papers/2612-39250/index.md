@@ -1,0 +1,16 @@
+# ReDO: Radar Ego-Velocity Estimation by Learning and Refining Doppler Evidence
+
+- Paper: [2612.39250](https://arxiv.org/abs/2612.39250v1)
+- Authors: Tingwei Chen, Yingqi Wang, Min Xu
+- Published: 2026-12-23 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+Ego-velocity is a key input to the odometry of hand-held devices, robots and micro-mobility vehicles. Single-chip mmWave radar measures it from the Doppler of the static world, which forms a cosine ridge in the Doppler-azimuth spectrum. End-to-end networks have to learn this geometry from data, generalize poorly to other radar configurations and degrade under Doppler aliasing, and least-squares methods assign each cell a direction that the narrow array of a single-chip radar cannot resolve. We present ReDO, which keeps the geometry exact and learns only which cells to trust. A parameter-free ridge voting layer turns a learned per-cell evidence map into a posterior over the full velocity grid, aliasing included, and is trained with frame-level labels. One refinement step back-projects this posterior onto the spectrum to separate the heading, encoded at the zero-Doppler crossings, from velocity-independent leakage. On Radarize, IQ-1M and ColoRadar, ReDO lowers the median error of the best published learned baseline by 19-50% with 340 to 410 times fewer parameters, and above the unambiguous velocity its error exceeds 0.5 m/s on at most 0.5% of the frames, against up to 79% for published learned methods. Transferred between datasets with frozen weights and the calibrated geometry of the target radar, it keeps the speed scale, has the lowest median error among the learned methods in seven of eight pairs, and between ColoRadar and the walking data of IQ-1M its gross-error rate stays at most 1.1%. On our own radar platform it estimates the speed zero-shot, comparable to the best baselines.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

@@ -4,7 +4,7 @@
 - Authors: Timo Reis
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #28 · Score: 0.2988
+- Rank: #47 · Score: 0.2951
 - Topics: Aerodynamics & CFD
 
 ## Abstract

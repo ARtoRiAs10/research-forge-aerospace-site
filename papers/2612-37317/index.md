@@ -4,7 +4,7 @@
 - Authors: Umberto Mondini, Paolo Panicucci, Oscar Fuentes-Muñoz, Francesco Topputo
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #31 · Score: 0.2961
+- Rank: #54 · Score: 0.2923
 - Topics: Space Systems, Guidance, Navigation & Control, Aerodynamics & CFD
 
 ## Abstract

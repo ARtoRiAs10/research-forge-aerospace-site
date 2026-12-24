@@ -2,15 +2,15 @@
 
 > Aerospace research: aerodynamics and CFD, guidance/navigation/control, orbital mechanics, structures and composites, UAV autonomy, space systems, hypersonics, aeroacoustics, and machine learning for flight dynamics.
 
-Week: 2026-W52 · Papers: 188 · Prototypes: 6 · Topics: 9
+Week: 2026-W52 · Papers: 248 · Prototypes: 8 · Topics: 9
 
 ## Top picks
 
-- [1. AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation](/research-forge-aerospace-site/papers/2612-30655/index.md) — score 0.394
-- [2. When World Models Stall: Execution-Conditioned Planning in Latent Space](/research-forge-aerospace-site/papers/2612-37206/index.md) — score 0.392
-- [3. RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents](/research-forge-aerospace-site/papers/2612-37516/index.md) — score 0.390
-- [4. Distributed sequential simulation-based inference for massive black hole binaries](/research-forge-aerospace-site/papers/2612-37416/index.md) — score 0.387
-- [5. Exploring Simple Emergent Intelligence through Organic Learning](/research-forge-aerospace-site/papers/2612-37237/index.md) — score 0.387
+- [1. Exploiting Continuous and Morphological Symmetries for Learning Quadrotor Dynamics](/research-forge-aerospace-site/papers/2612-39153/index.md) — score 0.426
+- [2. Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance](/research-forge-aerospace-site/papers/2612-39707/index.md) — score 0.420
+- [3. DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models](/research-forge-aerospace-site/papers/2612-39173/index.md) — score 0.394
+- [4. Variational Imaging with Total Deep Variation: A Foundational Regularizer for Inverse Problems](/research-forge-aerospace-site/papers/2612-39524/index.md) — score 0.391
+- [5. AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation](/research-forge-aerospace-site/papers/2612-30655/index.md) — score 0.390
 
 ## Pages
 

@@ -4,7 +4,7 @@
 - Authors: Praveen Kumar, K. R. Guruprasad, Tushar Sandhan
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #29 · Score: 0.2973
+- Rank: #49 · Score: 0.2935
 - Topics: UAV & Autonomy, Guidance, Navigation & Control
 
 ## Abstract

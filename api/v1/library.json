@@ -4,10 +4,18 @@
     "datasets": [
       {
         "name": "MATH",
-        "count": 9
+        "count": 12
+      },
+      {
+        "name": "DR2full",
+        "count": 1
       },
       {
         "name": "GLUE",
+        "count": 1
+      },
+      {
+        "name": "IQ1M",
         "count": 1
       },
       {

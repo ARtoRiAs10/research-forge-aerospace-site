@@ -4,7 +4,7 @@
 - Authors: Robin Courant, Vicky Kalogeiton, Iasonas Kokkinos
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #32 · Score: 0.2959
+- Rank: #57 · Score: 0.2921
 - Topics: UAV & Autonomy, ML for Flight Dynamics, Guidance, Navigation & Control, Aerodynamics & CFD
 
 ## Abstract

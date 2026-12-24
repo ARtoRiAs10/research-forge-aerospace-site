@@ -4,7 +4,7 @@
 - Authors: Saba Shalamberidze, Azadeh Maleknejad, Dmitri E. Kharzeev
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #7 · Score: 0.3679
+- Rank: #12 · Score: 0.3642
 - Topics: Aeroacoustics, Aerodynamics & CFD
 
 ## Abstract

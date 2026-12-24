@@ -13,11 +13,16 @@ Noise generation and propagation from aerodynamic flows and rotors.
 - [STORM: Semantic Topological Object Retrieval and Mapping using Vision-Language Models](/research-forge-aerospace-site/papers/2612-35226/index.md) — score 0.289
 - [CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models](/research-forge-aerospace-site/papers/2612-35237/index.md) — score 0.281
 - [A unified non-equilibrium thermodynamic relative-entropy theory of instability mechanisms in continuum and rarefied flows](/research-forge-aerospace-site/papers/2612-35249/index.md) — score 0.288
-- [Atom Interferometry: Gravitational-Wave Background and Cosmological Chirality](/research-forge-aerospace-site/papers/2612-35281/index.md) — score 0.368
+- [Atom Interferometry: Gravitational-Wave Background and Cosmological Chirality](/research-forge-aerospace-site/papers/2612-35281/index.md) — score 0.364
 - [Perfect adaptation, fluctuations and causal ordering: Regime 2b for nonlinear dynamical systems](/research-forge-aerospace-site/papers/2612-37209/index.md) — score 0.291
 - [Sparse Identification of Nonlinear Dynamics with Depth-Adaptive Libraries of Composed Elementary Functions](/research-forge-aerospace-site/papers/2612-37400/index.md) — score 0.288
 - [From confined active rotors to vortex tripoles, self-rotating droplets with edge currents, and gyromers](/research-forge-aerospace-site/papers/2612-37450/index.md) — score 0.294
-- [Prospects for Exoplanet Atmospheric Characterization with the Proposed 13.7 m National Large Optical-Infrared Telescope (NLOT)](/research-forge-aerospace-site/papers/2612-37523/index.md) — score 0.339
+- [Prospects for Exoplanet Atmospheric Characterization with the Proposed 13.7 m National Large Optical-Infrared Telescope (NLOT)](/research-forge-aerospace-site/papers/2612-37523/index.md) — score 0.335
 - [CooperTrace: Cooperative Multi-Modal End-to-End Motion Prediction via V2X Communication](/research-forge-aerospace-site/papers/2612-37560/index.md) — score 0.290
 - [Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent](/research-forge-aerospace-site/papers/2612-37610/index.md) — score 0.288
 - [Exoplanet atmospheric characterization with ELT/MICADO through simulated long-slit spectroscopy of AF Lep b](/research-forge-aerospace-site/papers/2612-37662/index.md) — score 0.290
+- [Exploiting Continuous and Morphological Symmetries for Learning Quadrotor Dynamics](/research-forge-aerospace-site/papers/2612-39153/index.md) — score 0.426
+- [PTABlox: joint Bayesian inference of pulsar timing and noise parameters using a delayed acceptance architecture](/research-forge-aerospace-site/papers/2612-39174/index.md) — score 0.325
+- [Physics-Guided Wind Power Forecasting With Causal State Reconstruction Under Structured SCADA Outages](/research-forge-aerospace-site/papers/2612-39377/index.md) — score 0.296
+- [Variational Imaging with Total Deep Variation: A Foundational Regularizer for Inverse Problems](/research-forge-aerospace-site/papers/2612-39524/index.md) — score 0.391
+- [Trajectory-Adaptive Stopping Rules for Muon and its Variants](/research-forge-aerospace-site/papers/2612-39558/index.md) — score 0.330

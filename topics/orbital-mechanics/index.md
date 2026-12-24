@@ -8,4 +8,7 @@ Astrodynamics, orbit determination, transfer design, constellation.
 - [STORM: Semantic Topological Object Retrieval and Mapping using Vision-Language Models](/research-forge-aerospace-site/papers/2612-35226/index.md) — score 0.289
 - [Sparse Identification of Nonlinear Dynamics with Depth-Adaptive Libraries of Composed Elementary Functions](/research-forge-aerospace-site/papers/2612-37400/index.md) — score 0.288
 - [Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model](/research-forge-aerospace-site/papers/2612-37544/index.md) — score 0.288
-- [Validating Gaia's Cold Jupiters around Hot Stars with Pulsation Timing](/research-forge-aerospace-site/papers/2612-37695/index.md) — score 0.316
+- [Validating Gaia's Cold Jupiters around Hot Stars with Pulsation Timing](/research-forge-aerospace-site/papers/2612-37695/index.md) — score 0.312
+- [LatentBFM: A Latent-Predictive Behavioral Foundation Model for Zero-Shot Humanoid Whole-Body Control](/research-forge-aerospace-site/papers/2612-39159/index.md) — score 0.333
+- [Subgradient Methods for a Class of Simple Bilevel Fractional Programs](/research-forge-aerospace-site/papers/2612-39451/index.md) — score 0.310
+- [False-positive microlensing free-floating planets](/research-forge-aerospace-site/papers/2612-39456/index.md) — score 0.325

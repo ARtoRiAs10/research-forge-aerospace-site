@@ -4,7 +4,7 @@
 - Authors: Johannes Noller, Darpan Dhingra, Neel Shah, Sergi Sirera, Laurens Smulders
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #16 · Score: 0.3265
+- Rank: #27 · Score: 0.3228
 - Topics: ML for Flight Dynamics
 
 ## Abstract

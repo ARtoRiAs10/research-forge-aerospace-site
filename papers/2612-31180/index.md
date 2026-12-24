@@ -4,7 +4,7 @@
 - Authors: Feifei Qian, Tingnan Zhang, Chen Li, Pierangelo Masarati, Aaron M. Hoover, Paul Birkmeyer, Andrew Pullin, Ronald S. Fearing, Daniel I. Goldman
 - Published: 2026-12-18 · Venue: Proceedings of Robotics: Science and Systems (2012), VIII
 - Citations: 7 (0 influential)
-- Rank: #10 · Score: 0.3528
+- Rank: #15 · Score: 0.3492
 - Topics: Guidance, Navigation & Control, Aerodynamics & CFD
 
 ## Abstract

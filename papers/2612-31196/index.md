@@ -4,7 +4,7 @@
 - Authors: Jelena Diakonikolas, Cristóbal Guzmán, David Martínez-Rubio
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #34 · Score: 0.2957
+- Rank: #56 · Score: 0.2922
 - Topics: Guidance, Navigation & Control
 
 ## Abstract
