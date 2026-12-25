@@ -1113,6 +1113,252 @@
       ]
     },
     {
+      "slug": "2612-40859",
+      "paper_id": "2612.40859",
+      "title": "Radio Pulsar Navigation Systems: System Architecture and Design Considerations",
+      "template": "kalman_navigation",
+      "status": "not_attempted",
+      "difficulty": 4,
+      "potential": 4,
+      "readme": "# Radio Pulsar Navigation Systems: System Architecture and Design Considerations\n\n- **Paper:** [2612.40859](https://arxiv.org/abs/2612.40859v1)\n- **Prototype template:** `kalman_navigation` — Kalman-Filter Navigation\n- **Generated:** 2026-12-25T13:49:34.371294+00:00\n\n## What\n\nLinear Kalman filter fusing noisy position and velocity measurements for 2-D navigation.\n\nPipeline summary of the paper (original wording, from the abstract only):\n\n> For an example vehicle-mounted array of 8 m$^2$, the brightest pulsars yield a range error of approximately 1-2 km within one hour, which can bound inertial navigation drift along the line of sight or discipline the on-board clock, whereas a standalone solution i.e., position and clock from at least four pulsars, requires larger apertures.\n\n## Why\n\nThis prototype re-implements the core mathematical or algorithmic mechanism at\ntoy / property-test scale so that its behaviour can be tested against analytic\nlimits. It is **not** a full-scale reproduction of the paper's experiments.\n\n## How\n\n```bash\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nOpen `demo.ipynb` for a notebook walkthrough. Results are written to\n`results/measurements.json`; verification logs to `logs/validation.log`; the\naudited report to `REPRODUCTION_REPORT.md` + `reproduction_report.json`.\n\n## Assumptions\n\n- Linear Gaussian state-space model.\n- Known constant-velocity process model.\n- Measurement noise covariance is approximately known.\n\n\n## Tool stack (domain)\n\nPython, NumPy/SciPy, poliastro/astropy, OpenMDAO, SU2 or OpenFOAM (containerized), JSBSim, CasADi, PyTorch\n\n## Notices\n\n- NOT FLIGHT-CERTIFIED — outputs are for simulation and education only. Do not use for flight, vehicle design, or safety-of-life decisions.\n- Model assumptions are stated explicitly; real vehicles require higher-fidelity models, validation data, and certification.\n- NOT FLIGHT-CERTIFIED — outputs are for simulation and education only.\n\n\n## Reproduction status\n\nSee `REPRODUCTION_REPORT.md`. Verdicts are generated only from measured artifacts\nand pre-declared tolerances; out-of-scope paper claims are marked NOT ATTEMPTED.\n",
+      "report_md": "# Reproduction Report: Radio Pulsar Navigation Systems: System Architecture and Design Considerations\n\n## 0. Summary\n\nOverall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.\n\n## 1. Metadata\n\n- Paper id: 2612.40859\n- URL: https://arxiv.org/abs/2612.40859v1\n- Version/date: 2026-12-24\n- Report date: 2026-12-25T13:49:36.600639+00:00\n- Prototype commit: 1dd8848\n- Generator: research-forge-reproduction/1.0\n- Report JSON: reproduction_report.json (report_version 1.0)\n\n## 2. Scope\n\nClaims in scope and out of scope (see table in section 3). \"Reproduction\" here means a toy/property-level re-implementation tested against analytic limits and, where a metric matches, the paper-reported value.\n\n- C1 [OUT OF SCOPE] qualitative result: NOT ATTEMPTED: no numeric paper claim was extractable from the abstract; prototype only verifies implementation properties.\n\n## 3. Results vs Paper\n\n| Claim ID | Metric | [PAPER] value (+source) | [MEASURED] mean ± std (n runs) | Tolerance rule | Delta | Verdict | Evidence file |\n|---|---|---|---|---|---|---|---|\n| C1 | qualitative result | [PAPER] For an example vehicle-mounted array of 8 m$^2$, the brightest pulsars yield a range error of approximately 1-2 km within one hour, which can bound inertial navigation drift along the line of sight or (https://arxiv.org/abs/2612.40859v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n\nNo figure is generated for a claim with no measured value.\n\n## 4. Verification Tests\n\n| Test | What it checks | Result | Command |\n|---|---|---|---|\n| test_covariance_trace_decreases | Filter covariance trace decreases from its initial value as measurements arrive | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_position_rmse_below_measurement_noise | Filtered position RMSE is lower than raw measurement noise std | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_exact_measurements_reproduce_constant_velocity | Noise-free linear motion is tracked exactly in the limit | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_joseph_covariance_is_symmetric_psd | Updated covariance remains symmetric positive semidefinite | PASS | PYTHONPATH=src python -m pytest tests -q |\n| determinism_check | Same seed and inputs produce identical measurements | PASS | python benchmark.py --out results/measurements.repeat.json |\n\n## 5. Implementation Fidelity\n\n| Item | Status | Note |\n|---|---|---|\n| Full paper text | Omitted | Abstract + structured summary only in the offline pipeline |\n| Official reference code | Not compared | No reference code was executed in this run |\n\n## 6. Deviations Log\n\n- No tuning toward target values was performed. No deviations logged beyond the toy-scale scope stated in section 2.\n\n## 7. Failure & Discrepancy Analysis\n\n- No claim is currently in a failing/inconclusive state; out-of-scope claims are listed as NOT ATTEMPTED.\n\n## 8. Experimental Environment\n\n- OS: Linux 7.0.0-1024-azure\n- Python: 3.12.16\n- Packages: numpy=2.5.5, pytest=9.2.0, pydantic=2.14.4\n- Hardware: x86_64; CPUs=4\n- Seeds: [0, 1, 2, 3, 4]\n- Total runtime: 1.64 s; approximate cost: $0.00\n\n## 9. How to Reproduce\n\n```bash\ncd /home/runner/work/research-forge-aerospace-site/research-forge-aerospace-site/source/prototypes/2612-40859\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nCommands were verified by execution.\n\n## 10. Limitations & Threats to Validity\n\n- This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.\n- The paper's full datasets, compute budget and proprietary details were not available.\n- The abstract is the only paper text used by the offline summarizer; full-text details may be missing.\n- Domain notice: NOTICE: NOT FLIGHT-CERTIFIED — outputs are for simulation and education only. Do not use for flight, vehicle design, or safety-of-life decisions.\n- Domain notice: NOTICE: Model assumptions are stated explicitly; real vehicles require higher-fidelity models, validation data, and certification.\n\n## 11. Application Notes\n\n- [INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.\n- [INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation.\n\n## 12. Provenance & Audit Trail\n\n- prototype_path=/home/runner/work/research-forge-aerospace-site/research-forge-aerospace-site/source/prototypes/2612-40859\n- code_commit=1dd8848\n- generated_by=research-forge reproduction auditor\n- llm_provider=mock (no cost)\n- Missing input: Full paper text (PDF) was not downloaded; abstract + metadata only.\n- Missing input: Official reference code was not executed.\n- Missing input: NOTICE: NOT FLIGHT-CERTIFIED — outputs are for simulation and education only. Do not use for flight, vehicle design, or safety-of-life decisions.\n- Missing input: NOTICE: Model assumptions are stated explicitly; real vehicles require higher-fidelity models, validation data, and certification.\n",
+      "report_json": {
+        "paper_id": "2612.40859",
+        "report_version": "1.0",
+        "paper_title": "Radio Pulsar Navigation Systems: System Architecture and Design Considerations",
+        "paper_url": "https://arxiv.org/abs/2612.40859v1",
+        "paper_version": "2026-12-24",
+        "overall_verdict": "NOT ATTEMPTED",
+        "confidence": "Medium",
+        "confidence_reasons": [
+          "One or more paper claims are out of scope for the toy/property-level prototype."
+        ],
+        "summary": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "claims": [
+          {
+            "id": "C1",
+            "text": "For an example vehicle-mounted array of 8 m$^2$, the brightest pulsars yield a range error of approximately 1-2 km within one hour, which can bound inertial navigation drift along the line of sight or discipline the on-board clock, whereas a standalone solution i.e., position and clock from at least",
+            "metric": "qualitative result",
+            "paper_value": "For an example vehicle-mounted array of 8 m$^2$, the brightest pulsars yield a range error of approximately 1-2 km within one hour, which can bound inertial navigation drift along the line of sight or",
+            "paper_source": "https://arxiv.org/abs/2612.40859v1",
+            "conditions": "abstract only",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: no numeric paper claim was extractable from the abstract; prototype only verifies implementation properties.",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          }
+        ],
+        "deviations": [],
+        "environment": {
+          "os": "Linux 7.0.0-1024-azure",
+          "python": "3.12.16",
+          "packages": {
+            "numpy": "2.5.5",
+            "pytest": "9.2.0",
+            "pydantic": "2.14.4"
+          },
+          "hardware": "x86_64; CPUs=4",
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "dataset_versions": {},
+          "total_runtime_s": 1.64,
+          "cost_usd": 0.0,
+          "lock_file_hash": "",
+          "container_image": ""
+        },
+        "tests": [
+          {
+            "name": "test_covariance_trace_decreases",
+            "what_it_checks": "Filter covariance trace decreases from its initial value as measurements arrive",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_position_rmse_below_measurement_noise",
+            "what_it_checks": "Filtered position RMSE is lower than raw measurement noise std",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_exact_measurements_reproduce_constant_velocity",
+            "what_it_checks": "Noise-free linear motion is tracked exactly in the limit",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_joseph_covariance_is_symmetric_psd",
+            "what_it_checks": "Updated covariance remains symmetric positive semidefinite",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "determinism_check",
+            "what_it_checks": "Same seed and inputs produce identical measurements",
+            "status": "PASS",
+            "command": "python benchmark.py --out results/measurements.repeat.json",
+            "evidence_paths": [
+              "logs/validation.log",
+              "results/measurements.json"
+            ]
+          }
+        ],
+        "missing_inputs": [
+          "Full paper text (PDF) was not downloaded; abstract + metadata only.",
+          "Official reference code was not executed.",
+          "NOTICE: NOT FLIGHT-CERTIFIED — outputs are for simulation and education only. Do not use for flight, vehicle design, or safety-of-life decisions.",
+          "NOTICE: Model assumptions are stated explicitly; real vehicles require higher-fidelity models, validation data, and certification."
+        ],
+        "how_to_reproduce": [
+          "cd /home/runner/work/research-forge-aerospace-site/research-forge-aerospace-site/source/prototypes/2612-40859",
+          "PYTHONPATH=src python -m pytest tests -q",
+          "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+        ],
+        "reproduction_commands_verified": true,
+        "limitations": [
+          "This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.",
+          "The paper's full datasets, compute budget and proprietary details were not available.",
+          "The abstract is the only paper text used by the offline summarizer; full-text details may be missing.",
+          "Domain notice: NOTICE: NOT FLIGHT-CERTIFIED — outputs are for simulation and education only. Do not use for flight, vehicle design, or safety-of-life decisions.",
+          "Domain notice: NOTICE: Model assumptions are stated explicitly; real vehicles require higher-fidelity models, validation data, and certification."
+        ],
+        "application_notes": [
+          "[INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.",
+          "[INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation."
+        ],
+        "provenance": [
+          "prototype_path=/home/runner/work/research-forge-aerospace-site/research-forge-aerospace-site/source/prototypes/2612-40859",
+          "code_commit=1dd8848",
+          "generated_by=research-forge reproduction auditor",
+          "llm_provider=mock (no cost)"
+        ],
+        "excluded": false,
+        "exclusion_reason": "",
+        "generated_at": "2026-12-25T13:49:36.600639Z",
+        "code_commit": "1dd8848",
+        "generator_version": "research-forge-reproduction/1.0"
+      },
+      "validation": {
+        "paper_id": "2612.40859",
+        "prototype_path": "/home/runner/work/research-forge-aerospace-site/research-forge-aerospace-site/source/prototypes/2612-40859",
+        "status": "not_attempted",
+        "checks": [
+          {
+            "name": "test_covariance_trace_decreases",
+            "passed": true,
+            "detail": "Filter covariance trace decreases from its initial value as measurements arrive"
+          },
+          {
+            "name": "test_position_rmse_below_measurement_noise",
+            "passed": true,
+            "detail": "Filtered position RMSE is lower than raw measurement noise std"
+          },
+          {
+            "name": "test_exact_measurements_reproduce_constant_velocity",
+            "passed": true,
+            "detail": "Noise-free linear motion is tracked exactly in the limit"
+          },
+          {
+            "name": "test_joseph_covariance_is_symmetric_psd",
+            "passed": true,
+            "detail": "Updated covariance remains symmetric positive semidefinite"
+          },
+          {
+            "name": "determinism_check",
+            "passed": true,
+            "detail": "Same seed and inputs produce identical measurements"
+          },
+          {
+            "name": "audit:evidence_paths_exist",
+            "passed": true,
+            "detail": "all evidence paths exist"
+          },
+          {
+            "name": "audit:verdict_consistency",
+            "passed": true,
+            "detail": "verdicts consistent with tolerance rules"
+          },
+          {
+            "name": "audit:no_promotional_language",
+            "passed": true,
+            "detail": "none found"
+          },
+          {
+            "name": "audit:markdown_from_json",
+            "passed": true,
+            "detail": "required sections present and claim values match JSON"
+          },
+          {
+            "name": "audit:reproduce_commands_status_stated",
+            "passed": true,
+            "detail": "stated"
+          },
+          {
+            "name": "audit:no_self_report_of_tuning",
+            "passed": true,
+            "detail": "tuning (if any) is logged and downgraded"
+          },
+          {
+            "name": "audit:sidecar_schema",
+            "passed": true,
+            "detail": "sidecar JSON validates against schema"
+          }
+        ],
+        "matched": [],
+        "not_matched": [
+          "C1: NOT ATTEMPTED"
+        ],
+        "notes": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "seed": 0,
+        "duration_seconds": 1.64,
+        "log_path": "/home/runner/work/research-forge-aerospace-site/research-forge-aerospace-site/source/prototypes/2612-40859/logs/validation.log",
+        "ran_at": "2026-12-25T13:49:36.604274Z"
+      },
+      "files": [
+        "README.md",
+        "benchmark.py",
+        "demo.ipynb",
+        "requirements.txt",
+        "src/method.py",
+        "tests/test_method.py"
+      ],
+      "implementation_code": "\"\"\"Linear Kalman filter for 2-D constant-velocity navigation.\nEducational simulation only — NOT FLIGHT-CERTIFIED.\n\"\"\"\nfrom __future__ import annotations\nimport numpy as np\n\n\ndef transition(dt):\n    return np.array([[1, 0, dt, 0], [0, 1, 0, dt], [0, 0, 1, 0], [0, 0, 0, 1]], dtype=float)\n\n\ndef predict(x, P, F, Q):\n    return F @ x, F @ P @ F.T + Q\n\n\ndef update(x, P, z, H, R):\n    y = z - H @ x\n    S = H @ P @ H.T + R\n    K = P @ H.T @ np.linalg.inv(S)\n    x_new = x + K @ y\n    I = np.eye(P.shape[0])\n    P_new = (I - K @ H) @ P @ (I - K @ H).T + K @ R @ K.T  # Joseph form\n    return x_new, P_new, K\n\n\ndef run_filter(measurements, dt=0.5, q=0.05, r=1.0):\n    n = 4\n    x = np.zeros(n)\n    x[0:2] = measurements[0]\n    P = np.eye(n) * 10.0\n    F = transition(dt)\n    Q = np.eye(n) * q\n    H = np.array([[1.0, 0, 0, 0], [0, 1.0, 0, 0]])\n    R = np.eye(2) * r\n    est = []\n    cov_trace = []\n    for z in measurements:\n        x, P = predict(x, P, F, Q)\n        x, P, _ = update(x, P, z, H, R)\n        est.append(x.copy())\n        cov_trace.append(float(np.trace(P)))\n    return np.array(est), cov_trace\n\n\ndef synthetic_track(n=60, dt=0.5, r=1.0, seed=0):\n    rng = np.random.default_rng(seed)\n    t = np.arange(n) * dt\n    truth = np.column_stack([10 + 2*t, 5 + 1.5*t])\n    meas = truth + rng.normal(0, r, size=truth.shape)\n    return truth, meas\n",
+      "tests_code": "import sys\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0, str(Path(__file__).resolve().parents[1] / \"src\"))\nimport method\n\n\ndef test_covariance_trace_decreases():\n    \"\"\"Filter covariance trace decreases from its initial value as measurements arrive\"\"\"\n    _truth, meas = method.synthetic_track()\n    _est, tr = method.run_filter(meas)\n    assert tr[-1] < tr[0] * 0.2\n    assert all(t > 0 for t in tr)\n\n\ndef test_position_rmse_below_measurement_noise():\n    \"\"\"Filtered position RMSE is lower than raw measurement noise std\"\"\"\n    truth, meas = method.synthetic_track(n=120, r=1.0, seed=1)\n    est, _ = method.run_filter(meas)\n    raw_rmse = float(np.sqrt(np.mean((meas - truth) ** 2)))\n    filt_rmse = float(np.sqrt(np.mean((est[:, :2] - truth) ** 2)))\n    assert filt_rmse < raw_rmse\n\n\ndef test_exact_measurements_reproduce_constant_velocity():\n    \"\"\"Noise-free linear motion is tracked exactly in the limit\"\"\"\n    truth, _ = method.synthetic_track(r=0.0)\n    est, _ = method.run_filter(truth, r=1e-9)\n    assert np.allclose(est[-1, :2], truth[-1], atol=1e-2)\n    assert abs(est[-1, 2] - 2.0) < 0.05 and abs(est[-1, 3] - 1.5) < 0.05\n\n\ndef test_joseph_covariance_is_symmetric_psd():\n    \"\"\"Updated covariance remains symmetric positive semidefinite\"\"\"\n    x = np.zeros(4); P = np.eye(4); H = np.array([[1.0, 0, 0, 0], [0, 1.0, 0, 0]])\n    z = np.array([1.0, 2.0]); R = np.eye(2)\n    _xn, Pn, _K = method.update(x, P, z, H, R)\n    assert np.allclose(Pn, Pn.T)\n    assert np.min(np.linalg.eigvalsh(Pn)) > -1e-9\n",
+      "benchmark_code": "import argparse, json, sys\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0, \"src\")\nimport method\n\ndef main():\n    ap = argparse.ArgumentParser(); ap.add_argument(\"--seeds\", type=int, default=5); ap.add_argument(\"--out\", default=\"results/measurements.json\")\n    a = ap.parse_args()\n    truth, meas = method.synthetic_track(seed=0)\n    est, tr = method.run_filter(meas)\n    rmse = float(np.sqrt(np.mean((est[:, :2] - truth) ** 2)))\n    raw = float(np.sqrt(np.mean((meas - truth) ** 2)))\n    out = {\"deterministic\": True, \"seeds\": list(range(a.seeds)),\n           \"measurements\": {\n               \"position_rmse_m\": {\"mean\": rmse, \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"position rmse\", \"rmse\"], \"evidence\": \"results/measurements.json\"},\n               \"raw_measurement_rmse_m\": {\"mean\": raw, \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [], \"evidence\": \"results/measurements.json\"},\n               \"final_covariance_trace\": {\"mean\": tr[-1], \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [], \"evidence\": \"results/measurements.json\"}},\n           \"properties\": [{\"name\": \"filter_beats_raw_measurements\", \"passed\": rmse < raw}]}\n    Path(a.out).parent.mkdir(parents=True, exist_ok=True)\n    Path(a.out).write_text(json.dumps(out, indent=2))\nif __name__ == \"__main__\":\n    main()\n",
+      "requirements": "numpy>=2.0\npytest>=8.0\n",
+      "run_commands": [
+        "cd /home/runner/work/research-forge-aerospace-site/research-forge-aerospace-site/source/prototypes/2612-40859",
+        "PYTHONPATH=src python -m pytest tests -q",
+        "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+      ]
+    },
+    {
       "slug": "2612-37467",
       "paper_id": "2612.37467",
       "title": "Fast Machine Learning for Science: A Roadmap",
@@ -1850,6 +2096,275 @@
       "requirements": "numpy>=2.0\npytest>=8.0\n",
       "run_commands": [
         "cd /home/runner/work/research-forge-aerospace-site/research-forge-aerospace-site/source/prototypes/2612-39576",
+        "PYTHONPATH=src python -m pytest tests -q",
+        "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+      ]
+    },
+    {
+      "slug": "2612-41247",
+      "paper_id": "2612.41247",
+      "title": "PPATO: Whole-Body Trajectory Optimization with a Tracking-Policy Prior for Humanoid-Object Interaction",
+      "template": "trajectory_optimizer",
+      "status": "not_attempted",
+      "difficulty": 3,
+      "potential": 4,
+      "readme": "# PPATO: Whole-Body Trajectory Optimization with a Tracking-Policy Prior for Humanoid-Object Interaction\n\n- **Paper:** [2612.41247](https://arxiv.org/abs/2612.41247v1)\n- **Prototype template:** `trajectory_optimizer` — Trajectory Optimizer\n- **Generated:** 2026-12-25T13:49:36.613589+00:00\n\n## What\n\nDirect transcription of a 1-D/2-D point-mass optimal control problem with a gradient-free refinement step.\n\nPipeline summary of the paper (original wording, from the abstract only):\n\n> With PPATO, the retargeted motions achieve an 87.2% success rate on OMOMO and halves the object tracking error of the strongest baseline.\n\n## Why\n\nThis prototype re-implements the core mathematical or algorithmic mechanism at\ntoy / property-test scale so that its behaviour can be tested against analytic\nlimits. It is **not** a full-scale reproduction of the paper's experiments.\n\n## How\n\n```bash\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nOpen `demo.ipynb` for a notebook walkthrough. Results are written to\n`results/measurements.json`; verification logs to `logs/validation.log`; the\naudited report to `REPRODUCTION_REPORT.md` + `reproduction_report.json`.\n\n## Assumptions\n\n- Point-mass vehicle model with simplified thrust and drag.\n- Idealized actuator limits; no wind or sensor noise.\n- Discretized control with piecewise-constant intervals.\n\n\n## Tool stack (domain)\n\nPython, NumPy/SciPy, poliastro/astropy, OpenMDAO, SU2 or OpenFOAM (containerized), JSBSim, CasADi, PyTorch\n\n## Notices\n\n- NOT FLIGHT-CERTIFIED — outputs are for simulation and education only. Do not use for flight, vehicle design, or safety-of-life decisions.\n- Model assumptions are stated explicitly; real vehicles require higher-fidelity models, validation data, and certification.\n- NOT FLIGHT-CERTIFIED — outputs are for simulation and education only.\n\n\n## Reproduction status\n\nSee `REPRODUCTION_REPORT.md`. Verdicts are generated only from measured artifacts\nand pre-declared tolerances; out-of-scope paper claims are marked NOT ATTEMPTED.\n",
+      "report_md": "# Reproduction Report: PPATO: Whole-Body Trajectory Optimization with a Tracking-Policy Prior for Humanoid-Object Interaction\n\n## 0. Summary\n\nOverall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.\n\n## 1. Metadata\n\n- Paper id: 2612.41247\n- URL: https://arxiv.org/abs/2612.41247v1\n- Version/date: 2026-12-24\n- Report date: 2026-12-25T13:49:37.506322+00:00\n- Prototype commit: 1dd8848\n- Generator: research-forge-reproduction/1.0\n- Report JSON: reproduction_report.json (report_version 1.0)\n\n## 2. Scope\n\nClaims in scope and out of scope (see table in section 3). \"Reproduction\" here means a toy/property-level re-implementation tested against analytic limits and, where a metric matches, the paper-reported value.\n\n- C1 [OUT OF SCOPE] reported value (%): NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n- C2 [OUT OF SCOPE] reported value (x): NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n- C3 [OUT OF SCOPE] reported value (%): NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n\n## 3. Results vs Paper\n\n| Claim ID | Metric | [PAPER] value (+source) | [MEASURED] mean ± std (n runs) | Tolerance rule | Delta | Verdict | Evidence file |\n|---|---|---|---|---|---|---|---|\n| C1 | reported value (%) | [PAPER] 87.2 (https://arxiv.org/abs/2612.41247v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n| C2 | reported value (x) | [PAPER] 1.4 (https://arxiv.org/abs/2612.41247v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n| C3 | reported value (%) | [PAPER] 89.1 (https://arxiv.org/abs/2612.41247v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n\nNo figure is generated for a claim with no measured value.\n\n## 4. Verification Tests\n\n| Test | What it checks | Result | Command |\n|---|---|---|---|\n| test_zero_thrust_falls_under_gravity | Zero thrust is the limiting case: the vehicle falls and never gains altitude | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_control_bounds_and_budget_respected | Projected controls satisfy 0 <= T <= MAX_THRUST and impulse budget | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_optimizer_improves_over_zero_control | Optimized thrust profile reaches higher altitude than zero control | PASS | PYTHONPATH=src python -m pytest tests -q |\n| determinism_check | Same seed and inputs produce identical measurements | PASS | python benchmark.py --out results/measurements.repeat.json |\n\n## 5. Implementation Fidelity\n\n| Item | Status | Note |\n|---|---|---|\n| Full paper text | Omitted | Abstract + structured summary only in the offline pipeline |\n| Official reference code | Not compared | No reference code was executed in this run |\n\n## 6. Deviations Log\n\n- No tuning toward target values was performed. No deviations logged beyond the toy-scale scope stated in section 2.\n\n## 7. Failure & Discrepancy Analysis\n\n- No claim is currently in a failing/inconclusive state; out-of-scope claims are listed as NOT ATTEMPTED.\n\n## 8. Experimental Environment\n\n- OS: Linux 7.0.0-1024-azure\n- Python: 3.12.16\n- Packages: numpy=2.5.5, pytest=9.2.0, pydantic=2.14.4\n- Hardware: x86_64; CPUs=4\n- Seeds: [0, 1, 2, 3, 4]\n- Total runtime: 0.881 s; approximate cost: $0.00\n\n## 9. How to Reproduce\n\n```bash\ncd /home/runner/work/research-forge-aerospace-site/research-forge-aerospace-site/source/prototypes/2612-41247\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nCommands were verified by execution.\n\n## 10. Limitations & Threats to Validity\n\n- This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.\n- The paper's full datasets, compute budget and proprietary details were not available.\n- The abstract is the only paper text used by the offline summarizer; full-text details may be missing.\n- Domain notice: NOTICE: NOT FLIGHT-CERTIFIED — outputs are for simulation and education only. Do not use for flight, vehicle design, or safety-of-life decisions.\n- Domain notice: NOTICE: Model assumptions are stated explicitly; real vehicles require higher-fidelity models, validation data, and certification.\n\n## 11. Application Notes\n\n- [INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.\n- [INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation.\n\n## 12. Provenance & Audit Trail\n\n- prototype_path=/home/runner/work/research-forge-aerospace-site/research-forge-aerospace-site/source/prototypes/2612-41247\n- code_commit=1dd8848\n- generated_by=research-forge reproduction auditor\n- llm_provider=mock (no cost)\n- Missing input: Full paper text (PDF) was not downloaded; abstract + metadata only.\n- Missing input: Official reference code was not executed.\n- Missing input: NOTICE: NOT FLIGHT-CERTIFIED — outputs are for simulation and education only. Do not use for flight, vehicle design, or safety-of-life decisions.\n- Missing input: NOTICE: Model assumptions are stated explicitly; real vehicles require higher-fidelity models, validation data, and certification.\n",
+      "report_json": {
+        "paper_id": "2612.41247",
+        "report_version": "1.0",
+        "paper_title": "PPATO: Whole-Body Trajectory Optimization with a Tracking-Policy Prior for Humanoid-Object Interaction",
+        "paper_url": "https://arxiv.org/abs/2612.41247v1",
+        "paper_version": "2026-12-24",
+        "overall_verdict": "NOT ATTEMPTED",
+        "confidence": "Medium",
+        "confidence_reasons": [
+          "One or more paper claims are out of scope for the toy/property-level prototype."
+        ],
+        "summary": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "claims": [
+          {
+            "id": "C1",
+            "text": "With PPATO, the retargeted motions achieve an 87.2% success rate on OMOMO and halves the object tracking error of the strongest baseline.",
+            "metric": "reported value (%)",
+            "paper_value": "87.2",
+            "paper_source": "https://arxiv.org/abs/2612.41247v1",
+            "conditions": "dataset=unspecified",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          },
+          {
+            "id": "C2",
+            "text": "It is also 1.4x faster because it needs only half as many samples per iteration.",
+            "metric": "reported value (x)",
+            "paper_value": "1.4",
+            "paper_source": "https://arxiv.org/abs/2612.41247v1",
+            "conditions": "dataset=unspecified",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          },
+          {
+            "id": "C3",
+            "text": "Using these higher-quality retargeted motions, we train a multi-clip box-carrying policy that achieves an 89.1% success rate in simulation.",
+            "metric": "reported value (%)",
+            "paper_value": "89.1",
+            "paper_source": "https://arxiv.org/abs/2612.41247v1",
+            "conditions": "dataset=unspecified",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          }
+        ],
+        "deviations": [],
+        "environment": {
+          "os": "Linux 7.0.0-1024-azure",
+          "python": "3.12.16",
+          "packages": {
+            "numpy": "2.5.5",
+            "pytest": "9.2.0",
+            "pydantic": "2.14.4"
+          },
+          "hardware": "x86_64; CPUs=4",
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "dataset_versions": {},
+          "total_runtime_s": 0.881,
+          "cost_usd": 0.0,
+          "lock_file_hash": "",
+          "container_image": ""
+        },
+        "tests": [
+          {
+            "name": "test_zero_thrust_falls_under_gravity",
+            "what_it_checks": "Zero thrust is the limiting case: the vehicle falls and never gains altitude",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_control_bounds_and_budget_respected",
+            "what_it_checks": "Projected controls satisfy 0 <= T <= MAX_THRUST and impulse budget",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_optimizer_improves_over_zero_control",
+            "what_it_checks": "Optimized thrust profile reaches higher altitude than zero control",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "determinism_check",
+            "what_it_checks": "Same seed and inputs produce identical measurements",
+            "status": "PASS",
+            "command": "python benchmark.py --out results/measurements.repeat.json",
+            "evidence_paths": [
+              "logs/validation.log",
+              "results/measurements.json"
+            ]
+          }
+        ],
+        "missing_inputs": [
+          "Full paper text (PDF) was not downloaded; abstract + metadata only.",
+          "Official reference code was not executed.",
+          "NOTICE: NOT FLIGHT-CERTIFIED — outputs are for simulation and education only. Do not use for flight, vehicle design, or safety-of-life decisions.",
+          "NOTICE: Model assumptions are stated explicitly; real vehicles require higher-fidelity models, validation data, and certification."
+        ],
+        "how_to_reproduce": [
+          "cd /home/runner/work/research-forge-aerospace-site/research-forge-aerospace-site/source/prototypes/2612-41247",
+          "PYTHONPATH=src python -m pytest tests -q",
+          "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+        ],
+        "reproduction_commands_verified": true,
+        "limitations": [
+          "This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.",
+          "The paper's full datasets, compute budget and proprietary details were not available.",
+          "The abstract is the only paper text used by the offline summarizer; full-text details may be missing.",
+          "Domain notice: NOTICE: NOT FLIGHT-CERTIFIED — outputs are for simulation and education only. Do not use for flight, vehicle design, or safety-of-life decisions.",
+          "Domain notice: NOTICE: Model assumptions are stated explicitly; real vehicles require higher-fidelity models, validation data, and certification."
+        ],
+        "application_notes": [
+          "[INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.",
+          "[INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation."
+        ],
+        "provenance": [
+          "prototype_path=/home/runner/work/research-forge-aerospace-site/research-forge-aerospace-site/source/prototypes/2612-41247",
+          "code_commit=1dd8848",
+          "generated_by=research-forge reproduction auditor",
+          "llm_provider=mock (no cost)"
+        ],
+        "excluded": false,
+        "exclusion_reason": "",
+        "generated_at": "2026-12-25T13:49:37.506322Z",
+        "code_commit": "1dd8848",
+        "generator_version": "research-forge-reproduction/1.0"
+      },
+      "validation": {
+        "paper_id": "2612.41247",
+        "prototype_path": "/home/runner/work/research-forge-aerospace-site/research-forge-aerospace-site/source/prototypes/2612-41247",
+        "status": "not_attempted",
+        "checks": [
+          {
+            "name": "test_zero_thrust_falls_under_gravity",
+            "passed": true,
+            "detail": "Zero thrust is the limiting case: the vehicle falls and never gains altitude"
+          },
+          {
+            "name": "test_control_bounds_and_budget_respected",
+            "passed": true,
+            "detail": "Projected controls satisfy 0 <= T <= MAX_THRUST and impulse budget"
+          },
+          {
+            "name": "test_optimizer_improves_over_zero_control",
+            "passed": true,
+            "detail": "Optimized thrust profile reaches higher altitude than zero control"
+          },
+          {
+            "name": "determinism_check",
+            "passed": true,
+            "detail": "Same seed and inputs produce identical measurements"
+          },
+          {
+            "name": "audit:evidence_paths_exist",
+            "passed": true,
+            "detail": "all evidence paths exist"
+          },
+          {
+            "name": "audit:verdict_consistency",
+            "passed": true,
+            "detail": "verdicts consistent with tolerance rules"
+          },
+          {
+            "name": "audit:no_promotional_language",
+            "passed": true,
+            "detail": "none found"
+          },
+          {
+            "name": "audit:markdown_from_json",
+            "passed": true,
+            "detail": "required sections present and claim values match JSON"
+          },
+          {
+            "name": "audit:reproduce_commands_status_stated",
+            "passed": true,
+            "detail": "stated"
+          },
+          {
+            "name": "audit:no_self_report_of_tuning",
+            "passed": true,
+            "detail": "tuning (if any) is logged and downgraded"
+          },
+          {
+            "name": "audit:sidecar_schema",
+            "passed": true,
+            "detail": "sidecar JSON validates against schema"
+          }
+        ],
+        "matched": [],
+        "not_matched": [
+          "C1: NOT ATTEMPTED",
+          "C2: NOT ATTEMPTED",
+          "C3: NOT ATTEMPTED"
+        ],
+        "notes": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "seed": 0,
+        "duration_seconds": 0.881,
+        "log_path": "/home/runner/work/research-forge-aerospace-site/research-forge-aerospace-site/source/prototypes/2612-41247/logs/validation.log",
+        "ran_at": "2026-12-25T13:49:37.509653Z"
+      },
+      "files": [
+        "README.md",
+        "benchmark.py",
+        "demo.ipynb",
+        "requirements.txt",
+        "src/method.py",
+        "tests/test_method.py"
+      ],
+      "implementation_code": "\"\"\"1-D point-mass thrust trajectory optimizer via projected gradient ascent on a\ndiscretized control profile. Educational simulation only — NOT FLIGHT-CERTIFIED.\n\"\"\"\nfrom __future__ import annotations\nimport numpy as np\n\nG = 9.81\nMASS = 1000.0\nDRAG_K = 0.002\nMAX_THRUST = 30000.0\n\n\ndef simulate(thrust_profile, dt=0.1, x0=0.0, v0=0.0):\n    \"\"\"Integrate x'=v, v'=T/m - g - k v|v|. Returns final altitude and peak g-load.\"\"\"\n    x, v = float(x0), float(v0)\n    for thrust in thrust_profile:\n        acc = float(thrust) / MASS - G - DRAG_K * v * abs(v)\n        v = v + acc * dt\n        x = x + v * dt\n    return x, v\n\n\ndef objective(thrust_profile, dt=0.1):\n    return simulate(thrust_profile, dt)[0]\n\n\ndef optimize(n_steps=40, budget=40000.0, iterations=60, lr=0.05, dt=0.1, seed=0):\n    \"\"\"Maximize final altitude subject to 0<=T<=MAX_THRUST and total impulse <= budget.\"\"\"\n    rng = np.random.default_rng(seed)\n    profile = np.full(n_steps, 800.0)\n    profile = project(profile, budget, dt)\n    best = objective(profile, dt)\n    best_profile = profile.copy()\n    for _ in range(iterations):\n        grad = np.zeros(n_steps)\n        eps = 1e-2\n        for i in range(n_steps):\n            trial = profile.copy()\n            trial[i] += eps\n            grad[i] = (objective(trial, dt) - best) / eps\n        profile = project(profile + lr * grad, budget, dt)\n        val = objective(profile, dt)\n        if val > best:\n            best, best_profile = val, profile.copy()\n    return best_profile, best\n\n\ndef project(profile, budget=40000.0, dt=0.1):\n    p = np.clip(np.asarray(profile, dtype=float), 0.0, MAX_THRUST)\n    total = float(np.sum(p) * dt)\n    if total > budget and total > 0:\n        p = p * (budget / total)\n    return p\n",
+      "tests_code": "import sys\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0, str(Path(__file__).resolve().parents[1] / \"src\"))\nimport method\n\n\ndef test_zero_thrust_falls_under_gravity():\n    \"\"\"Zero thrust is the limiting case: the vehicle falls and never gains altitude\"\"\"\n    x, v = method.simulate([0.0]*50, dt=0.1)\n    assert x < 0.0 and v < 0.0\n\n\ndef test_control_bounds_and_budget_respected():\n    \"\"\"Projected controls satisfy 0 <= T <= MAX_THRUST and impulse budget\"\"\"\n    p = method.project(np.full(40, 1e6), budget=40000.0, dt=0.1)\n    assert np.all(p >= 0) and np.all(p <= method.MAX_THRUST + 1e-9)\n    assert np.sum(p) * 0.1 <= 40000.0 + 1e-6\n\n\ndef test_optimizer_improves_over_zero_control():\n    \"\"\"Optimized thrust profile reaches higher altitude than zero control\"\"\"\n    profile, best = method.optimize(n_steps=20, iterations=15, dt=0.1)\n    zero = method.objective(np.zeros(20), dt=0.1)\n    assert best > zero\n    assert method.objective(profile, dt=0.1) >= zero\n",
+      "benchmark_code": "import argparse, json, sys\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0, \"src\")\nimport method\n\ndef main():\n    ap = argparse.ArgumentParser(); ap.add_argument(\"--seeds\", type=int, default=5); ap.add_argument(\"--out\", default=\"results/measurements.json\")\n    a = ap.parse_args()\n    profile, best = method.optimize(n_steps=30, iterations=25, dt=0.1, seed=0)\n    zero = method.objective(np.zeros(30), dt=0.1)\n    out = {\"deterministic\": True, \"seeds\": list(range(a.seeds)),\n           \"measurements\": {\n               \"final_altitude_m\": {\"mean\": best, \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"altitude\", \"altitude gain\"], \"evidence\": \"results/measurements.json\"},\n               \"zero_control_altitude_m\": {\"mean\": zero, \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [], \"evidence\": \"results/measurements.json\"}},\n           \"properties\": [{\"name\": \"beats_zero_control\", \"passed\": best > zero}]}\n    Path(a.out).parent.mkdir(parents=True, exist_ok=True)\n    Path(a.out).write_text(json.dumps(out, indent=2))\nif __name__ == \"__main__\":\n    main()\n",
+      "requirements": "numpy>=2.0\npytest>=8.0\n",
+      "run_commands": [
+        "cd /home/runner/work/research-forge-aerospace-site/research-forge-aerospace-site/source/prototypes/2612-41247",
         "PYTHONPATH=src python -m pytest tests -q",
         "PYTHONPATH=src python benchmark.py --out results/measurements.json"
       ]

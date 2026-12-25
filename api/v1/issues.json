@@ -4,39 +4,50 @@
     {
       "week": "2026-W52",
       "title": "Weekly Letter — 2026-W52",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "paper_ids": [
+        "2612.41437",
         "2612.39153",
         "2612.39707",
+        "2612.40852",
+        "2612.41454",
+        "2612.41243",
         "2612.39173",
         "2612.39524",
         "2612.30655",
         "2612.37206",
-        "2612.39254",
         "2612.37516",
+        "2612.39254",
         "2612.37416",
+        "2612.41181",
         "2612.37237",
+        "2612.40976",
         "2612.37232",
-        "2612.35281",
         "2612.30861",
+        "2612.35281",
         "2612.35027",
         "2612.31180",
+        "2612.40685",
         "2612.39236",
         "2612.37523",
         "2612.35292",
         "2612.39159",
+        "2612.40859",
         "2612.39558",
         "2612.39231",
         "2612.37490",
+        "2612.41146",
         "2612.37467",
         "2612.39174",
         "2612.39456",
         "2612.37721",
+        "2612.41369",
         "2612.35283",
         "2612.39146",
         "2612.39590",
-        "2612.39663",
+        "2612.40954",
         "2612.31067",
+        "2612.39663",
         "2612.37695",
         "2612.37220",
         "2612.39240",
@@ -45,34 +56,36 @@
         "2612.30671",
         "2612.30920",
         "2612.30665",
+        "2612.41247",
         "2612.37428",
         "2612.35350",
+        "2612.41132",
+        "2612.41060",
         "2612.37229",
-        "2612.35238",
         "2612.30996",
-        "2612.39576",
-        "2612.39377",
-        "2612.35039",
-        "2612.39195",
-        "2612.37427",
-        "2612.39390",
-        "2612.31044",
-        "2612.39336",
-        "2612.39249",
-        "2612.37317",
-        "2612.30683",
-        "2612.31196",
-        "2612.37736",
-        "2612.39639",
-        "2612.39109",
-        "2612.39178"
+        "2612.35238",
+        "2612.40768",
+        "2612.40767"
       ],
       "top_picks": [
         {
-          "paper_id": "2612.39153",
+          "paper_id": "2612.41437",
           "rank": 1,
+          "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+          "score": 0.434742,
+          "topics": [
+            "uav-autonomy",
+            "aerodynamics-cfd",
+            "ml-flight-dynamics",
+            "guidance-navigation-control"
+          ],
+          "one_line": "Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variations in appearance, dynamics, and embodiment that complicate exploration and tr"
+        },
+        {
+          "paper_id": "2612.39153",
+          "rank": 2,
           "title": "Exploiting Continuous and Morphological Symmetries for Learning Quadrotor Dynamics",
-          "score": 0.425622,
+          "score": 0.421859,
           "topics": [
             "uav-autonomy",
             "guidance-navigation-control",
@@ -82,9 +95,9 @@
         },
         {
           "paper_id": "2612.39707",
-          "rank": 2,
+          "rank": 3,
           "title": "Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance",
-          "score": 0.420135,
+          "score": 0.416372,
           "topics": [
             "guidance-navigation-control",
             "uav-autonomy",
@@ -92,44 +105,31 @@
             "aerodynamics-cfd"
           ],
           "one_line": "This paper formulates the requirement as the set of CNS configurations for which the loss-of-separation (LoS) probability does not exceed $10^{-3}$ across a specified encounter domain."
-        },
-        {
-          "paper_id": "2612.39173",
-          "rank": 3,
-          "title": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models",
-          "score": 0.394024,
-          "topics": [
-            "aerodynamics-cfd",
-            "uav-autonomy",
-            "ml-flight-dynamics",
-            "hypersonics"
-          ],
-          "one_line": "On Ctrl-World, DreamDojo, and Genie Envisioner, DreamTamer improves both mean and worst-of-four prediction quality and substantially reduces variance across seeds."
         }
       ],
       "rising_topics": [
         {
           "topic": "aerodynamics-cfd",
-          "count": 39
+          "count": 41
         },
         {
           "topic": "guidance-navigation-control",
-          "count": 38
+          "count": 40
         },
         {
           "topic": "uav-autonomy",
-          "count": 13
+          "count": 12
         },
         {
           "topic": "ml-flight-dynamics",
-          "count": 11
+          "count": 9
         },
         {
-          "topic": "aeroacoustics",
-          "count": 7
+          "topic": "orbital-mechanics",
+          "count": 8
         }
       ],
-      "text": "Weekly Letter 2026-W52: 60 papers ranked. Top picks: #1 Exploiting Continuous and Morphological Symmetries for Learning Quadrotor Dynamics; #2 Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance; #3 DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models. Active topics: aerodynamics-cfd (39), guidance-navigation-control (38), uav-autonomy (13), ml-flight-dynamics (11), aeroacoustics (7).",
+      "text": "Weekly Letter 2026-W52: 60 papers ranked. Top picks: #1 RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents; #2 Exploiting Continuous and Morphological Symmetries for Learning Quadrotor Dynamics; #3 Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance. Active topics: aerodynamics-cfd (41), guidance-navigation-control (40), uav-autonomy (12), ml-flight-dynamics (9), orbital-mechanics (8).",
       "issue_number": 1
     }
   ]

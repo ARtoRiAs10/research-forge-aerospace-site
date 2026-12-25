@@ -4,7 +4,7 @@
 - Authors: Yoshiaki Sato, Noriyuki Narukage, Hayato Inuzuka, Futoshi Yoshimura, Juan Camilo Buitrago-Casas, Kazuki Ampuku, Yusuke Yoshida, Ikuyuki Mitsuishi, Wayne H. Baumgartner, Nicholas E. Thomas, Stephen D. Bongiorno, Lindsay Glesener
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #35 · Score: 0.3101
+- Rank: #46 · Score: 0.3064
 - Topics: Aerodynamics & CFD, Guidance, Navigation & Control
 
 ## Abstract

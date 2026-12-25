@@ -4,7 +4,7 @@
 - Authors: Antony Silvetti-Schmitt, Yiran Luo, Frank Dellaert
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #1 · Score: 0.4256
+- Rank: #2 · Score: 0.4219
 - Topics: UAV & Autonomy, Guidance, Navigation & Control, Aeroacoustics
 
 ## Abstract

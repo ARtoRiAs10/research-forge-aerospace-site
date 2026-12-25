@@ -4,7 +4,7 @@
 - Authors: Spyridon Filippas, Camille Laurent, Matthieu Léautaud
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #44 · Score: 0.2992
+- Rank: #57 · Score: 0.2957
 - Topics: Guidance, Navigation & Control
 
 ## Abstract

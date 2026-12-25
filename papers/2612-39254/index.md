@@ -4,7 +4,7 @@
 - Authors: Kaibo Xiang, Qingfeng Liu
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #7 · Score: 0.3862
+- Rank: #12 · Score: 0.3824
 - Topics: Guidance, Navigation & Control
 
 ## Abstract

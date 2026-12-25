@@ -4,7 +4,7 @@
 - Authors: Golam M. Shaifullah
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #24 · Score: 0.3253
+- Rank: #33 · Score: 0.3215
 - Topics: Aeroacoustics
 
 ## Abstract

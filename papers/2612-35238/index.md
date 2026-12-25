@@ -4,7 +4,7 @@
 - Authors: Shihe Zhou, Yichao Zhong, Haoguang Mai, Zhiqiang Zhang, Hongyang Li, Zhenjie Yang
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #43 · Score: 0.2993
+- Rank: #58 · Score: 0.2957
 - Topics: Guidance, Navigation & Control
 
 ## Abstract

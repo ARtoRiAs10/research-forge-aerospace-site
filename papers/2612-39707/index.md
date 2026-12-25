@@ -4,7 +4,7 @@
 - Authors: Muhammad Fazlur Rahman, Kemas Zakaria, Joost Ellerbroek, Jacco Hoekstra
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #2 · Score: 0.4201
+- Rank: #3 · Score: 0.4164
 - Topics: Guidance, Navigation & Control, UAV & Autonomy, ML for Flight Dynamics, Aerodynamics & CFD
 
 ## Abstract

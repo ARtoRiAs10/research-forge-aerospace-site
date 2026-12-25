@@ -4,7 +4,7 @@
 - Authors: Marco Di Marco, Gianluca Somma
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #40 · Score: 0.3024
+- Rank: #52 · Score: 0.2987
 - Topics: Aerodynamics & CFD
 
 ## Abstract

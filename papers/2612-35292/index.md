@@ -4,7 +4,7 @@
 - Authors: Carlos Jiménez-Farfán, Irene Garcia-Camacho, Jay Kamat, Júlia Borràs
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #18 · Score: 0.3352
+- Rank: #25 · Score: 0.3316
 - Topics: Guidance, Navigation & Control, Aerodynamics & CFD
 
 ## Abstract

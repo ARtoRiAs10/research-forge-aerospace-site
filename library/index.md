@@ -2,7 +2,7 @@
 
 ## Datasets mentioned
 
-- MATH (12 papers)
+- MATH (15 papers)
 - DR2full (1 papers)
 - GLUE (1 papers)
 - IQ1M (1 papers)

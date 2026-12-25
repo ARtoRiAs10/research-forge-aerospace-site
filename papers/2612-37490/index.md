@@ -4,7 +4,7 @@
 - Authors: Wang Chen, Yuelei Zhu, Yong Zhao, Weitian Wu
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #22 · Score: 0.3282
+- Rank: #30 · Score: 0.3245
 - Topics: Guidance, Navigation & Control, Structures & Composites
 
 ## Abstract

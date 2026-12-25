@@ -2,15 +2,15 @@
 
 > Aerospace research: aerodynamics and CFD, guidance/navigation/control, orbital mechanics, structures and composites, UAV autonomy, space systems, hypersonics, aeroacoustics, and machine learning for flight dynamics.
 
-Week: 2026-W52 · Papers: 248 · Prototypes: 8 · Topics: 9
+Week: 2026-W52 · Papers: 308 · Prototypes: 10 · Topics: 9
 
 ## Top picks
 
-- [1. Exploiting Continuous and Morphological Symmetries for Learning Quadrotor Dynamics](/research-forge-aerospace-site/papers/2612-39153/index.md) — score 0.426
-- [2. Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance](/research-forge-aerospace-site/papers/2612-39707/index.md) — score 0.420
-- [3. DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models](/research-forge-aerospace-site/papers/2612-39173/index.md) — score 0.394
-- [4. Variational Imaging with Total Deep Variation: A Foundational Regularizer for Inverse Problems](/research-forge-aerospace-site/papers/2612-39524/index.md) — score 0.391
-- [5. AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation](/research-forge-aerospace-site/papers/2612-30655/index.md) — score 0.390
+- [1. RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](/research-forge-aerospace-site/papers/2612-41437/index.md) — score 0.435
+- [2. Exploiting Continuous and Morphological Symmetries for Learning Quadrotor Dynamics](/research-forge-aerospace-site/papers/2612-39153/index.md) — score 0.422
+- [3. Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance](/research-forge-aerospace-site/papers/2612-39707/index.md) — score 0.416
+- [4. Attention-Guided Multimodal Physiological Signal Fusion Network for Driver Cognitive Workload Recognition](/research-forge-aerospace-site/papers/2612-40852/index.md) — score 0.399
+- [5. WAM Beats VLA on Most Tasks in a Controlled Comparison](/research-forge-aerospace-site/papers/2612-41454/index.md) — score 0.392
 
 ## Pages
 

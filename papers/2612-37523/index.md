@@ -4,7 +4,7 @@
 - Authors: Spandan Dash, Dwaipayan Dubey, Liton Majumdar
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #17 · Score: 0.3353
+- Rank: #24 · Score: 0.3316
 - Topics: Aerodynamics & CFD, Aeroacoustics, Guidance, Navigation & Control
 
 ## Abstract

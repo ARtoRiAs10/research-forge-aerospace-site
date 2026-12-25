@@ -4,7 +4,7 @@
 - Authors: Jordan Dowdy, Nicolas Kosanovic, Jean Chagas Vaz
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #42 · Score: 0.2997
+- Rank: #56 · Score: 0.2960
 - Topics: Guidance, Navigation & Control
 
 ## Abstract

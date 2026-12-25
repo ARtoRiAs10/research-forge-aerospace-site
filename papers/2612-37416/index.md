@@ -4,7 +4,7 @@
 - Authors: Huifang Lyu, James Alvey, Philippa S. Cole, Valerie Domcke, Paraskevas Lampropoulos, Mauro Pieroni, Christoph Weniger
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #9 · Score: 0.3834
+- Rank: #13 · Score: 0.3797
 - Topics: Guidance, Navigation & Control, Aerodynamics & CFD
 
 ## Abstract

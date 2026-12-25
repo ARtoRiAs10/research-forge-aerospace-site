@@ -4,7 +4,7 @@
 - Authors: Congsheng Xu, Mingzhe Ye, Xiaoqian Wu, Zhihong Liu, Xiangcheng Liu, Chengrui Wu, Jianbo Zhou, Yaping Li, Yiqing Wang, Haotian He, Yi Yang, Yiyang Chen, Shuai Chen, Ziheng Xi, Jiacheng Li, Wei Xiao, Yiming Chen, Jiachun Jin, Zetong Zhou, Yifan Han, Zhe Shuai, Yitian Liu, Zhaohui Yang, Xinyan Le, Yanming Shao, Junting Chen, Zhongxi Chen, Zhixuan Liang, Qixuan Zhang, Jiawei Wang, Yihong Dong, Haonan Wang, Qi Zhang, Zhisheng Zheng, Wenchao Yue, Yao Mu, Zhijie Deng, Xiaokang Yang
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #41 · Score: 0.3020
+- Rank: #53 · Score: 0.2983
 - Topics: UAV & Autonomy, ML for Flight Dynamics, Guidance, Navigation & Control, Aerodynamics & CFD
 
 ## Abstract

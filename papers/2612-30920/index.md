@@ -4,7 +4,7 @@
 - Authors: Gabriel Jarry-Bolduc
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #38 · Score: 0.3071
+- Rank: #49 · Score: 0.3036
 - Topics: Aerodynamics & CFD, Structures & Composites
 
 ## Abstract
