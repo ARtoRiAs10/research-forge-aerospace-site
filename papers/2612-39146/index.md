@@ -4,7 +4,7 @@
 - Authors: Irfan Tito Kurniawan, Guanda Li, Wei Zhu, Mitsuhiro Hayashibe
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #38 · Score: 0.3164
+- Rank: #38 · Score: 0.3127
 - Topics: Aerodynamics & CFD, Guidance, Navigation & Control, UAV & Autonomy, ML for Flight Dynamics
 
 ## Abstract

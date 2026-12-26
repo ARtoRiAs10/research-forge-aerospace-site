@@ -4,7 +4,7 @@
 - Authors: Michael Danner, Jan Weber, Bakir Hadžić, Wenjing Cao, Matthias Rätsch
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #60 · Score: 0.2945
+- Rank: #60 · Score: 0.2907
 - Topics: Guidance, Navigation & Control, UAV & Autonomy
 
 ## Abstract

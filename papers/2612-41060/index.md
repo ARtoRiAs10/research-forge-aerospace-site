@@ -4,7 +4,7 @@
 - Authors: Michael N. Katehakis, Sheldon M. Ross, Tianchi Zhao
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #55 · Score: 0.2979
+- Rank: #55 · Score: 0.2941
 - Topics: Aerodynamics & CFD
 
 ## Abstract

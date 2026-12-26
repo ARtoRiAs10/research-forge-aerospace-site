@@ -4,7 +4,7 @@
 - Authors: Ioannis Kordonis, Petros Maragos
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #59 · Score: 0.2947
+- Rank: #59 · Score: 0.2909
 - Topics: Guidance, Navigation & Control, Aerodynamics & CFD
 
 ## Abstract

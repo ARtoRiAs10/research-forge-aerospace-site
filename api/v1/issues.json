@@ -4,7 +4,7 @@
     {
       "week": "2026-W52",
       "title": "Weekly Letter — 2026-W52",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "paper_ids": [
         "2612.41437",
         "2612.39153",
@@ -29,8 +29,8 @@
         "2612.31180",
         "2612.40685",
         "2612.39236",
-        "2612.37523",
         "2612.35292",
+        "2612.37523",
         "2612.39159",
         "2612.40859",
         "2612.39558",
@@ -45,8 +45,8 @@
         "2612.35283",
         "2612.39146",
         "2612.39590",
-        "2612.40954",
         "2612.31067",
+        "2612.40954",
         "2612.39663",
         "2612.37695",
         "2612.37220",
@@ -72,7 +72,7 @@
           "paper_id": "2612.41437",
           "rank": 1,
           "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
-          "score": 0.434742,
+          "score": 0.430979,
           "topics": [
             "uav-autonomy",
             "aerodynamics-cfd",
@@ -85,7 +85,7 @@
           "paper_id": "2612.39153",
           "rank": 2,
           "title": "Exploiting Continuous and Morphological Symmetries for Learning Quadrotor Dynamics",
-          "score": 0.421859,
+          "score": 0.418153,
           "topics": [
             "uav-autonomy",
             "guidance-navigation-control",
@@ -97,7 +97,7 @@
           "paper_id": "2612.39707",
           "rank": 3,
           "title": "Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance",
-          "score": 0.416372,
+          "score": 0.412666,
           "topics": [
             "guidance-navigation-control",
             "uav-autonomy",

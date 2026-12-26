@@ -60,20 +60,20 @@
         "MATH"
       ],
       "categories": [
-        "cs.RO",
-        "cs.AI"
+        "cs.AI",
+        "cs.RO"
       ],
-      "score": 0.434742,
+      "score": 0.430979,
       "rank": 1,
       "week": "2026-W52",
-      "score_explanation": "score=0.4347: recency=0.246 (age 1d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.150 (code=True, datasets=1); domain_relevance=0.039 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.4310: recency=0.242 (age 2d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.150 (code=True, datasets=1); domain_relevance=0.039 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9847147529344312,
+          "raw": 0.969663144646718,
           "weight": 0.25,
-          "contribution": 0.2461786882336078,
-          "explanation": "age 1d, half-life 45d"
+          "contribution": 0.2424157861616795,
+          "explanation": "age 2d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -178,7 +178,7 @@
         "source_url": "https://arxiv.org/abs/2612.41437v1",
         "model": "mock-summarizer-v1",
         "prompt_version": "v2",
-        "generated_at": "2026-12-25T13:49:33.665212Z"
+        "generated_at": "2026-12-26T13:04:33.640218Z"
       },
       "topics": [
         {
@@ -317,17 +317,17 @@
         "cs.RO",
         "cs.LG"
       ],
-      "score": 0.421859,
+      "score": 0.418153,
       "rank": 2,
       "week": "2026-W52",
-      "score_explanation": "score=0.4219: recency=0.242 (age 2d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.033 (33% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.041 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.4182: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.033 (33% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.041 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.969663144646718,
+          "raw": 0.9548416039104165,
           "weight": 0.25,
-          "contribution": 0.2424157861616795,
-          "explanation": "age 2d, half-life 45d"
+          "contribution": 0.23871040097760413,
+          "explanation": "age 3d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -495,17 +495,17 @@
         "cs.LG",
         "cs.RO"
       ],
-      "score": 0.416372,
+      "score": 0.412666,
       "rank": 3,
       "week": "2026-W52",
-      "score_explanation": "score=0.4164: recency=0.242 (age 2d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.069 (1 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.4127: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.069 (1 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.969663144646718,
+          "raw": 0.9548416039104165,
           "weight": 0.25,
-          "contribution": 0.2424157861616795,
-          "explanation": "age 2d, half-life 45d"
+          "contribution": 0.23871040097760413,
+          "explanation": "age 3d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -1061,17 +1061,17 @@
       "categories": [
         "cs.RO"
       ],
-      "score": 0.398805,
+      "score": 0.395042,
       "rank": 4,
       "week": "2026-W52",
-      "score_explanation": "score=0.3988: recency=0.246 (age 1d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.048 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3950: recency=0.242 (age 2d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.048 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9847147529344312,
+          "raw": 0.969663144646718,
           "weight": 0.25,
-          "contribution": 0.2461786882336078,
-          "explanation": "age 1d, half-life 45d"
+          "contribution": 0.2424157861616795,
+          "explanation": "age 2d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -1231,21 +1231,21 @@
       ],
       "datasets": [],
       "categories": [
-        "cs.RO",
         "cs.AI",
-        "cs.CV"
+        "cs.CV",
+        "cs.RO"
       ],
-      "score": 0.391956,
+      "score": 0.388193,
       "rank": 5,
       "week": "2026-W52",
-      "score_explanation": "score=0.3920: recency=0.246 (age 1d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.041 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3882: recency=0.242 (age 2d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.041 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9847147529344312,
+          "raw": 0.969663144646718,
           "weight": 0.25,
-          "contribution": 0.2461786882336078,
-          "explanation": "age 1d, half-life 45d"
+          "contribution": 0.2424157861616795,
+          "explanation": "age 2d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -1348,7 +1348,7 @@
         "source_url": "https://arxiv.org/abs/2612.41454v1",
         "model": "mock-summarizer-v1",
         "prompt_version": "v2",
-        "generated_at": "2026-12-25T13:49:33.712274Z"
+        "generated_at": "2026-12-26T13:04:33.690906Z"
       },
       "topics": [
         {
@@ -1485,17 +1485,17 @@
       "categories": [
         "cs.RO"
       ],
-      "score": 0.391942,
+      "score": 0.388179,
       "rank": 6,
       "week": "2026-W52",
-      "score_explanation": "score=0.3919: recency=0.246 (age 1d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.041 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3882: recency=0.242 (age 2d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.041 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9847147529344312,
+          "raw": 0.969663144646718,
           "weight": 0.25,
-          "contribution": 0.2461786882336078,
-          "explanation": "age 1d, half-life 45d"
+          "contribution": 0.2424157861616795,
+          "explanation": "age 2d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -1730,17 +1730,17 @@
         "cs.RO",
         "cs.CV"
       ],
-      "score": 0.390261,
+      "score": 0.386556,
       "rank": 7,
       "week": "2026-W52",
-      "score_explanation": "score=0.3903: recency=0.242 (age 2d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.043 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3866: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.043 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.969663144646718,
+          "raw": 0.9548416039104165,
           "weight": 0.25,
-          "contribution": 0.2424157861616795,
-          "explanation": "age 2d, half-life 45d"
+          "contribution": 0.23871040097760413,
+          "explanation": "age 3d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -1943,17 +1943,17 @@
         "cs.LG",
         "math.OC"
       ],
-      "score": 0.387672,
+      "score": 0.383966,
       "rank": 8,
       "week": "2026-W52",
-      "score_explanation": "score=0.3877: recency=0.242 (age 2d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.040 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3840: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.040 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.969663144646718,
+          "raw": 0.9548416039104165,
           "weight": 0.25,
-          "contribution": 0.2424157861616795,
-          "explanation": "age 2d, half-life 45d"
+          "contribution": 0.23871040097760413,
+          "explanation": "age 3d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -2114,17 +2114,17 @@
       "categories": [
         "cs.RO"
       ],
-      "score": 0.386597,
+      "score": 0.383166,
       "rank": 9,
       "week": "2026-W52",
-      "score_explanation": "score=0.3866: recency=0.224 (age 7d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.057 (1 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3832: recency=0.221 (age 8d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.057 (1 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.8977865850653692,
+          "raw": 0.8840636953004919,
           "weight": 0.25,
-          "contribution": 0.2244466462663423,
-          "explanation": "age 7d, half-life 45d"
+          "contribution": 0.22101592382512297,
+          "explanation": "age 8d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -2430,17 +2430,17 @@
         "cs.AI",
         "cs.LG"
       ],
-      "score": 0.384845,
+      "score": 0.381196,
       "rank": 10,
       "week": "2026-W52",
-      "score_explanation": "score=0.3848: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.041 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3812: recency=0.235 (age 4d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.041 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9548416039104165,
+          "raw": 0.9402466140861618,
           "weight": 0.25,
-          "contribution": 0.23871040097760413,
-          "explanation": "age 3d, half-life 45d"
+          "contribution": 0.23506165352154046,
+          "explanation": "age 4d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -3027,17 +3027,17 @@
         "cs.RO",
         "cs.CV"
       ],
-      "score": 0.382441,
+      "score": 0.378792,
       "rank": 11,
       "week": "2026-W52",
-      "score_explanation": "score=0.3824: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.039 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3788: recency=0.235 (age 4d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.039 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9548416039104165,
+          "raw": 0.9402466140861618,
           "weight": 0.25,
-          "contribution": 0.23871040097760413,
-          "explanation": "age 3d, half-life 45d"
+          "contribution": 0.23506165352154046,
+          "explanation": "age 4d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -3222,17 +3222,17 @@
         "cs.AI",
         "cs.RO"
       ],
-      "score": 0.382435,
+      "score": 0.37873,
       "rank": 12,
       "week": "2026-W52",
-      "score_explanation": "score=0.3824: recency=0.242 (age 2d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.035 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3787: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.035 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.969663144646718,
+          "raw": 0.9548416039104165,
           "weight": 0.25,
-          "contribution": 0.2424157861616795,
-          "explanation": "age 2d, half-life 45d"
+          "contribution": 0.23871040097760413,
+          "explanation": "age 3d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -3451,17 +3451,17 @@
         "astro-ph.HE",
         "astro-ph.IM"
       ],
-      "score": 0.379742,
+      "score": 0.376093,
       "rank": 13,
       "week": "2026-W52",
-      "score_explanation": "score=0.3797: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.036 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3761: recency=0.235 (age 4d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.036 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9548416039104165,
+          "raw": 0.9402466140861618,
           "weight": 0.25,
-          "contribution": 0.23871040097760413,
-          "explanation": "age 3d, half-life 45d"
+          "contribution": 0.23506165352154046,
+          "explanation": "age 4d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -3628,20 +3628,20 @@
       ],
       "datasets": [],
       "categories": [
-        "cs.RO",
-        "cs.AI"
+        "cs.AI",
+        "cs.RO"
       ],
-      "score": 0.379596,
+      "score": 0.375833,
       "rank": 14,
       "week": "2026-W52",
-      "score_explanation": "score=0.3796: recency=0.246 (age 1d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.028 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3758: recency=0.242 (age 2d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.028 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9847147529344312,
+          "raw": 0.969663144646718,
           "weight": 0.25,
-          "contribution": 0.2461786882336078,
-          "explanation": "age 1d, half-life 45d"
+          "contribution": 0.2424157861616795,
+          "explanation": "age 2d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -3737,7 +3737,7 @@
         "source_url": "https://arxiv.org/abs/2612.41181v1",
         "model": "mock-summarizer-v1",
         "prompt_version": "v2",
-        "generated_at": "2026-12-25T13:49:33.813966Z"
+        "generated_at": "2026-12-26T13:04:33.806713Z"
       },
       "topics": [
         {
@@ -3855,17 +3855,17 @@
         "cs.LG",
         "cs.NE"
       ],
-      "score": 0.379358,
+      "score": 0.375709,
       "rank": 15,
       "week": "2026-W52",
-      "score_explanation": "score=0.3794: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.036 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3757: recency=0.235 (age 4d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.036 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9548416039104165,
+          "raw": 0.9402466140861618,
           "weight": 0.25,
-          "contribution": 0.23871040097760413,
-          "explanation": "age 3d, half-life 45d"
+          "contribution": 0.23506165352154046,
+          "explanation": "age 4d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -4116,17 +4116,17 @@
       "categories": [
         "cs.RO"
       ],
-      "score": 0.378398,
+      "score": 0.374635,
       "rank": 16,
       "week": "2026-W52",
-      "score_explanation": "score=0.3784: recency=0.246 (age 1d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.027 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3746: recency=0.242 (age 2d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.027 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9847147529344312,
+          "raw": 0.969663144646718,
           "weight": 0.25,
-          "contribution": 0.2461786882336078,
-          "explanation": "age 1d, half-life 45d"
+          "contribution": 0.2424157861616795,
+          "explanation": "age 2d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -4359,17 +4359,17 @@
       "categories": [
         "cs.RO"
       ],
-      "score": 0.363704,
+      "score": 0.360055,
       "rank": 17,
       "week": "2026-W52",
-      "score_explanation": "score=0.3637: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.020 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3601: recency=0.235 (age 4d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.105 (code=True, datasets=0); domain_relevance=0.020 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9548416039104165,
+          "raw": 0.9402466140861618,
           "weight": 0.25,
-          "contribution": 0.23871040097760413,
-          "explanation": "age 3d, half-life 45d"
+          "contribution": 0.23506165352154046,
+          "explanation": "age 4d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -4598,17 +4598,17 @@
       "categories": [
         "cs.RO"
       ],
-      "score": 0.3606,
+      "score": 0.357169,
       "rank": 18,
       "week": "2026-W52",
-      "score_explanation": "score=0.3606: recency=0.224 (age 7d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.100 (venue=2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Pittsburgh, PA, USA, 2026, pp. 4033-4040); code_data=0.000 (code=False, datasets=0); domain_relevance=0.036 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3572: recency=0.221 (age 8d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.100 (venue=2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Pittsburgh, PA, USA, 2026, pp. 4033-4040); code_data=0.000 (code=False, datasets=0); domain_relevance=0.036 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.8977865850653692,
+          "raw": 0.8840636953004919,
           "weight": 0.25,
-          "contribution": 0.2244466462663423,
-          "explanation": "age 7d, half-life 45d"
+          "contribution": 0.22101592382512297,
+          "explanation": "age 8d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -4791,17 +4791,17 @@
         "hep-ph",
         "physics.atom-ph"
       ],
-      "score": 0.360574,
+      "score": 0.356981,
       "rank": 19,
       "week": "2026-W52",
-      "score_explanation": "score=0.3606: recency=0.235 (age 4d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.033 (33% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.047 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3570: recency=0.231 (age 5d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.033 (33% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.047 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9402466140861618,
+          "raw": 0.9258747122872905,
           "weight": 0.25,
-          "contribution": 0.23506165352154046,
-          "explanation": "age 4d, half-life 45d"
+          "contribution": 0.23146867807182261,
+          "explanation": "age 5d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -5035,17 +5035,17 @@
         "cs.CV",
         "cs.RO"
       ],
-      "score": 0.356533,
+      "score": 0.35294,
       "rank": 20,
       "week": "2026-W52",
-      "score_explanation": "score=0.3565: recency=0.235 (age 4d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.076 (2 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3529: recency=0.231 (age 5d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.076 (2 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9402466140861618,
+          "raw": 0.9258747122872905,
           "weight": 0.25,
-          "contribution": 0.23506165352154046,
-          "explanation": "age 4d, half-life 45d"
+          "contribution": 0.23146867807182261,
+          "explanation": "age 5d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -5212,17 +5212,17 @@
         "cs.RO",
         "eess.SY"
       ],
-      "score": 0.345734,
+      "score": 0.342303,
       "rank": 21,
       "week": "2026-W52",
-      "score_explanation": "score=0.3457: recency=0.224 (age 7d, half-life 45d); citation_velocity=0.084 (28.0 cites/yr, 7 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=Proceedings of Robotics: Science and Systems (2012), VIII); code_data=0.000 (code=False, datasets=0); domain_relevance=0.037 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3423: recency=0.221 (age 8d, half-life 45d); citation_velocity=0.084 (28.0 cites/yr, 7 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=Proceedings of Robotics: Science and Systems (2012), VIII); code_data=0.000 (code=False, datasets=0); domain_relevance=0.037 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.8977865850653692,
+          "raw": 0.8840636953004919,
           "weight": 0.25,
-          "contribution": 0.2244466462663423,
-          "explanation": "age 7d, half-life 45d"
+          "contribution": 0.22101592382512297,
+          "explanation": "age 8d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -5432,17 +5432,17 @@
         "astro-ph.EP",
         "astro-ph.IM"
       ],
-      "score": 0.338794,
+      "score": 0.335031,
       "rank": 22,
       "week": "2026-W52",
-      "score_explanation": "score=0.3388: recency=0.246 (age 1d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.033 (33% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.059 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3350: recency=0.242 (age 2d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.033 (33% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.059 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9847147529344312,
+          "raw": 0.969663144646718,
           "weight": 0.25,
-          "contribution": 0.2461786882336078,
-          "explanation": "age 1d, half-life 45d"
+          "contribution": 0.2424157861616795,
+          "explanation": "age 2d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -5743,17 +5743,17 @@
         "astro-ph.IM",
         "cs.AI"
       ],
-      "score": 0.337034,
+      "score": 0.333328,
       "rank": 23,
       "week": "2026-W52",
-      "score_explanation": "score=0.3370: recency=0.242 (age 2d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.033 (33% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.061 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3333: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.033 (33% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.061 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.969663144646718,
+          "raw": 0.9548416039104165,
           "weight": 0.25,
-          "contribution": 0.2424157861616795,
-          "explanation": "age 2d, half-life 45d"
+          "contribution": 0.23871040097760413,
+          "explanation": "age 3d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -6091,495 +6091,6 @@
       "prototype": null
     },
     {
-      "id": "2612.37523",
-      "slug": "2612-37523",
-      "title": "Prospects for Exoplanet Atmospheric Characterization with the Proposed 13.7 m National Large Optical-Infrared Telescope (NLOT)",
-      "authors": [
-        "Spandan Dash",
-        "Dwaipayan Dubey",
-        "Liton Majumdar"
-      ],
-      "abstract": "The proposed 13.7 m National Large Optical--Infrared Telescope (NLOT) at Hanle, India, would be the largest optical-infrared telescope in the Eastern Hemisphere, filling a geographical gap in high-resolution cross-correlation spectroscopy (HRCCS) of exoplanet atmospheres. We present nlotsim, a fast, open-source optimistic detectability calculator, and use it to predict which confirmed exoplanets are accessible to a near-infrared échelle spectrograph ($R = 60{,}000$, 5% throughput) on NLOT. Of 6451 confirmed planets, 5308 are observable below airmass 2 from Hanle; 3600 have at least one observable transit and 1847 an observable dayside window per year. Assuming photon-limited noise and 1000 resolved $K$-band lines, 131 planets reach $\\mathrm{SNR} > 5$ in a single transit and 268 in a single 4h dayside observation, dominated by hot and ultra-hot Jovians. Observing every qualifying event within a year raises these upper limits to 519 and 502, including 117 sub-Neptunes in transmission. End-to-end $YJHK$-band transit simulations of three such planets, generated with Ratri and analysed with Upamana, recover injected signals for all three planets. A single partial transit of WASP-76b yields independent detections of H$_2$O and CO, two transits of WASP-77Ab a clear H$_2$O detection, and four transits of the warm Neptune HAT-P-11b detections of both CH$_4$ and NH$_3$. Combining nights sharpens detections, extending NLOT's reach into the sub-Jovian regime. Free-chemistry retrievals tightly constrain the abundances for all detected molecules in all three planets, but several discrepancies between retrieved and injected parameters highlight issues that can also crop up during analysis of real datasets. NLOT would thus provide the Eastern Hemisphere with a competitive HRCCS facility, complementing the upcoming extremely large telescopes.",
-      "published": "2026-12-22",
-      "updated": "2026-12-22",
-      "url": "https://arxiv.org/abs/2612.37523v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.37523v1",
-      "venue": null,
-      "license": null,
-      "source": "arxiv",
-      "arxiv_id": "2612.37523v1",
-      "doi": null,
-      "citation_count": 0,
-      "influential_citations": 0,
-      "citation_velocity": 0.0,
-      "has_code": false,
-      "code_urls": [],
-      "datasets": [
-        "MATH"
-      ],
-      "categories": [
-        "astro-ph.EP",
-        "astro-ph.IM"
-      ],
-      "score": 0.331626,
-      "rank": 24,
-      "week": "2026-W52",
-      "score_explanation": "score=0.3316: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.048 (0 keyword hits, embedding similarity to 12 seeds)",
-      "factors": [
-        {
-          "name": "recency",
-          "raw": 0.9548416039104165,
-          "weight": 0.25,
-          "contribution": 0.23871040097760413,
-          "explanation": "age 3d, half-life 45d"
-        },
-        {
-          "name": "citation_velocity",
-          "raw": 0.0,
-          "weight": 0.15,
-          "contribution": 0.0,
-          "explanation": "0.0 cites/yr, 0 total"
-        },
-        {
-          "name": "author_signal",
-          "raw": 0.0,
-          "weight": 0.1,
-          "contribution": 0.0,
-          "explanation": "0% match to configured author signals"
-        },
-        {
-          "name": "venue_signal",
-          "raw": 0.0,
-          "weight": 0.1,
-          "contribution": 0.0,
-          "explanation": "venue=unknown"
-        },
-        {
-          "name": "code_data",
-          "raw": 0.3,
-          "weight": 0.15,
-          "contribution": 0.045,
-          "explanation": "code=False, datasets=1"
-        },
-        {
-          "name": "domain_relevance",
-          "raw": 0.19166296949998196,
-          "weight": 0.25,
-          "contribution": 0.04791574237499549,
-          "explanation": "0 keyword hits, embedding similarity to 12 seeds"
-        }
-      ],
-      "summary": {
-        "paper_id": "2612.37523",
-        "problem": "The proposed 13.7 m National Large Optical--Infrared Telescope (NLOT) at Hanle, India, would be the largest optical-infrared telescope in the Eastern Hemisphere, filling a geographical gap in high-resolution cross-correlation spectroscopy (HRCCS) of exoplanet atmospheres.",
-        "method": "We present nlotsim, a fast, open-source optimistic detectability calculator, and use it to predict which confirmed exoplanets are accessible to a near-infrared échelle spectrograph ($R = 60{,}000$, 5% throughput) on NLOT.",
-        "key_result": "The proposed 13.7 m National Large Optical--Infrared Telescope (NLOT) at Hanle, India, would be the largest optical-infrared telescope in the Eastern Hemisphere, filling a geographical gap in high-resolution cross-correlation spectroscopy (HRCCS) of exoplanet atmospheres.",
-        "key_numbers": [
-          {
-            "value": 13.7,
-            "metric": "reported value",
-            "dataset": "MATH",
-            "context": "The proposed 13.7 m National Large Optical--Infrared Telescope (NLOT) at Hanle, India, would be the largest optical-infrared telescope in the Eastern Hemisphere, filling a geographical gap in high-res",
-            "source_url": "https://arxiv.org/abs/2612.37523v1"
-          },
-          {
-            "value": "60",
-            "metric": "reported value",
-            "dataset": "MATH",
-            "context": "We present nlotsim, a fast, open-source optimistic detectability calculator, and use it to predict which confirmed exoplanets are accessible to a near-infrared échelle spectrograph ($R = 60{,}000$, 5%",
-            "source_url": "https://arxiv.org/abs/2612.37523v1"
-          },
-          {
-            "value": "000",
-            "metric": "reported value",
-            "dataset": "MATH",
-            "context": "We present nlotsim, a fast, open-source optimistic detectability calculator, and use it to predict which confirmed exoplanets are accessible to a near-infrared échelle spectrograph ($R = 60{,}000$, 5%",
-            "source_url": "https://arxiv.org/abs/2612.37523v1"
-          },
-          {
-            "value": "5",
-            "metric": "reported value (%)",
-            "dataset": "MATH",
-            "context": "We present nlotsim, a fast, open-source optimistic detectability calculator, and use it to predict which confirmed exoplanets are accessible to a near-infrared échelle spectrograph ($R = 60{,}000$, 5%",
-            "source_url": "https://arxiv.org/abs/2612.37523v1"
-          },
-          {
-            "value": "6451",
-            "metric": "reported value",
-            "dataset": "MATH",
-            "context": "Of 6451 confirmed planets, 5308 are observable below airmass 2 from Hanle; 3600 have at least one observable transit and 1847 an observable dayside window per year.",
-            "source_url": "https://arxiv.org/abs/2612.37523v1"
-          },
-          {
-            "value": "5308",
-            "metric": "reported value",
-            "dataset": "MATH",
-            "context": "Of 6451 confirmed planets, 5308 are observable below airmass 2 from Hanle; 3600 have at least one observable transit and 1847 an observable dayside window per year.",
-            "source_url": "https://arxiv.org/abs/2612.37523v1"
-          }
-        ],
-        "assumptions": [
-          "Not explicitly stated in the abstract."
-        ],
-        "limitations": [
-          "Not explicitly stated in the abstract."
-        ],
-        "datasets": [
-          "MATH"
-        ],
-        "equations": [
-          "R = 60{,}000",
-          "-band lines, 131 planets reach",
-          "YJHK"
-        ],
-        "claimed_novelty": "Novelty is not explicitly claimed in the abstract.",
-        "confidence": 0.908,
-        "unsupported_claims": [
-          "claimed_novelty: little lexical support in abstract"
-        ],
-        "source_url": "https://arxiv.org/abs/2612.37523v1",
-        "model": "mock-summarizer-v1",
-        "prompt_version": "v2",
-        "generated_at": "2026-12-23T13:52:23.125449Z"
-      },
-      "topics": [
-        {
-          "id": "aerodynamics-cfd",
-          "name": "Aerodynamics & CFD",
-          "confidence": 0.416
-        },
-        {
-          "id": "aeroacoustics",
-          "name": "Aeroacoustics",
-          "confidence": 0.231
-        },
-        {
-          "id": "guidance-navigation-control",
-          "name": "Guidance, Navigation & Control",
-          "confidence": 0.229
-        }
-      ],
-      "primary_topic": {
-        "id": "aerodynamics-cfd",
-        "name": "Aerodynamics & CFD",
-        "confidence": 0.416
-      },
-      "buildability": {
-        "paper_id": "2612.37523",
-        "method_family": null,
-        "algorithm_steps": [
-          "We present nlotsim, a fast, open-source optimistic detectability calculator, and use it to predict which confirmed exoplanets are accessible to a near-infrared échelle spectrograph ($R = 60{,}000$, 5% throughput) on NLOT",
-          "Assuming photon-limited noise and 1000 resolved $K$-band lines, 131 planets reach $\\mathrm{SNR} > 5$ in a single transit and 268 in a single 4h dayside observation, dominated by hot and ultra-hot Jovians."
-        ],
-        "inputs": [
-          "paper abstract and metadata",
-          "dataset: MATH"
-        ],
-        "outputs": [
-          "measured properties / benchmark results",
-          "REPRODUCTION_REPORT.md"
-        ],
-        "existing_code": [],
-        "datasets": [
-          "MATH"
-        ],
-        "compute_needs": "CPU-sufficient prototype; original compute not fully specified in the abstract.",
-        "hyperparameters": {},
-        "reproducibility_difficulty": 4,
-        "reproducibility_reason": "baseline: method requires re-implementation from the abstract; +1: no code link found",
-        "application_potential": 4,
-        "application_reason": "baseline: potential for adaptation is plausible but unverified; +1: named datasets found; +1: practical cues: fast, open-source",
-        "reported_results": [
-          {
-            "metric": "reported value",
-            "value": "13.7",
-            "dataset": "MATH",
-            "source_url": "https://arxiv.org/abs/2612.37523v1",
-            "context": "The proposed 13.7 m National Large Optical--Infrared Telescope (NLOT) at Hanle, India, would be the largest optical-infrared telescope in the Eastern Hemisphere, filling a geographical gap in high-res"
-          },
-          {
-            "metric": "reported value",
-            "value": "60",
-            "dataset": "MATH",
-            "source_url": "https://arxiv.org/abs/2612.37523v1",
-            "context": "We present nlotsim, a fast, open-source optimistic detectability calculator, and use it to predict which confirmed exoplanets are accessible to a near-infrared échelle spectrograph ($R = 60{,}000$, 5%"
-          },
-          {
-            "metric": "reported value",
-            "value": "000",
-            "dataset": "MATH",
-            "source_url": "https://arxiv.org/abs/2612.37523v1",
-            "context": "We present nlotsim, a fast, open-source optimistic detectability calculator, and use it to predict which confirmed exoplanets are accessible to a near-infrared échelle spectrograph ($R = 60{,}000$, 5%"
-          },
-          {
-            "metric": "reported value (%)",
-            "value": "5",
-            "dataset": "MATH",
-            "source_url": "https://arxiv.org/abs/2612.37523v1",
-            "context": "We present nlotsim, a fast, open-source optimistic detectability calculator, and use it to predict which confirmed exoplanets are accessible to a near-infrared échelle spectrograph ($R = 60{,}000$, 5%"
-          },
-          {
-            "metric": "reported value",
-            "value": "6451",
-            "dataset": "MATH",
-            "source_url": "https://arxiv.org/abs/2612.37523v1",
-            "context": "Of 6451 confirmed planets, 5308 are observable below airmass 2 from Hanle; 3600 have at least one observable transit and 1847 an observable dayside window per year."
-          },
-          {
-            "metric": "reported value",
-            "value": "5308",
-            "dataset": "MATH",
-            "source_url": "https://arxiv.org/abs/2612.37523v1",
-            "context": "Of 6451 confirmed planets, 5308 are observable below airmass 2 from Hanle; 3600 have at least one observable transit and 1847 an observable dayside window per year."
-          }
-        ],
-        "source_url": "https://arxiv.org/abs/2612.37523v1"
-      },
-      "prototype": null
-    },
-    {
-      "id": "2612.30880",
-      "slug": "2612-30880",
-      "title": "MAGI v1.0: Fast multi-stage Monte Carlo particle simulations via a conditional variational autoencoder",
-      "authors": [
-        "Francesco Monastra",
-        "Marco Pietrosanto",
-        "Giuseppe Angora",
-        "Stefano Cavuoti",
-        "Francesco Fenu",
-        "Simone Lotti",
-        "Matteo Perri"
-      ],
-      "abstract": "Monte Carlo simulation time of the particle induced background in high-energy detectors is heavily dominated by transporting primary particles far from the sensitive volumes. This computational ballast limits achievable statistics and recurs at every design iteration. Recording and resampling particles on a smaller boundary surface mitigates the cost, yet a finite recorded sample caps the statistical gain and introduces correlations and biases upon reuse. We present MAGI (Multivariate Autoencoder for particle Generative Inference), an open-source conditional variational autoencoder (cVAE) in its v1.0 release that learns the joint distribution of species, energy, position, and direction of particles crossing a spherical surface in a Geant4 mass model. MAGI then generates crossings that are injected into the inner geometry to remove the need for repeated outer transport. Energy is modeled as a gated mixture of a rational-quadratic spline-flow continuum and line components at fixed energies, paired with a learned conditional coupling flow as the latent prior. Across multi-stage benchmarks spanning different fluxes and geometries, v1.0.0 achieves detector-level closures of $R=1.00\\pm0.01$ and $R=1.01\\pm0.02$ in standard regimes, statistical amplifications from 145 to 12175, and single-simulation speed-ups from 2.0 to 247 (with net speed-ups reaching up to 190 at $10^3$ times the training exposure). In more demanding regimes, we observe a $7\\,\\%$ deficit for decay-chain models (within $95\\,\\%$ confidence intervals) and a pooled excess of $10\\,\\%$ and $7\\,\\%$ across two detector channels, tracing these limitations to prior--posterior mismatch, conditional independence of crossings from the same primary, position--direction coupling, and initialisation variance that guide future architectural developments.",
-      "published": "2026-12-18",
-      "updated": "2026-12-18",
-      "url": "https://arxiv.org/abs/2612.30880v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.30880v1",
-      "venue": null,
-      "license": null,
-      "source": "arxiv",
-      "arxiv_id": "2612.30880v1",
-      "doi": null,
-      "citation_count": 0,
-      "influential_citations": 0,
-      "citation_velocity": 0.0,
-      "has_code": false,
-      "code_urls": [],
-      "datasets": [],
-      "categories": [
-        "astro-ph.IM",
-        "cs.LG",
-        "hep-ex"
-      ],
-      "score": 0.280983,
-      "rank": 24,
-      "week": "2026-W52",
-      "score_explanation": "score=0.2810: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.042 (0 keyword hits, embedding similarity to 12 seeds)",
-      "factors": [
-        {
-          "name": "recency",
-          "raw": 0.9548416039104165,
-          "weight": 0.25,
-          "contribution": 0.23871040097760413,
-          "explanation": "age 3d, half-life 45d"
-        },
-        {
-          "name": "citation_velocity",
-          "raw": 0.0,
-          "weight": 0.15,
-          "contribution": 0.0,
-          "explanation": "0.0 cites/yr, 0 total"
-        },
-        {
-          "name": "author_signal",
-          "raw": 0.0,
-          "weight": 0.1,
-          "contribution": 0.0,
-          "explanation": "0% match to configured author signals"
-        },
-        {
-          "name": "venue_signal",
-          "raw": 0.0,
-          "weight": 0.1,
-          "contribution": 0.0,
-          "explanation": "venue=unknown"
-        },
-        {
-          "name": "code_data",
-          "raw": 0.0,
-          "weight": 0.15,
-          "contribution": 0.0,
-          "explanation": "code=False, datasets=0"
-        },
-        {
-          "name": "domain_relevance",
-          "raw": 0.16908883420197823,
-          "weight": 0.25,
-          "contribution": 0.04227220855049456,
-          "explanation": "0 keyword hits, embedding similarity to 12 seeds"
-        }
-      ],
-      "summary": {
-        "paper_id": "2612.30880",
-        "problem": "Monte Carlo simulation time of the particle induced background in high-energy detectors is heavily dominated by transporting primary particles far from the sensitive volumes.",
-        "method": "We present MAGI (Multivariate Autoencoder for particle Generative Inference), an open-source conditional variational autoencoder (cVAE) in its v1.0 release that learns the joint distribution of species, energy, position, and direction of particles crossing a spherical surface in a Geant4 mass model.",
-        "key_result": "This computational ballast limits achievable statistics and recurs at every design iteration.",
-        "key_numbers": [
-          {
-            "value": 1.0,
-            "metric": "reported value",
-            "dataset": "",
-            "context": "Across multi-stage benchmarks spanning different fluxes and geometries, v1.0.0 achieves detector-level closures of $R=1.00\\pm0.01$ and $R=1.01\\pm0.02$ in standard regimes, statistical amplifications f",
-            "source_url": "https://arxiv.org/abs/2612.30880v1"
-          },
-          {
-            "value": 1.01,
-            "metric": "reported value",
-            "dataset": "",
-            "context": "Across multi-stage benchmarks spanning different fluxes and geometries, v1.0.0 achieves detector-level closures of $R=1.00\\pm0.01$ and $R=1.01\\pm0.02$ in standard regimes, statistical amplifications f",
-            "source_url": "https://arxiv.org/abs/2612.30880v1"
-          },
-          {
-            "value": "145",
-            "metric": "reported value",
-            "dataset": "",
-            "context": "Across multi-stage benchmarks spanning different fluxes and geometries, v1.0.0 achieves detector-level closures of $R=1.00\\pm0.01$ and $R=1.01\\pm0.02$ in standard regimes, statistical amplifications f",
-            "source_url": "https://arxiv.org/abs/2612.30880v1"
-          },
-          {
-            "value": "12175",
-            "metric": "reported value",
-            "dataset": "",
-            "context": "Across multi-stage benchmarks spanning different fluxes and geometries, v1.0.0 achieves detector-level closures of $R=1.00\\pm0.01$ and $R=1.01\\pm0.02$ in standard regimes, statistical amplifications f",
-            "source_url": "https://arxiv.org/abs/2612.30880v1"
-          },
-          {
-            "value": 2.0,
-            "metric": "reported value",
-            "dataset": "",
-            "context": "Across multi-stage benchmarks spanning different fluxes and geometries, v1.0.0 achieves detector-level closures of $R=1.00\\pm0.01$ and $R=1.01\\pm0.02$ in standard regimes, statistical amplifications f",
-            "source_url": "https://arxiv.org/abs/2612.30880v1"
-          },
-          {
-            "value": "247",
-            "metric": "reported value",
-            "dataset": "",
-            "context": "Across multi-stage benchmarks spanning different fluxes and geometries, v1.0.0 achieves detector-level closures of $R=1.00\\pm0.01$ and $R=1.01\\pm0.02$ in standard regimes, statistical amplifications f",
-            "source_url": "https://arxiv.org/abs/2612.30880v1"
-          }
-        ],
-        "assumptions": [
-          "Not explicitly stated in the abstract."
-        ],
-        "limitations": [
-          "In more demanding regimes, we observe a $7\\,\\%$ deficit for decay-chain models (within $95\\,\\%$ confidence intervals) and a pooled excess of $10\\,\\%$ and $7\\,\\%$ across two detector channels, tracing these limitations to prior--posterior mismatch, conditional independence of crossings from the same primary, position--direction coupling, and initialisation variance that guide future architectural developments."
-        ],
-        "datasets": [],
-        "equations": [
-          "R=1.00\\pm0.01",
-          "R=1.01\\pm0.02",
-          "10^3"
-        ],
-        "claimed_novelty": "Novelty is not explicitly claimed in the abstract.",
-        "confidence": 0.908,
-        "unsupported_claims": [
-          "claimed_novelty: little lexical support in abstract"
-        ],
-        "source_url": "https://arxiv.org/abs/2612.30880v1",
-        "model": "mock-summarizer-v1",
-        "prompt_version": "v2",
-        "generated_at": "2026-12-21T13:48:59.461871Z"
-      },
-      "topics": [
-        {
-          "id": "aerodynamics-cfd",
-          "name": "Aerodynamics & CFD",
-          "confidence": 0.611
-        },
-        {
-          "id": "guidance-navigation-control",
-          "name": "Guidance, Navigation & Control",
-          "confidence": 0.238
-        }
-      ],
-      "primary_topic": {
-        "id": "aerodynamics-cfd",
-        "name": "Aerodynamics & CFD",
-        "confidence": 0.611
-      },
-      "buildability": {
-        "paper_id": "2612.30880",
-        "method_family": null,
-        "algorithm_steps": [
-          "Monte Carlo simulation time of the particle induced background in high-energy detectors is heavily dominated by transporting primary particles far from the sensitive volumes.",
-          "We present MAGI (Multivariate Autoencoder for particle Generative Inference), an open-source conditional variational autoencoder (cVAE) in its v1.0 release that learns the joint distribution of species, energy, position,",
-          "MAGI then generates crossings that are injected into the inner geometry to remove the need for repeated outer transport.",
-          "In more demanding regimes, we observe a $7\\,\\%$ deficit for decay-chain models (within $95\\,\\%$ confidence intervals) and a pooled excess of $10\\,\\%$ and $7\\,\\%$ across two detector channels, tracing these limitations to"
-        ],
-        "inputs": [
-          "paper abstract and metadata"
-        ],
-        "outputs": [
-          "measured properties / benchmark results",
-          "REPRODUCTION_REPORT.md"
-        ],
-        "existing_code": [],
-        "datasets": [],
-        "compute_needs": "CPU-sufficient prototype; original compute not fully specified in the abstract.",
-        "hyperparameters": {},
-        "reproducibility_difficulty": 4,
-        "reproducibility_reason": "baseline: method requires re-implementation from the abstract; +1: no code link found",
-        "application_potential": 3,
-        "application_reason": "baseline: potential for adaptation is plausible but unverified; +1: practical cues: design, benchmark, fast",
-        "reported_results": [
-          {
-            "metric": "reported value",
-            "value": "1.0",
-            "dataset": "",
-            "source_url": "https://arxiv.org/abs/2612.30880v1",
-            "context": "Across multi-stage benchmarks spanning different fluxes and geometries, v1.0.0 achieves detector-level closures of $R=1.00\\pm0.01$ and $R=1.01\\pm0.02$ in standard regimes, statistical amplifications f"
-          },
-          {
-            "metric": "reported value",
-            "value": "1.01",
-            "dataset": "",
-            "source_url": "https://arxiv.org/abs/2612.30880v1",
-            "context": "Across multi-stage benchmarks spanning different fluxes and geometries, v1.0.0 achieves detector-level closures of $R=1.00\\pm0.01$ and $R=1.01\\pm0.02$ in standard regimes, statistical amplifications f"
-          },
-          {
-            "metric": "reported value",
-            "value": "145",
-            "dataset": "",
-            "source_url": "https://arxiv.org/abs/2612.30880v1",
-            "context": "Across multi-stage benchmarks spanning different fluxes and geometries, v1.0.0 achieves detector-level closures of $R=1.00\\pm0.01$ and $R=1.01\\pm0.02$ in standard regimes, statistical amplifications f"
-          },
-          {
-            "metric": "reported value",
-            "value": "12175",
-            "dataset": "",
-            "source_url": "https://arxiv.org/abs/2612.30880v1",
-            "context": "Across multi-stage benchmarks spanning different fluxes and geometries, v1.0.0 achieves detector-level closures of $R=1.00\\pm0.01$ and $R=1.01\\pm0.02$ in standard regimes, statistical amplifications f"
-          },
-          {
-            "metric": "reported value",
-            "value": "2.0",
-            "dataset": "",
-            "source_url": "https://arxiv.org/abs/2612.30880v1",
-            "context": "Across multi-stage benchmarks spanning different fluxes and geometries, v1.0.0 achieves detector-level closures of $R=1.00\\pm0.01$ and $R=1.01\\pm0.02$ in standard regimes, statistical amplifications f"
-          },
-          {
-            "metric": "reported value",
-            "value": "247",
-            "dataset": "",
-            "source_url": "https://arxiv.org/abs/2612.30880v1",
-            "context": "Across multi-stage benchmarks spanning different fluxes and geometries, v1.0.0 achieves detector-level closures of $R=1.00\\pm0.01$ and $R=1.01\\pm0.02$ in standard regimes, statistical amplifications f"
-          }
-        ],
-        "source_url": "https://arxiv.org/abs/2612.30880v1"
-      },
-      "prototype": null
-    },
-    {
       "id": "2612.35292",
       "slug": "2612-35292",
       "title": "FlowCloth: Real-Time Cloth State Estimation for Robotic Manipulation via Conditional Flow Matching",
@@ -6612,17 +6123,17 @@
         "cs.RO",
         "cs.CV"
       ],
-      "score": 0.331575,
-      "rank": 25,
+      "score": 0.327982,
+      "rank": 24,
       "week": "2026-W52",
-      "score_explanation": "score=0.3316: recency=0.235 (age 4d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=2); domain_relevance=0.052 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3280: recency=0.231 (age 5d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=2); domain_relevance=0.052 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9402466140861618,
+          "raw": 0.9258747122872905,
           "weight": 0.25,
-          "contribution": 0.23506165352154046,
-          "explanation": "age 4d, half-life 45d"
+          "contribution": 0.23146867807182261,
+          "explanation": "age 5d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -7166,6 +6677,495 @@
       }
     },
     {
+      "id": "2612.30880",
+      "slug": "2612-30880",
+      "title": "MAGI v1.0: Fast multi-stage Monte Carlo particle simulations via a conditional variational autoencoder",
+      "authors": [
+        "Francesco Monastra",
+        "Marco Pietrosanto",
+        "Giuseppe Angora",
+        "Stefano Cavuoti",
+        "Francesco Fenu",
+        "Simone Lotti",
+        "Matteo Perri"
+      ],
+      "abstract": "Monte Carlo simulation time of the particle induced background in high-energy detectors is heavily dominated by transporting primary particles far from the sensitive volumes. This computational ballast limits achievable statistics and recurs at every design iteration. Recording and resampling particles on a smaller boundary surface mitigates the cost, yet a finite recorded sample caps the statistical gain and introduces correlations and biases upon reuse. We present MAGI (Multivariate Autoencoder for particle Generative Inference), an open-source conditional variational autoencoder (cVAE) in its v1.0 release that learns the joint distribution of species, energy, position, and direction of particles crossing a spherical surface in a Geant4 mass model. MAGI then generates crossings that are injected into the inner geometry to remove the need for repeated outer transport. Energy is modeled as a gated mixture of a rational-quadratic spline-flow continuum and line components at fixed energies, paired with a learned conditional coupling flow as the latent prior. Across multi-stage benchmarks spanning different fluxes and geometries, v1.0.0 achieves detector-level closures of $R=1.00\\pm0.01$ and $R=1.01\\pm0.02$ in standard regimes, statistical amplifications from 145 to 12175, and single-simulation speed-ups from 2.0 to 247 (with net speed-ups reaching up to 190 at $10^3$ times the training exposure). In more demanding regimes, we observe a $7\\,\\%$ deficit for decay-chain models (within $95\\,\\%$ confidence intervals) and a pooled excess of $10\\,\\%$ and $7\\,\\%$ across two detector channels, tracing these limitations to prior--posterior mismatch, conditional independence of crossings from the same primary, position--direction coupling, and initialisation variance that guide future architectural developments.",
+      "published": "2026-12-18",
+      "updated": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.30880v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.30880v1",
+      "venue": null,
+      "license": null,
+      "source": "arxiv",
+      "arxiv_id": "2612.30880v1",
+      "doi": null,
+      "citation_count": 0,
+      "influential_citations": 0,
+      "citation_velocity": 0.0,
+      "has_code": false,
+      "code_urls": [],
+      "datasets": [],
+      "categories": [
+        "astro-ph.IM",
+        "cs.LG",
+        "hep-ex"
+      ],
+      "score": 0.280983,
+      "rank": 24,
+      "week": "2026-W52",
+      "score_explanation": "score=0.2810: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.042 (0 keyword hits, embedding similarity to 12 seeds)",
+      "factors": [
+        {
+          "name": "recency",
+          "raw": 0.9548416039104165,
+          "weight": 0.25,
+          "contribution": 0.23871040097760413,
+          "explanation": "age 3d, half-life 45d"
+        },
+        {
+          "name": "citation_velocity",
+          "raw": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0,
+          "explanation": "0.0 cites/yr, 0 total"
+        },
+        {
+          "name": "author_signal",
+          "raw": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0,
+          "explanation": "0% match to configured author signals"
+        },
+        {
+          "name": "venue_signal",
+          "raw": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0,
+          "explanation": "venue=unknown"
+        },
+        {
+          "name": "code_data",
+          "raw": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0,
+          "explanation": "code=False, datasets=0"
+        },
+        {
+          "name": "domain_relevance",
+          "raw": 0.16908883420197823,
+          "weight": 0.25,
+          "contribution": 0.04227220855049456,
+          "explanation": "0 keyword hits, embedding similarity to 12 seeds"
+        }
+      ],
+      "summary": {
+        "paper_id": "2612.30880",
+        "problem": "Monte Carlo simulation time of the particle induced background in high-energy detectors is heavily dominated by transporting primary particles far from the sensitive volumes.",
+        "method": "We present MAGI (Multivariate Autoencoder for particle Generative Inference), an open-source conditional variational autoencoder (cVAE) in its v1.0 release that learns the joint distribution of species, energy, position, and direction of particles crossing a spherical surface in a Geant4 mass model.",
+        "key_result": "This computational ballast limits achievable statistics and recurs at every design iteration.",
+        "key_numbers": [
+          {
+            "value": 1.0,
+            "metric": "reported value",
+            "dataset": "",
+            "context": "Across multi-stage benchmarks spanning different fluxes and geometries, v1.0.0 achieves detector-level closures of $R=1.00\\pm0.01$ and $R=1.01\\pm0.02$ in standard regimes, statistical amplifications f",
+            "source_url": "https://arxiv.org/abs/2612.30880v1"
+          },
+          {
+            "value": 1.01,
+            "metric": "reported value",
+            "dataset": "",
+            "context": "Across multi-stage benchmarks spanning different fluxes and geometries, v1.0.0 achieves detector-level closures of $R=1.00\\pm0.01$ and $R=1.01\\pm0.02$ in standard regimes, statistical amplifications f",
+            "source_url": "https://arxiv.org/abs/2612.30880v1"
+          },
+          {
+            "value": "145",
+            "metric": "reported value",
+            "dataset": "",
+            "context": "Across multi-stage benchmarks spanning different fluxes and geometries, v1.0.0 achieves detector-level closures of $R=1.00\\pm0.01$ and $R=1.01\\pm0.02$ in standard regimes, statistical amplifications f",
+            "source_url": "https://arxiv.org/abs/2612.30880v1"
+          },
+          {
+            "value": "12175",
+            "metric": "reported value",
+            "dataset": "",
+            "context": "Across multi-stage benchmarks spanning different fluxes and geometries, v1.0.0 achieves detector-level closures of $R=1.00\\pm0.01$ and $R=1.01\\pm0.02$ in standard regimes, statistical amplifications f",
+            "source_url": "https://arxiv.org/abs/2612.30880v1"
+          },
+          {
+            "value": 2.0,
+            "metric": "reported value",
+            "dataset": "",
+            "context": "Across multi-stage benchmarks spanning different fluxes and geometries, v1.0.0 achieves detector-level closures of $R=1.00\\pm0.01$ and $R=1.01\\pm0.02$ in standard regimes, statistical amplifications f",
+            "source_url": "https://arxiv.org/abs/2612.30880v1"
+          },
+          {
+            "value": "247",
+            "metric": "reported value",
+            "dataset": "",
+            "context": "Across multi-stage benchmarks spanning different fluxes and geometries, v1.0.0 achieves detector-level closures of $R=1.00\\pm0.01$ and $R=1.01\\pm0.02$ in standard regimes, statistical amplifications f",
+            "source_url": "https://arxiv.org/abs/2612.30880v1"
+          }
+        ],
+        "assumptions": [
+          "Not explicitly stated in the abstract."
+        ],
+        "limitations": [
+          "In more demanding regimes, we observe a $7\\,\\%$ deficit for decay-chain models (within $95\\,\\%$ confidence intervals) and a pooled excess of $10\\,\\%$ and $7\\,\\%$ across two detector channels, tracing these limitations to prior--posterior mismatch, conditional independence of crossings from the same primary, position--direction coupling, and initialisation variance that guide future architectural developments."
+        ],
+        "datasets": [],
+        "equations": [
+          "R=1.00\\pm0.01",
+          "R=1.01\\pm0.02",
+          "10^3"
+        ],
+        "claimed_novelty": "Novelty is not explicitly claimed in the abstract.",
+        "confidence": 0.908,
+        "unsupported_claims": [
+          "claimed_novelty: little lexical support in abstract"
+        ],
+        "source_url": "https://arxiv.org/abs/2612.30880v1",
+        "model": "mock-summarizer-v1",
+        "prompt_version": "v2",
+        "generated_at": "2026-12-21T13:48:59.461871Z"
+      },
+      "topics": [
+        {
+          "id": "aerodynamics-cfd",
+          "name": "Aerodynamics & CFD",
+          "confidence": 0.611
+        },
+        {
+          "id": "guidance-navigation-control",
+          "name": "Guidance, Navigation & Control",
+          "confidence": 0.238
+        }
+      ],
+      "primary_topic": {
+        "id": "aerodynamics-cfd",
+        "name": "Aerodynamics & CFD",
+        "confidence": 0.611
+      },
+      "buildability": {
+        "paper_id": "2612.30880",
+        "method_family": null,
+        "algorithm_steps": [
+          "Monte Carlo simulation time of the particle induced background in high-energy detectors is heavily dominated by transporting primary particles far from the sensitive volumes.",
+          "We present MAGI (Multivariate Autoencoder for particle Generative Inference), an open-source conditional variational autoencoder (cVAE) in its v1.0 release that learns the joint distribution of species, energy, position,",
+          "MAGI then generates crossings that are injected into the inner geometry to remove the need for repeated outer transport.",
+          "In more demanding regimes, we observe a $7\\,\\%$ deficit for decay-chain models (within $95\\,\\%$ confidence intervals) and a pooled excess of $10\\,\\%$ and $7\\,\\%$ across two detector channels, tracing these limitations to"
+        ],
+        "inputs": [
+          "paper abstract and metadata"
+        ],
+        "outputs": [
+          "measured properties / benchmark results",
+          "REPRODUCTION_REPORT.md"
+        ],
+        "existing_code": [],
+        "datasets": [],
+        "compute_needs": "CPU-sufficient prototype; original compute not fully specified in the abstract.",
+        "hyperparameters": {},
+        "reproducibility_difficulty": 4,
+        "reproducibility_reason": "baseline: method requires re-implementation from the abstract; +1: no code link found",
+        "application_potential": 3,
+        "application_reason": "baseline: potential for adaptation is plausible but unverified; +1: practical cues: design, benchmark, fast",
+        "reported_results": [
+          {
+            "metric": "reported value",
+            "value": "1.0",
+            "dataset": "",
+            "source_url": "https://arxiv.org/abs/2612.30880v1",
+            "context": "Across multi-stage benchmarks spanning different fluxes and geometries, v1.0.0 achieves detector-level closures of $R=1.00\\pm0.01$ and $R=1.01\\pm0.02$ in standard regimes, statistical amplifications f"
+          },
+          {
+            "metric": "reported value",
+            "value": "1.01",
+            "dataset": "",
+            "source_url": "https://arxiv.org/abs/2612.30880v1",
+            "context": "Across multi-stage benchmarks spanning different fluxes and geometries, v1.0.0 achieves detector-level closures of $R=1.00\\pm0.01$ and $R=1.01\\pm0.02$ in standard regimes, statistical amplifications f"
+          },
+          {
+            "metric": "reported value",
+            "value": "145",
+            "dataset": "",
+            "source_url": "https://arxiv.org/abs/2612.30880v1",
+            "context": "Across multi-stage benchmarks spanning different fluxes and geometries, v1.0.0 achieves detector-level closures of $R=1.00\\pm0.01$ and $R=1.01\\pm0.02$ in standard regimes, statistical amplifications f"
+          },
+          {
+            "metric": "reported value",
+            "value": "12175",
+            "dataset": "",
+            "source_url": "https://arxiv.org/abs/2612.30880v1",
+            "context": "Across multi-stage benchmarks spanning different fluxes and geometries, v1.0.0 achieves detector-level closures of $R=1.00\\pm0.01$ and $R=1.01\\pm0.02$ in standard regimes, statistical amplifications f"
+          },
+          {
+            "metric": "reported value",
+            "value": "2.0",
+            "dataset": "",
+            "source_url": "https://arxiv.org/abs/2612.30880v1",
+            "context": "Across multi-stage benchmarks spanning different fluxes and geometries, v1.0.0 achieves detector-level closures of $R=1.00\\pm0.01$ and $R=1.01\\pm0.02$ in standard regimes, statistical amplifications f"
+          },
+          {
+            "metric": "reported value",
+            "value": "247",
+            "dataset": "",
+            "source_url": "https://arxiv.org/abs/2612.30880v1",
+            "context": "Across multi-stage benchmarks spanning different fluxes and geometries, v1.0.0 achieves detector-level closures of $R=1.00\\pm0.01$ and $R=1.01\\pm0.02$ in standard regimes, statistical amplifications f"
+          }
+        ],
+        "source_url": "https://arxiv.org/abs/2612.30880v1"
+      },
+      "prototype": null
+    },
+    {
+      "id": "2612.37523",
+      "slug": "2612-37523",
+      "title": "Prospects for Exoplanet Atmospheric Characterization with the Proposed 13.7 m National Large Optical-Infrared Telescope (NLOT)",
+      "authors": [
+        "Spandan Dash",
+        "Dwaipayan Dubey",
+        "Liton Majumdar"
+      ],
+      "abstract": "The proposed 13.7 m National Large Optical--Infrared Telescope (NLOT) at Hanle, India, would be the largest optical-infrared telescope in the Eastern Hemisphere, filling a geographical gap in high-resolution cross-correlation spectroscopy (HRCCS) of exoplanet atmospheres. We present nlotsim, a fast, open-source optimistic detectability calculator, and use it to predict which confirmed exoplanets are accessible to a near-infrared échelle spectrograph ($R = 60{,}000$, 5% throughput) on NLOT. Of 6451 confirmed planets, 5308 are observable below airmass 2 from Hanle; 3600 have at least one observable transit and 1847 an observable dayside window per year. Assuming photon-limited noise and 1000 resolved $K$-band lines, 131 planets reach $\\mathrm{SNR} > 5$ in a single transit and 268 in a single 4h dayside observation, dominated by hot and ultra-hot Jovians. Observing every qualifying event within a year raises these upper limits to 519 and 502, including 117 sub-Neptunes in transmission. End-to-end $YJHK$-band transit simulations of three such planets, generated with Ratri and analysed with Upamana, recover injected signals for all three planets. A single partial transit of WASP-76b yields independent detections of H$_2$O and CO, two transits of WASP-77Ab a clear H$_2$O detection, and four transits of the warm Neptune HAT-P-11b detections of both CH$_4$ and NH$_3$. Combining nights sharpens detections, extending NLOT's reach into the sub-Jovian regime. Free-chemistry retrievals tightly constrain the abundances for all detected molecules in all three planets, but several discrepancies between retrieved and injected parameters highlight issues that can also crop up during analysis of real datasets. NLOT would thus provide the Eastern Hemisphere with a competitive HRCCS facility, complementing the upcoming extremely large telescopes.",
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.37523v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37523v1",
+      "venue": null,
+      "license": null,
+      "source": "arxiv",
+      "arxiv_id": "2612.37523v1",
+      "doi": null,
+      "citation_count": 0,
+      "influential_citations": 0,
+      "citation_velocity": 0.0,
+      "has_code": false,
+      "code_urls": [],
+      "datasets": [
+        "MATH"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.IM"
+      ],
+      "score": 0.327977,
+      "rank": 25,
+      "week": "2026-W52",
+      "score_explanation": "score=0.3280: recency=0.235 (age 4d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.048 (0 keyword hits, embedding similarity to 12 seeds)",
+      "factors": [
+        {
+          "name": "recency",
+          "raw": 0.9402466140861618,
+          "weight": 0.25,
+          "contribution": 0.23506165352154046,
+          "explanation": "age 4d, half-life 45d"
+        },
+        {
+          "name": "citation_velocity",
+          "raw": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0,
+          "explanation": "0.0 cites/yr, 0 total"
+        },
+        {
+          "name": "author_signal",
+          "raw": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0,
+          "explanation": "0% match to configured author signals"
+        },
+        {
+          "name": "venue_signal",
+          "raw": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0,
+          "explanation": "venue=unknown"
+        },
+        {
+          "name": "code_data",
+          "raw": 0.3,
+          "weight": 0.15,
+          "contribution": 0.045,
+          "explanation": "code=False, datasets=1"
+        },
+        {
+          "name": "domain_relevance",
+          "raw": 0.19166296949998196,
+          "weight": 0.25,
+          "contribution": 0.04791574237499549,
+          "explanation": "0 keyword hits, embedding similarity to 12 seeds"
+        }
+      ],
+      "summary": {
+        "paper_id": "2612.37523",
+        "problem": "The proposed 13.7 m National Large Optical--Infrared Telescope (NLOT) at Hanle, India, would be the largest optical-infrared telescope in the Eastern Hemisphere, filling a geographical gap in high-resolution cross-correlation spectroscopy (HRCCS) of exoplanet atmospheres.",
+        "method": "We present nlotsim, a fast, open-source optimistic detectability calculator, and use it to predict which confirmed exoplanets are accessible to a near-infrared échelle spectrograph ($R = 60{,}000$, 5% throughput) on NLOT.",
+        "key_result": "The proposed 13.7 m National Large Optical--Infrared Telescope (NLOT) at Hanle, India, would be the largest optical-infrared telescope in the Eastern Hemisphere, filling a geographical gap in high-resolution cross-correlation spectroscopy (HRCCS) of exoplanet atmospheres.",
+        "key_numbers": [
+          {
+            "value": 13.7,
+            "metric": "reported value",
+            "dataset": "MATH",
+            "context": "The proposed 13.7 m National Large Optical--Infrared Telescope (NLOT) at Hanle, India, would be the largest optical-infrared telescope in the Eastern Hemisphere, filling a geographical gap in high-res",
+            "source_url": "https://arxiv.org/abs/2612.37523v1"
+          },
+          {
+            "value": "60",
+            "metric": "reported value",
+            "dataset": "MATH",
+            "context": "We present nlotsim, a fast, open-source optimistic detectability calculator, and use it to predict which confirmed exoplanets are accessible to a near-infrared échelle spectrograph ($R = 60{,}000$, 5%",
+            "source_url": "https://arxiv.org/abs/2612.37523v1"
+          },
+          {
+            "value": "000",
+            "metric": "reported value",
+            "dataset": "MATH",
+            "context": "We present nlotsim, a fast, open-source optimistic detectability calculator, and use it to predict which confirmed exoplanets are accessible to a near-infrared échelle spectrograph ($R = 60{,}000$, 5%",
+            "source_url": "https://arxiv.org/abs/2612.37523v1"
+          },
+          {
+            "value": "5",
+            "metric": "reported value (%)",
+            "dataset": "MATH",
+            "context": "We present nlotsim, a fast, open-source optimistic detectability calculator, and use it to predict which confirmed exoplanets are accessible to a near-infrared échelle spectrograph ($R = 60{,}000$, 5%",
+            "source_url": "https://arxiv.org/abs/2612.37523v1"
+          },
+          {
+            "value": "6451",
+            "metric": "reported value",
+            "dataset": "MATH",
+            "context": "Of 6451 confirmed planets, 5308 are observable below airmass 2 from Hanle; 3600 have at least one observable transit and 1847 an observable dayside window per year.",
+            "source_url": "https://arxiv.org/abs/2612.37523v1"
+          },
+          {
+            "value": "5308",
+            "metric": "reported value",
+            "dataset": "MATH",
+            "context": "Of 6451 confirmed planets, 5308 are observable below airmass 2 from Hanle; 3600 have at least one observable transit and 1847 an observable dayside window per year.",
+            "source_url": "https://arxiv.org/abs/2612.37523v1"
+          }
+        ],
+        "assumptions": [
+          "Not explicitly stated in the abstract."
+        ],
+        "limitations": [
+          "Not explicitly stated in the abstract."
+        ],
+        "datasets": [
+          "MATH"
+        ],
+        "equations": [
+          "R = 60{,}000",
+          "-band lines, 131 planets reach",
+          "YJHK"
+        ],
+        "claimed_novelty": "Novelty is not explicitly claimed in the abstract.",
+        "confidence": 0.908,
+        "unsupported_claims": [
+          "claimed_novelty: little lexical support in abstract"
+        ],
+        "source_url": "https://arxiv.org/abs/2612.37523v1",
+        "model": "mock-summarizer-v1",
+        "prompt_version": "v2",
+        "generated_at": "2026-12-23T13:52:23.125449Z"
+      },
+      "topics": [
+        {
+          "id": "aerodynamics-cfd",
+          "name": "Aerodynamics & CFD",
+          "confidence": 0.416
+        },
+        {
+          "id": "aeroacoustics",
+          "name": "Aeroacoustics",
+          "confidence": 0.231
+        },
+        {
+          "id": "guidance-navigation-control",
+          "name": "Guidance, Navigation & Control",
+          "confidence": 0.229
+        }
+      ],
+      "primary_topic": {
+        "id": "aerodynamics-cfd",
+        "name": "Aerodynamics & CFD",
+        "confidence": 0.416
+      },
+      "buildability": {
+        "paper_id": "2612.37523",
+        "method_family": null,
+        "algorithm_steps": [
+          "We present nlotsim, a fast, open-source optimistic detectability calculator, and use it to predict which confirmed exoplanets are accessible to a near-infrared échelle spectrograph ($R = 60{,}000$, 5% throughput) on NLOT",
+          "Assuming photon-limited noise and 1000 resolved $K$-band lines, 131 planets reach $\\mathrm{SNR} > 5$ in a single transit and 268 in a single 4h dayside observation, dominated by hot and ultra-hot Jovians."
+        ],
+        "inputs": [
+          "paper abstract and metadata",
+          "dataset: MATH"
+        ],
+        "outputs": [
+          "measured properties / benchmark results",
+          "REPRODUCTION_REPORT.md"
+        ],
+        "existing_code": [],
+        "datasets": [
+          "MATH"
+        ],
+        "compute_needs": "CPU-sufficient prototype; original compute not fully specified in the abstract.",
+        "hyperparameters": {},
+        "reproducibility_difficulty": 4,
+        "reproducibility_reason": "baseline: method requires re-implementation from the abstract; +1: no code link found",
+        "application_potential": 4,
+        "application_reason": "baseline: potential for adaptation is plausible but unverified; +1: named datasets found; +1: practical cues: fast, open-source",
+        "reported_results": [
+          {
+            "metric": "reported value",
+            "value": "13.7",
+            "dataset": "MATH",
+            "source_url": "https://arxiv.org/abs/2612.37523v1",
+            "context": "The proposed 13.7 m National Large Optical--Infrared Telescope (NLOT) at Hanle, India, would be the largest optical-infrared telescope in the Eastern Hemisphere, filling a geographical gap in high-res"
+          },
+          {
+            "metric": "reported value",
+            "value": "60",
+            "dataset": "MATH",
+            "source_url": "https://arxiv.org/abs/2612.37523v1",
+            "context": "We present nlotsim, a fast, open-source optimistic detectability calculator, and use it to predict which confirmed exoplanets are accessible to a near-infrared échelle spectrograph ($R = 60{,}000$, 5%"
+          },
+          {
+            "metric": "reported value",
+            "value": "000",
+            "dataset": "MATH",
+            "source_url": "https://arxiv.org/abs/2612.37523v1",
+            "context": "We present nlotsim, a fast, open-source optimistic detectability calculator, and use it to predict which confirmed exoplanets are accessible to a near-infrared échelle spectrograph ($R = 60{,}000$, 5%"
+          },
+          {
+            "metric": "reported value (%)",
+            "value": "5",
+            "dataset": "MATH",
+            "source_url": "https://arxiv.org/abs/2612.37523v1",
+            "context": "We present nlotsim, a fast, open-source optimistic detectability calculator, and use it to predict which confirmed exoplanets are accessible to a near-infrared échelle spectrograph ($R = 60{,}000$, 5%"
+          },
+          {
+            "metric": "reported value",
+            "value": "6451",
+            "dataset": "MATH",
+            "source_url": "https://arxiv.org/abs/2612.37523v1",
+            "context": "Of 6451 confirmed planets, 5308 are observable below airmass 2 from Hanle; 3600 have at least one observable transit and 1847 an observable dayside window per year."
+          },
+          {
+            "metric": "reported value",
+            "value": "5308",
+            "dataset": "MATH",
+            "source_url": "https://arxiv.org/abs/2612.37523v1",
+            "context": "Of 6451 confirmed planets, 5308 are observable below airmass 2 from Hanle; 3600 have at least one observable transit and 1847 an observable dayside window per year."
+          }
+        ],
+        "source_url": "https://arxiv.org/abs/2612.37523v1"
+      },
+      "prototype": null
+    },
+    {
       "id": "2612.30728",
       "slug": "2612-30728",
       "title": "Building AI Agents for Nonstationary Environments in Finance and Beyond",
@@ -7347,17 +7347,17 @@
       "categories": [
         "cs.RO"
       ],
-      "score": 0.328878,
+      "score": 0.325172,
       "rank": 26,
       "week": "2026-W52",
-      "score_explanation": "score=0.3289: recency=0.242 (age 2d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.041 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3252: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.041 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.969663144646718,
+          "raw": 0.9548416039104165,
           "weight": 0.25,
-          "contribution": 0.2424157861616795,
-          "explanation": "age 2d, half-life 45d"
+          "contribution": 0.23871040097760413,
+          "explanation": "age 3d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -7784,20 +7784,20 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "eess.SP",
-        "astro-ph.IM"
+        "astro-ph.IM",
+        "eess.SP"
       ],
-      "score": 0.327418,
+      "score": 0.323655,
       "rank": 27,
       "week": "2026-W52",
-      "score_explanation": "score=0.3274: recency=0.246 (age 1d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.081 (1 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3237: recency=0.242 (age 2d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.081 (1 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9847147529344312,
+          "raw": 0.969663144646718,
           "weight": 0.25,
-          "contribution": 0.2461786882336078,
-          "explanation": "age 1d, half-life 45d"
+          "contribution": 0.2424157861616795,
+          "explanation": "age 2d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -7859,7 +7859,7 @@
         "source_url": "https://arxiv.org/abs/2612.40859v1",
         "model": "mock-summarizer-v1",
         "prompt_version": "v2",
-        "generated_at": "2026-12-25T13:49:33.970331Z"
+        "generated_at": "2026-12-26T13:04:33.978629Z"
       },
       "topics": [
         {
@@ -8426,17 +8426,17 @@
         "math.ST",
         "stat.ML"
       ],
-      "score": 0.32665,
+      "score": 0.322945,
       "rank": 28,
       "week": "2026-W52",
-      "score_explanation": "score=0.3266: recency=0.242 (age 2d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.039 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3229: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.039 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.969663144646718,
+          "raw": 0.9548416039104165,
           "weight": 0.25,
-          "contribution": 0.2424157861616795,
-          "explanation": "age 2d, half-life 45d"
+          "contribution": 0.23871040097760413,
+          "explanation": "age 3d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -8954,17 +8954,17 @@
       "categories": [
         "cs.RO"
       ],
-      "score": 0.326227,
+      "score": 0.322522,
       "rank": 29,
       "week": "2026-W52",
-      "score_explanation": "score=0.3262: recency=0.242 (age 2d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.039 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3225: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.039 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.969663144646718,
+          "raw": 0.9548416039104165,
           "weight": 0.25,
-          "contribution": 0.2424157861616795,
-          "explanation": "age 2d, half-life 45d"
+          "contribution": 0.23871040097760413,
+          "explanation": "age 3d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -9506,17 +9506,17 @@
       "categories": [
         "math.OC"
       ],
-      "score": 0.324539,
+      "score": 0.32089,
       "rank": 30,
       "week": "2026-W52",
-      "score_explanation": "score=0.3245: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.041 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3209: recency=0.235 (age 4d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.041 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9548416039104165,
+          "raw": 0.9402466140861618,
           "weight": 0.25,
-          "contribution": 0.23871040097760413,
-          "explanation": "age 3d, half-life 45d"
+          "contribution": 0.23506165352154046,
+          "explanation": "age 4d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -10079,17 +10079,17 @@
         "math.GN",
         "math.OC"
       ],
-      "score": 0.323797,
+      "score": 0.320034,
       "rank": 31,
       "week": "2026-W52",
-      "score_explanation": "score=0.3238: recency=0.246 (age 1d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.033 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3200: recency=0.242 (age 2d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.033 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9847147529344312,
+          "raw": 0.969663144646718,
           "weight": 0.25,
-          "contribution": 0.2461786882336078,
-          "explanation": "age 1d, half-life 45d"
+          "contribution": 0.2424157861616795,
+          "explanation": "age 2d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -10963,17 +10963,17 @@
         "hep-ex",
         "physics.data-an"
       ],
-      "score": 0.323143,
+      "score": 0.319494,
       "rank": 32,
       "week": "2026-W52",
-      "score_explanation": "score=0.3231: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.033 (33% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.051 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3195: recency=0.235 (age 4d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.033 (33% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.051 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9548416039104165,
+          "raw": 0.9402466140861618,
           "weight": 0.25,
-          "contribution": 0.23871040097760413,
-          "explanation": "age 3d, half-life 45d"
+          "contribution": 0.23506165352154046,
+          "explanation": "age 4d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -11701,17 +11701,17 @@
         "astro-ph.IM",
         "astro-ph.HE"
       ],
-      "score": 0.32154,
+      "score": 0.317835,
       "rank": 33,
       "week": "2026-W52",
-      "score_explanation": "score=0.3215: recency=0.242 (age 2d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.034 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3178: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.034 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.969663144646718,
+          "raw": 0.9548416039104165,
           "weight": 0.25,
-          "contribution": 0.2424157861616795,
-          "explanation": "age 2d, half-life 45d"
+          "contribution": 0.23871040097760413,
+          "explanation": "age 3d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -12315,17 +12315,17 @@
         "astro-ph.IM",
         "astro-ph.SR"
       ],
-      "score": 0.321522,
+      "score": 0.317816,
       "rank": 34,
       "week": "2026-W52",
-      "score_explanation": "score=0.3215: recency=0.242 (age 2d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.034 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3178: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.034 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.969663144646718,
+          "raw": 0.9548416039104165,
           "weight": 0.25,
-          "contribution": 0.2424157861616795,
-          "explanation": "age 2d, half-life 45d"
+          "contribution": 0.23871040097760413,
+          "explanation": "age 3d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -13013,17 +13013,17 @@
         "cs.RO",
         "physics.med-ph"
       ],
-      "score": 0.321205,
+      "score": 0.317556,
       "rank": 35,
       "week": "2026-W52",
-      "score_explanation": "score=0.3212: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.033 (33% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.049 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3176: recency=0.235 (age 4d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.033 (33% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.049 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9548416039104165,
+          "raw": 0.9402466140861618,
           "weight": 0.25,
-          "contribution": 0.23871040097760413,
-          "explanation": "age 3d, half-life 45d"
+          "contribution": 0.23506165352154046,
+          "explanation": "age 4d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -13679,17 +13679,17 @@
       "categories": [
         "physics.flu-dyn"
       ],
-      "score": 0.320166,
+      "score": 0.316403,
       "rank": 36,
       "week": "2026-W52",
-      "score_explanation": "score=0.3202: recency=0.246 (age 1d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.029 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3164: recency=0.242 (age 2d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.029 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9847147529344312,
+          "raw": 0.969663144646718,
           "weight": 0.25,
-          "contribution": 0.2461786882336078,
-          "explanation": "age 1d, half-life 45d"
+          "contribution": 0.2424157861616795,
+          "explanation": "age 2d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -14467,17 +14467,17 @@
       "categories": [
         "astro-ph.IM"
       ],
-      "score": 0.319149,
+      "score": 0.315556,
       "rank": 37,
       "week": "2026-W52",
-      "score_explanation": "score=0.3191: recency=0.235 (age 4d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.039 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3156: recency=0.231 (age 5d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.039 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9402466140861618,
+          "raw": 0.9258747122872905,
           "weight": 0.25,
-          "contribution": 0.23506165352154046,
-          "explanation": "age 4d, half-life 45d"
+          "contribution": 0.23146867807182261,
+          "explanation": "age 5d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -15242,17 +15242,17 @@
       "categories": [
         "cs.RO"
       ],
-      "score": 0.316384,
+      "score": 0.312679,
       "rank": 38,
       "week": "2026-W52",
-      "score_explanation": "score=0.3164: recency=0.242 (age 2d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.033 (33% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.041 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3127: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.033 (33% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.041 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.969663144646718,
+          "raw": 0.9548416039104165,
           "weight": 0.25,
-          "contribution": 0.2424157861616795,
-          "explanation": "age 2d, half-life 45d"
+          "contribution": 0.23871040097760413,
+          "explanation": "age 3d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -16035,17 +16035,17 @@
       "categories": [
         "cs.RO"
       ],
-      "score": 0.311504,
+      "score": 0.307799,
       "rank": 39,
       "week": "2026-W52",
-      "score_explanation": "score=0.3115: recency=0.242 (age 2d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.069 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3078: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.069 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.969663144646718,
+          "raw": 0.9548416039104165,
           "weight": 0.25,
-          "contribution": 0.2424157861616795,
-          "explanation": "age 2d, half-life 45d"
+          "contribution": 0.23871040097760413,
+          "explanation": "age 3d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -16697,47 +16697,46 @@
       "prototype": null
     },
     {
-      "id": "2612.40954",
-      "slug": "2612-40954",
-      "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
+      "id": "2612.31067",
+      "slug": "2612-31067",
+      "title": "WFR-FM Revisited: Incorporating Pure Birth and Death Trajectories of Single Cells",
       "authors": [
-        "Yichong Zhang",
-        "Jiayi Qian",
-        "Yanxiang Zhu",
-        "Zizhuo Wang",
-        "Jason Jabbour",
-        "Zishen Wan"
+        "Sui Wang",
+        "Peijie Zhou",
+        "Tiejun Li"
       ],
-      "abstract": "Embodied AI policies are increasingly capable, but their growing computational demands strain robots' limited onboard compute and energy budgets. Improving efficiency requires a systematic understanding of execution costs and bottlenecks. Yet existing evaluations (1) lack comparable measurement, (2) overlook co-execution interference between high-level policies and low-level control, and (3) often use inference metrics as a proxy for task-level efficiency. As a result, published efficiency numbers are hard to compare and hide control delays and task costs. We present EmbodiedPerf, a benchmark suite and methodology for comparable, interference-aware, and task-grounded efficiency evaluation. It covers manipulation, whole-body control, and co-execution across diverse task suites, runtimes, and server and edge platforms. Its unified contract standardizes inference- and task-level latency and energy measurements alongside task outcomes. Characterizing these workloads reveals insights that guide two applications: a performance model linking operator- and inference-level costs to task efficiency, and Policy Backbone, a runtime that coordinates policies on a shared GPU. Given measured call and action counts, the model captures the effects of four optimizations with task-latency and energy errors within 11.2% and 3.1%. Relative to uncoordinated co-execution on the same backends, Policy Backbone reduces control P99 response time by up to $5.8\\times$ on Jetson Thor, $3.0\\times$ on H100, and $2.8\\times$ on Jetson Orin, and raises a humanoid controller's landing success in closed-loop simulation from 28 to 47 of 50 trials. Together, EmbodiedPerf and its applications provide a common basis for measuring, understanding, and improving the efficiency of embodied AI systems. Project page: https://wan-research-group.github.io/EmbodiedPerf/.",
-      "published": "2026-12-24",
-      "updated": "2026-12-24",
-      "url": "https://arxiv.org/abs/2612.40954v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.40954v1",
+      "abstract": "Wasserstein-Fisher-Rao flow matching (WFR-FM) combines dynamic unbalanced optimal transport with simulation-free regression. It is well suited to developmental processes, where cells change state while proliferation and apoptosis alter population mass. We refine the theoretical formulation of WFR-FM in two aspects. First, the semi-coupling used in the original formulation omits the singular residual components of the endpoint measures, which correspond to the pure cell birth and death processes. We construct a complete optimal semi-coupling by adding the missing one-sided components, thereby representing the full endpoint marginals. Second, building on this completion, we give a general construction of the conditional endpoint measures used in WFR flow matching. These revisions preserve the overall WFR flow-matching framework, and put the WFR-FM workflow on a solid mathematical footing.",
+      "published": "2026-12-18",
+      "updated": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.31067v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31067v1",
       "venue": null,
       "license": null,
       "source": "arxiv",
-      "arxiv_id": "2612.40954v1",
+      "arxiv_id": "2612.31067v1",
       "doi": null,
       "citation_count": 0,
       "influential_citations": 0,
       "citation_velocity": 0.0,
       "has_code": false,
       "code_urls": [],
-      "datasets": [],
-      "categories": [
-        "cs.RO"
+      "datasets": [
+        "MATH"
       ],
-      "score": 0.309708,
+      "categories": [
+        "math.OC"
+      ],
+      "score": 0.306255,
       "rank": 40,
       "week": "2026-W52",
-      "score_explanation": "score=0.3097: recency=0.246 (age 1d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.064 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3063: recency=0.221 (age 8d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.040 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9847147529344312,
+          "raw": 0.8840636953004919,
           "weight": 0.25,
-          "contribution": 0.2461786882336078,
-          "explanation": "age 1d, half-life 45d"
+          "contribution": 0.22101592382512297,
+          "explanation": "age 8d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -16762,174 +16761,89 @@
         },
         {
           "name": "code_data",
-          "raw": 0.0,
+          "raw": 0.3,
           "weight": 0.15,
-          "contribution": 0.0,
-          "explanation": "code=False, datasets=0"
+          "contribution": 0.045,
+          "explanation": "code=False, datasets=1"
         },
         {
           "name": "domain_relevance",
-          "raw": 0.2541188388454716,
+          "raw": 0.16095569499491258,
           "weight": 0.25,
-          "contribution": 0.0635297097113679,
+          "contribution": 0.040238923748728145,
           "explanation": "0 keyword hits, embedding similarity to 12 seeds"
         }
       ],
       "summary": {
-        "paper_id": "2612.40954",
-        "problem": "Embodied AI policies are increasingly capable, but their growing computational demands strain robots' limited onboard compute and energy budgets.",
-        "method": "We present EmbodiedPerf, a benchmark suite and methodology for comparable, interference-aware, and task-grounded efficiency evaluation.",
-        "key_result": "Yet existing evaluations (1) lack comparable measurement, (2) overlook co-execution interference between high-level policies and low-level control, and (3) often use inference metrics as a proxy for task-level efficiency.",
-        "key_numbers": [
-          {
-            "value": 11.2,
-            "metric": "reported value (%)",
-            "dataset": "",
-            "context": "Given measured call and action counts, the model captures the effects of four optimizations with task-latency and energy errors within 11.2% and 3.1%.",
-            "source_url": "https://arxiv.org/abs/2612.40954v1"
-          },
-          {
-            "value": 3.1,
-            "metric": "reported value (%)",
-            "dataset": "",
-            "context": "Given measured call and action counts, the model captures the effects of four optimizations with task-latency and energy errors within 11.2% and 3.1%.",
-            "source_url": "https://arxiv.org/abs/2612.40954v1"
-          },
-          {
-            "value": 5.8,
-            "metric": "reported value",
-            "dataset": "",
-            "context": "Relative to uncoordinated co-execution on the same backends, Policy Backbone reduces control P99 response time by up to $5.8\\times$ on Jetson Thor, $3.0\\times$ on H100, and $2.8\\times$ on Jetson Orin,",
-            "source_url": "https://arxiv.org/abs/2612.40954v1"
-          },
-          {
-            "value": 3.0,
-            "metric": "reported value",
-            "dataset": "",
-            "context": "Relative to uncoordinated co-execution on the same backends, Policy Backbone reduces control P99 response time by up to $5.8\\times$ on Jetson Thor, $3.0\\times$ on H100, and $2.8\\times$ on Jetson Orin,",
-            "source_url": "https://arxiv.org/abs/2612.40954v1"
-          },
-          {
-            "value": 2.8,
-            "metric": "reported value",
-            "dataset": "",
-            "context": "Relative to uncoordinated co-execution on the same backends, Policy Backbone reduces control P99 response time by up to $5.8\\times$ on Jetson Thor, $3.0\\times$ on H100, and $2.8\\times$ on Jetson Orin,",
-            "source_url": "https://arxiv.org/abs/2612.40954v1"
-          },
-          {
-            "value": "28",
-            "metric": "reported value",
-            "dataset": "",
-            "context": "Relative to uncoordinated co-execution on the same backends, Policy Backbone reduces control P99 response time by up to $5.8\\times$ on Jetson Thor, $3.0\\times$ on H100, and $2.8\\times$ on Jetson Orin,",
-            "source_url": "https://arxiv.org/abs/2612.40954v1"
-          }
-        ],
+        "paper_id": "2612.31067",
+        "problem": "Wasserstein-Fisher-Rao flow matching (WFR-FM) combines dynamic unbalanced optimal transport with simulation-free regression.",
+        "method": "It is well suited to developmental processes, where cells change state while proliferation and apoptosis alter population mass.",
+        "key_result": "These revisions preserve the overall WFR flow-matching framework, and put the WFR-FM workflow on a solid mathematical footing.",
+        "key_numbers": [],
         "assumptions": [
           "Not explicitly stated in the abstract."
         ],
         "limitations": [
           "Not explicitly stated in the abstract."
         ],
-        "datasets": [],
-        "equations": [
-          "5.8\\times",
-          "3.0\\times",
-          "2.8\\times"
+        "datasets": [
+          "MATH"
         ],
-        "claimed_novelty": "Novelty is not explicitly claimed in the abstract.",
-        "confidence": 0.908,
-        "unsupported_claims": [
-          "claimed_novelty: little lexical support in abstract"
-        ],
-        "source_url": "https://arxiv.org/abs/2612.40954v1",
+        "equations": [],
+        "claimed_novelty": "First, the semi-coupling used in the original formulation omits the singular residual components of the endpoint measures, which correspond to the pure cell birth and death processes.",
+        "confidence": 0.75,
+        "unsupported_claims": [],
+        "source_url": "https://arxiv.org/abs/2612.31067v1",
         "model": "mock-summarizer-v1",
         "prompt_version": "v2",
-        "generated_at": "2026-12-25T13:49:34.124051Z"
+        "generated_at": "2026-12-21T13:48:59.227256Z"
       },
       "topics": [
         {
-          "id": "guidance-navigation-control",
-          "name": "Guidance, Navigation & Control",
-          "confidence": 0.447
-        },
-        {
           "id": "aerodynamics-cfd",
           "name": "Aerodynamics & CFD",
-          "confidence": 0.209
+          "confidence": 0.417
+        },
+        {
+          "id": "guidance-navigation-control",
+          "name": "Guidance, Navigation & Control",
+          "confidence": 0.212
         }
       ],
       "primary_topic": {
-        "id": "guidance-navigation-control",
-        "name": "Guidance, Navigation & Control",
-        "confidence": 0.447
+        "id": "aerodynamics-cfd",
+        "name": "Aerodynamics & CFD",
+        "confidence": 0.417
       },
       "buildability": {
-        "paper_id": "2612.40954",
+        "paper_id": "2612.31067",
         "method_family": null,
         "algorithm_steps": [
-          "We present EmbodiedPerf, a benchmark suite and methodology for comparable, interference-aware, and task-grounded efficiency evaluation.",
-          "Relative to uncoordinated co-execution on the same backends, Policy Backbone reduces control P99 response time by up to $5.8\\times$ on Jetson Thor, $3.0\\times$ on H100, and $2.8\\times$ on Jetson Orin, and raises a humano"
+          "We refine the theoretical formulation of WFR-FM in two aspects.",
+          "First, the semi-coupling used in the original formulation omits the singular residual components of the endpoint measures, which correspond to the pure cell birth and death processes.",
+          "We construct a complete optimal semi-coupling by adding the missing one-sided components, thereby representing the full endpoint marginals.",
+          "Second, building on this completion, we give a general construction of the conditional endpoint measures used in WFR flow matching."
         ],
         "inputs": [
-          "paper abstract and metadata"
+          "paper abstract and metadata",
+          "dataset: MATH"
         ],
         "outputs": [
           "measured properties / benchmark results",
           "REPRODUCTION_REPORT.md"
         ],
         "existing_code": [],
-        "datasets": [],
-        "compute_needs": "GPU-scale training/inference likely; prototype uses CPU-reduced toy setting.",
-        "hyperparameters": {},
-        "reproducibility_difficulty": 4,
-        "reproducibility_reason": "baseline: method requires re-implementation from the abstract; +1: no code link found",
-        "application_potential": 3,
-        "application_reason": "baseline: potential for adaptation is plausible but unverified; +1: practical cues: control, optimization, benchmark",
-        "reported_results": [
-          {
-            "metric": "reported value (%)",
-            "value": "11.2",
-            "dataset": "",
-            "source_url": "https://arxiv.org/abs/2612.40954v1",
-            "context": "Given measured call and action counts, the model captures the effects of four optimizations with task-latency and energy errors within 11.2% and 3.1%."
-          },
-          {
-            "metric": "reported value (%)",
-            "value": "3.1",
-            "dataset": "",
-            "source_url": "https://arxiv.org/abs/2612.40954v1",
-            "context": "Given measured call and action counts, the model captures the effects of four optimizations with task-latency and energy errors within 11.2% and 3.1%."
-          },
-          {
-            "metric": "reported value",
-            "value": "5.8",
-            "dataset": "",
-            "source_url": "https://arxiv.org/abs/2612.40954v1",
-            "context": "Relative to uncoordinated co-execution on the same backends, Policy Backbone reduces control P99 response time by up to $5.8\\times$ on Jetson Thor, $3.0\\times$ on H100, and $2.8\\times$ on Jetson Orin,"
-          },
-          {
-            "metric": "reported value",
-            "value": "3.0",
-            "dataset": "",
-            "source_url": "https://arxiv.org/abs/2612.40954v1",
-            "context": "Relative to uncoordinated co-execution on the same backends, Policy Backbone reduces control P99 response time by up to $5.8\\times$ on Jetson Thor, $3.0\\times$ on H100, and $2.8\\times$ on Jetson Orin,"
-          },
-          {
-            "metric": "reported value",
-            "value": "2.8",
-            "dataset": "",
-            "source_url": "https://arxiv.org/abs/2612.40954v1",
-            "context": "Relative to uncoordinated co-execution on the same backends, Policy Backbone reduces control P99 response time by up to $5.8\\times$ on Jetson Thor, $3.0\\times$ on H100, and $2.8\\times$ on Jetson Orin,"
-          },
-          {
-            "metric": "reported value",
-            "value": "28",
-            "dataset": "",
-            "source_url": "https://arxiv.org/abs/2612.40954v1",
-            "context": "Relative to uncoordinated co-execution on the same backends, Policy Backbone reduces control P99 response time by up to $5.8\\times$ on Jetson Thor, $3.0\\times$ on H100, and $2.8\\times$ on Jetson Orin,"
-          }
+        "datasets": [
+          "MATH"
         ],
-        "source_url": "https://arxiv.org/abs/2612.40954v1"
+        "compute_needs": "CPU-sufficient prototype; original compute not fully specified in the abstract.",
+        "hyperparameters": {},
+        "reproducibility_difficulty": 5,
+        "reproducibility_reason": "baseline: method requires re-implementation from the abstract; +1: no code link found; +1: no reported numeric results in the abstract",
+        "application_potential": 3,
+        "application_reason": "baseline: potential for adaptation is plausible but unverified; +1: named datasets found",
+        "reported_results": [],
+        "source_url": "https://arxiv.org/abs/2612.31067v1"
       },
       "prototype": null
     },
@@ -17488,46 +17402,47 @@
       "prototype": null
     },
     {
-      "id": "2612.31067",
-      "slug": "2612-31067",
-      "title": "WFR-FM Revisited: Incorporating Pure Birth and Death Trajectories of Single Cells",
+      "id": "2612.40954",
+      "slug": "2612-40954",
+      "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
       "authors": [
-        "Sui Wang",
-        "Peijie Zhou",
-        "Tiejun Li"
+        "Yichong Zhang",
+        "Jiayi Qian",
+        "Yanxiang Zhu",
+        "Zizhuo Wang",
+        "Jason Jabbour",
+        "Zishen Wan"
       ],
-      "abstract": "Wasserstein-Fisher-Rao flow matching (WFR-FM) combines dynamic unbalanced optimal transport with simulation-free regression. It is well suited to developmental processes, where cells change state while proliferation and apoptosis alter population mass. We refine the theoretical formulation of WFR-FM in two aspects. First, the semi-coupling used in the original formulation omits the singular residual components of the endpoint measures, which correspond to the pure cell birth and death processes. We construct a complete optimal semi-coupling by adding the missing one-sided components, thereby representing the full endpoint marginals. Second, building on this completion, we give a general construction of the conditional endpoint measures used in WFR flow matching. These revisions preserve the overall WFR flow-matching framework, and put the WFR-FM workflow on a solid mathematical footing.",
-      "published": "2026-12-18",
-      "updated": "2026-12-18",
-      "url": "https://arxiv.org/abs/2612.31067v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.31067v1",
+      "abstract": "Embodied AI policies are increasingly capable, but their growing computational demands strain robots' limited onboard compute and energy budgets. Improving efficiency requires a systematic understanding of execution costs and bottlenecks. Yet existing evaluations (1) lack comparable measurement, (2) overlook co-execution interference between high-level policies and low-level control, and (3) often use inference metrics as a proxy for task-level efficiency. As a result, published efficiency numbers are hard to compare and hide control delays and task costs. We present EmbodiedPerf, a benchmark suite and methodology for comparable, interference-aware, and task-grounded efficiency evaluation. It covers manipulation, whole-body control, and co-execution across diverse task suites, runtimes, and server and edge platforms. Its unified contract standardizes inference- and task-level latency and energy measurements alongside task outcomes. Characterizing these workloads reveals insights that guide two applications: a performance model linking operator- and inference-level costs to task efficiency, and Policy Backbone, a runtime that coordinates policies on a shared GPU. Given measured call and action counts, the model captures the effects of four optimizations with task-latency and energy errors within 11.2% and 3.1%. Relative to uncoordinated co-execution on the same backends, Policy Backbone reduces control P99 response time by up to $5.8\\times$ on Jetson Thor, $3.0\\times$ on H100, and $2.8\\times$ on Jetson Orin, and raises a humanoid controller's landing success in closed-loop simulation from 28 to 47 of 50 trials. Together, EmbodiedPerf and its applications provide a common basis for measuring, understanding, and improving the efficiency of embodied AI systems. Project page: https://wan-research-group.github.io/EmbodiedPerf/.",
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.40954v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40954v1",
       "venue": null,
       "license": null,
       "source": "arxiv",
-      "arxiv_id": "2612.31067v1",
+      "arxiv_id": "2612.40954v1",
       "doi": null,
       "citation_count": 0,
       "influential_citations": 0,
       "citation_velocity": 0.0,
       "has_code": false,
       "code_urls": [],
-      "datasets": [
-        "MATH"
-      ],
+      "datasets": [],
       "categories": [
-        "math.OC"
+        "cs.RO"
       ],
-      "score": 0.309686,
+      "score": 0.305945,
       "rank": 41,
       "week": "2026-W52",
-      "score_explanation": "score=0.3097: recency=0.224 (age 7d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.040 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3059: recency=0.242 (age 2d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.064 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.8977865850653692,
+          "raw": 0.969663144646718,
           "weight": 0.25,
-          "contribution": 0.2244466462663423,
-          "explanation": "age 7d, half-life 45d"
+          "contribution": 0.2424157861616795,
+          "explanation": "age 2d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -17552,89 +17467,174 @@
         },
         {
           "name": "code_data",
-          "raw": 0.3,
+          "raw": 0.0,
           "weight": 0.15,
-          "contribution": 0.045,
-          "explanation": "code=False, datasets=1"
+          "contribution": 0.0,
+          "explanation": "code=False, datasets=0"
         },
         {
           "name": "domain_relevance",
-          "raw": 0.16095569499491258,
+          "raw": 0.2541188388454716,
           "weight": 0.25,
-          "contribution": 0.040238923748728145,
+          "contribution": 0.0635297097113679,
           "explanation": "0 keyword hits, embedding similarity to 12 seeds"
         }
       ],
       "summary": {
-        "paper_id": "2612.31067",
-        "problem": "Wasserstein-Fisher-Rao flow matching (WFR-FM) combines dynamic unbalanced optimal transport with simulation-free regression.",
-        "method": "It is well suited to developmental processes, where cells change state while proliferation and apoptosis alter population mass.",
-        "key_result": "These revisions preserve the overall WFR flow-matching framework, and put the WFR-FM workflow on a solid mathematical footing.",
-        "key_numbers": [],
+        "paper_id": "2612.40954",
+        "problem": "Embodied AI policies are increasingly capable, but their growing computational demands strain robots' limited onboard compute and energy budgets.",
+        "method": "We present EmbodiedPerf, a benchmark suite and methodology for comparable, interference-aware, and task-grounded efficiency evaluation.",
+        "key_result": "Yet existing evaluations (1) lack comparable measurement, (2) overlook co-execution interference between high-level policies and low-level control, and (3) often use inference metrics as a proxy for task-level efficiency.",
+        "key_numbers": [
+          {
+            "value": 11.2,
+            "metric": "reported value (%)",
+            "dataset": "",
+            "context": "Given measured call and action counts, the model captures the effects of four optimizations with task-latency and energy errors within 11.2% and 3.1%.",
+            "source_url": "https://arxiv.org/abs/2612.40954v1"
+          },
+          {
+            "value": 3.1,
+            "metric": "reported value (%)",
+            "dataset": "",
+            "context": "Given measured call and action counts, the model captures the effects of four optimizations with task-latency and energy errors within 11.2% and 3.1%.",
+            "source_url": "https://arxiv.org/abs/2612.40954v1"
+          },
+          {
+            "value": 5.8,
+            "metric": "reported value",
+            "dataset": "",
+            "context": "Relative to uncoordinated co-execution on the same backends, Policy Backbone reduces control P99 response time by up to $5.8\\times$ on Jetson Thor, $3.0\\times$ on H100, and $2.8\\times$ on Jetson Orin,",
+            "source_url": "https://arxiv.org/abs/2612.40954v1"
+          },
+          {
+            "value": 3.0,
+            "metric": "reported value",
+            "dataset": "",
+            "context": "Relative to uncoordinated co-execution on the same backends, Policy Backbone reduces control P99 response time by up to $5.8\\times$ on Jetson Thor, $3.0\\times$ on H100, and $2.8\\times$ on Jetson Orin,",
+            "source_url": "https://arxiv.org/abs/2612.40954v1"
+          },
+          {
+            "value": 2.8,
+            "metric": "reported value",
+            "dataset": "",
+            "context": "Relative to uncoordinated co-execution on the same backends, Policy Backbone reduces control P99 response time by up to $5.8\\times$ on Jetson Thor, $3.0\\times$ on H100, and $2.8\\times$ on Jetson Orin,",
+            "source_url": "https://arxiv.org/abs/2612.40954v1"
+          },
+          {
+            "value": "28",
+            "metric": "reported value",
+            "dataset": "",
+            "context": "Relative to uncoordinated co-execution on the same backends, Policy Backbone reduces control P99 response time by up to $5.8\\times$ on Jetson Thor, $3.0\\times$ on H100, and $2.8\\times$ on Jetson Orin,",
+            "source_url": "https://arxiv.org/abs/2612.40954v1"
+          }
+        ],
         "assumptions": [
           "Not explicitly stated in the abstract."
         ],
         "limitations": [
           "Not explicitly stated in the abstract."
         ],
-        "datasets": [
-          "MATH"
+        "datasets": [],
+        "equations": [
+          "5.8\\times",
+          "3.0\\times",
+          "2.8\\times"
         ],
-        "equations": [],
-        "claimed_novelty": "First, the semi-coupling used in the original formulation omits the singular residual components of the endpoint measures, which correspond to the pure cell birth and death processes.",
-        "confidence": 0.75,
-        "unsupported_claims": [],
-        "source_url": "https://arxiv.org/abs/2612.31067v1",
+        "claimed_novelty": "Novelty is not explicitly claimed in the abstract.",
+        "confidence": 0.908,
+        "unsupported_claims": [
+          "claimed_novelty: little lexical support in abstract"
+        ],
+        "source_url": "https://arxiv.org/abs/2612.40954v1",
         "model": "mock-summarizer-v1",
         "prompt_version": "v2",
-        "generated_at": "2026-12-21T13:48:59.227256Z"
+        "generated_at": "2026-12-25T13:49:34.124051Z"
       },
       "topics": [
         {
-          "id": "aerodynamics-cfd",
-          "name": "Aerodynamics & CFD",
-          "confidence": 0.417
-        },
-        {
           "id": "guidance-navigation-control",
           "name": "Guidance, Navigation & Control",
-          "confidence": 0.212
+          "confidence": 0.447
+        },
+        {
+          "id": "aerodynamics-cfd",
+          "name": "Aerodynamics & CFD",
+          "confidence": 0.209
         }
       ],
       "primary_topic": {
-        "id": "aerodynamics-cfd",
-        "name": "Aerodynamics & CFD",
-        "confidence": 0.417
+        "id": "guidance-navigation-control",
+        "name": "Guidance, Navigation & Control",
+        "confidence": 0.447
       },
       "buildability": {
-        "paper_id": "2612.31067",
+        "paper_id": "2612.40954",
         "method_family": null,
         "algorithm_steps": [
-          "We refine the theoretical formulation of WFR-FM in two aspects.",
-          "First, the semi-coupling used in the original formulation omits the singular residual components of the endpoint measures, which correspond to the pure cell birth and death processes.",
-          "We construct a complete optimal semi-coupling by adding the missing one-sided components, thereby representing the full endpoint marginals.",
-          "Second, building on this completion, we give a general construction of the conditional endpoint measures used in WFR flow matching."
+          "We present EmbodiedPerf, a benchmark suite and methodology for comparable, interference-aware, and task-grounded efficiency evaluation.",
+          "Relative to uncoordinated co-execution on the same backends, Policy Backbone reduces control P99 response time by up to $5.8\\times$ on Jetson Thor, $3.0\\times$ on H100, and $2.8\\times$ on Jetson Orin, and raises a humano"
         ],
         "inputs": [
-          "paper abstract and metadata",
-          "dataset: MATH"
+          "paper abstract and metadata"
         ],
         "outputs": [
           "measured properties / benchmark results",
           "REPRODUCTION_REPORT.md"
         ],
         "existing_code": [],
-        "datasets": [
-          "MATH"
-        ],
-        "compute_needs": "CPU-sufficient prototype; original compute not fully specified in the abstract.",
+        "datasets": [],
+        "compute_needs": "GPU-scale training/inference likely; prototype uses CPU-reduced toy setting.",
         "hyperparameters": {},
-        "reproducibility_difficulty": 5,
-        "reproducibility_reason": "baseline: method requires re-implementation from the abstract; +1: no code link found; +1: no reported numeric results in the abstract",
+        "reproducibility_difficulty": 4,
+        "reproducibility_reason": "baseline: method requires re-implementation from the abstract; +1: no code link found",
         "application_potential": 3,
-        "application_reason": "baseline: potential for adaptation is plausible but unverified; +1: named datasets found",
-        "reported_results": [],
-        "source_url": "https://arxiv.org/abs/2612.31067v1"
+        "application_reason": "baseline: potential for adaptation is plausible but unverified; +1: practical cues: control, optimization, benchmark",
+        "reported_results": [
+          {
+            "metric": "reported value (%)",
+            "value": "11.2",
+            "dataset": "",
+            "source_url": "https://arxiv.org/abs/2612.40954v1",
+            "context": "Given measured call and action counts, the model captures the effects of four optimizations with task-latency and energy errors within 11.2% and 3.1%."
+          },
+          {
+            "metric": "reported value (%)",
+            "value": "3.1",
+            "dataset": "",
+            "source_url": "https://arxiv.org/abs/2612.40954v1",
+            "context": "Given measured call and action counts, the model captures the effects of four optimizations with task-latency and energy errors within 11.2% and 3.1%."
+          },
+          {
+            "metric": "reported value",
+            "value": "5.8",
+            "dataset": "",
+            "source_url": "https://arxiv.org/abs/2612.40954v1",
+            "context": "Relative to uncoordinated co-execution on the same backends, Policy Backbone reduces control P99 response time by up to $5.8\\times$ on Jetson Thor, $3.0\\times$ on H100, and $2.8\\times$ on Jetson Orin,"
+          },
+          {
+            "metric": "reported value",
+            "value": "3.0",
+            "dataset": "",
+            "source_url": "https://arxiv.org/abs/2612.40954v1",
+            "context": "Relative to uncoordinated co-execution on the same backends, Policy Backbone reduces control P99 response time by up to $5.8\\times$ on Jetson Thor, $3.0\\times$ on H100, and $2.8\\times$ on Jetson Orin,"
+          },
+          {
+            "metric": "reported value",
+            "value": "2.8",
+            "dataset": "",
+            "source_url": "https://arxiv.org/abs/2612.40954v1",
+            "context": "Relative to uncoordinated co-execution on the same backends, Policy Backbone reduces control P99 response time by up to $5.8\\times$ on Jetson Thor, $3.0\\times$ on H100, and $2.8\\times$ on Jetson Orin,"
+          },
+          {
+            "metric": "reported value",
+            "value": "28",
+            "dataset": "",
+            "source_url": "https://arxiv.org/abs/2612.40954v1",
+            "context": "Relative to uncoordinated co-execution on the same backends, Policy Backbone reduces control P99 response time by up to $5.8\\times$ on Jetson Thor, $3.0\\times$ on H100, and $2.8\\times$ on Jetson Orin,"
+          }
+        ],
+        "source_url": "https://arxiv.org/abs/2612.40954v1"
       },
       "prototype": null
     },
@@ -18464,17 +18464,17 @@
       "categories": [
         "eess.SY"
       ],
-      "score": 0.309562,
+      "score": 0.305856,
       "rank": 42,
       "week": "2026-W52",
-      "score_explanation": "score=0.3096: recency=0.242 (age 2d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.033 (33% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.034 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3059: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.033 (33% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.034 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.969663144646718,
+          "raw": 0.9548416039104165,
           "weight": 0.25,
-          "contribution": 0.2424157861616795,
-          "explanation": "age 2d, half-life 45d"
+          "contribution": 0.23871040097760413,
+          "explanation": "age 3d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -19233,17 +19233,17 @@
         "astro-ph.IM",
         "astro-ph.SR"
       ],
-      "score": 0.308275,
+      "score": 0.304626,
       "rank": 43,
       "week": "2026-W52",
-      "score_explanation": "score=0.3083: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.025 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3046: recency=0.235 (age 4d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.025 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9548416039104165,
+          "raw": 0.9402466140861618,
           "weight": 0.25,
-          "contribution": 0.23871040097760413,
-          "explanation": "age 3d, half-life 45d"
+          "contribution": 0.23506165352154046,
+          "explanation": "age 4d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -20361,17 +20361,17 @@
       "categories": [
         "astro-ph.IM"
       ],
-      "score": 0.307945,
+      "score": 0.304296,
       "rank": 44,
       "week": "2026-W52",
-      "score_explanation": "score=0.3079: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.033 (33% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.036 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3043: recency=0.235 (age 4d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.033 (33% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.036 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9548416039104165,
+          "raw": 0.9402466140861618,
           "weight": 0.25,
-          "contribution": 0.23871040097760413,
-          "explanation": "age 3d, half-life 45d"
+          "contribution": 0.23506165352154046,
+          "explanation": "age 4d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -21127,17 +21127,17 @@
         "cs.NI",
         "cs.RO"
       ],
-      "score": 0.307177,
+      "score": 0.303471,
       "rank": 45,
       "week": "2026-W52",
-      "score_explanation": "score=0.3072: recency=0.242 (age 2d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.065 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3035: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.065 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.969663144646718,
+          "raw": 0.9548416039104165,
           "weight": 0.25,
-          "contribution": 0.2424157861616795,
-          "explanation": "age 2d, half-life 45d"
+          "contribution": 0.23871040097760413,
+          "explanation": "age 3d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -22252,17 +22252,17 @@
         "astro-ph.IM",
         "astro-ph.SR"
       ],
-      "score": 0.306364,
+      "score": 0.302659,
       "rank": 46,
       "week": "2026-W52",
-      "score_explanation": "score=0.3064: recency=0.242 (age 2d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.033 (33% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.031 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3027: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.033 (33% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.031 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.969663144646718,
+          "raw": 0.9548416039104165,
           "weight": 0.25,
-          "contribution": 0.2424157861616795,
-          "explanation": "age 2d, half-life 45d"
+          "contribution": 0.23871040097760413,
+          "explanation": "age 3d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -23146,17 +23146,17 @@
       "categories": [
         "math.OC"
       ],
-      "score": 0.305943,
+      "score": 0.302238,
       "rank": 47,
       "week": "2026-W52",
-      "score_explanation": "score=0.3059: recency=0.242 (age 2d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.033 (33% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.030 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3022: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.033 (33% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.030 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.969663144646718,
+          "raw": 0.9548416039104165,
           "weight": 0.25,
-          "contribution": 0.2424157861616795,
-          "explanation": "age 2d, half-life 45d"
+          "contribution": 0.23871040097760413,
+          "explanation": "age 3d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -23909,17 +23909,17 @@
         "astro-ph.IM",
         "gr-qc"
       ],
-      "score": 0.305152,
+      "score": 0.301721,
       "rank": 48,
       "week": "2026-W52",
-      "score_explanation": "score=0.3052: recency=0.224 (age 7d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.036 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3017: recency=0.221 (age 8d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.036 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.8977865850653692,
+          "raw": 0.8840636953004919,
           "weight": 0.25,
-          "contribution": 0.2244466462663423,
-          "explanation": "age 7d, half-life 45d"
+          "contribution": 0.22101592382512297,
+          "explanation": "age 8d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -24933,17 +24933,17 @@
         "math.OC",
         "math.CO"
       ],
-      "score": 0.303647,
+      "score": 0.300216,
       "rank": 49,
       "week": "2026-W52",
-      "score_explanation": "score=0.3036: recency=0.224 (age 7d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.034 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3002: recency=0.221 (age 8d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.034 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.8977865850653692,
+          "raw": 0.8840636953004919,
           "weight": 0.25,
-          "contribution": 0.2244466462663423,
-          "explanation": "age 7d, half-life 45d"
+          "contribution": 0.22101592382512297,
+          "explanation": "age 8d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -25763,17 +25763,17 @@
       "categories": [
         "cs.RO"
       ],
-      "score": 0.303572,
+      "score": 0.300142,
       "rank": 50,
       "week": "2026-W52",
-      "score_explanation": "score=0.3036: recency=0.224 (age 7d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.033 (33% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.046 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.3001: recency=0.221 (age 8d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.033 (33% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.046 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.8977865850653692,
+          "raw": 0.8840636953004919,
           "weight": 0.25,
-          "contribution": 0.2244466462663423,
-          "explanation": "age 7d, half-life 45d"
+          "contribution": 0.22101592382512297,
+          "explanation": "age 8d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -26688,17 +26688,17 @@
       "categories": [
         "cs.RO"
       ],
-      "score": 0.299325,
+      "score": 0.295562,
       "rank": 51,
       "week": "2026-W52",
-      "score_explanation": "score=0.2993: recency=0.246 (age 1d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.053 (1 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.2956: recency=0.242 (age 2d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.053 (1 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9847147529344312,
+          "raw": 0.969663144646718,
           "weight": 0.25,
-          "contribution": 0.2461786882336078,
-          "explanation": "age 1d, half-life 45d"
+          "contribution": 0.2424157861616795,
+          "explanation": "age 2d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -27938,17 +27938,17 @@
         "math.DG",
         "math.MG"
       ],
-      "score": 0.2987,
+      "score": 0.295051,
       "rank": 52,
       "week": "2026-W52",
-      "score_explanation": "score=0.2987: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.015 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.2951: recency=0.235 (age 4d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.015 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9548416039104165,
+          "raw": 0.9402466140861618,
           "weight": 0.25,
-          "contribution": 0.23871040097760413,
-          "explanation": "age 3d, half-life 45d"
+          "contribution": 0.23506165352154046,
+          "explanation": "age 4d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -28910,17 +28910,17 @@
       "categories": [
         "cs.RO"
       ],
-      "score": 0.298315,
+      "score": 0.294722,
       "rank": 53,
       "week": "2026-W52",
-      "score_explanation": "score=0.2983: recency=0.235 (age 4d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.063 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.2947: recency=0.231 (age 5d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.063 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9402466140861618,
+          "raw": 0.9258747122872905,
           "weight": 0.25,
-          "contribution": 0.23506165352154046,
-          "explanation": "age 4d, half-life 45d"
+          "contribution": 0.23146867807182261,
+          "explanation": "age 5d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -29754,17 +29754,17 @@
       "categories": [
         "cs.RO"
       ],
-      "score": 0.298032,
+      "score": 0.29427,
       "rank": 54,
       "week": "2026-W52",
-      "score_explanation": "score=0.2980: recency=0.246 (age 1d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.052 (1 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.2943: recency=0.242 (age 2d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.052 (1 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9847147529344312,
+          "raw": 0.969663144646718,
           "weight": 0.25,
-          "contribution": 0.2461786882336078,
-          "explanation": "age 1d, half-life 45d"
+          "contribution": 0.2424157861616795,
+          "explanation": "age 2d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -30804,20 +30804,20 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "math.OC",
-        "cs.LG"
+        "cs.LG",
+        "math.OC"
       ],
-      "score": 0.297878,
+      "score": 0.294116,
       "rank": 55,
       "week": "2026-W52",
-      "score_explanation": "score=0.2979: recency=0.246 (age 1d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.052 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.2941: recency=0.242 (age 2d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.052 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9847147529344312,
+          "raw": 0.969663144646718,
           "weight": 0.25,
-          "contribution": 0.2461786882336078,
-          "explanation": "age 1d, half-life 45d"
+          "contribution": 0.2424157861616795,
+          "explanation": "age 2d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -30879,7 +30879,7 @@
         "source_url": "https://arxiv.org/abs/2612.41060v1",
         "model": "mock-summarizer-v1",
         "prompt_version": "v2",
-        "generated_at": "2026-12-25T13:49:34.294167Z"
+        "generated_at": "2026-12-26T13:04:34.335768Z"
       },
       "topics": [
         {
@@ -31724,17 +31724,17 @@
         "cs.LG",
         "eess.SY"
       ],
-      "score": 0.295993,
+      "score": 0.292344,
       "rank": 56,
       "week": "2026-W52",
-      "score_explanation": "score=0.2960: recency=0.239 (age 3d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.057 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.2923: recency=0.235 (age 4d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.057 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9548416039104165,
+          "raw": 0.9402466140861618,
           "weight": 0.25,
-          "contribution": 0.23871040097760413,
-          "explanation": "age 3d, half-life 45d"
+          "contribution": 0.23506165352154046,
+          "explanation": "age 4d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -32638,17 +32638,17 @@
         "math.AP",
         "math.OC"
       ],
-      "score": 0.295695,
+      "score": 0.292264,
       "rank": 57,
       "week": "2026-W52",
-      "score_explanation": "score=0.2957: recency=0.224 (age 7d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.026 (0 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.2923: recency=0.221 (age 8d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.045 (code=False, datasets=1); domain_relevance=0.026 (0 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.8977865850653692,
+          "raw": 0.8840636953004919,
           "weight": 0.25,
-          "contribution": 0.2244466462663423,
-          "explanation": "age 7d, half-life 45d"
+          "contribution": 0.22101592382512297,
+          "explanation": "age 8d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -33461,17 +33461,17 @@
       "categories": [
         "cs.RO"
       ],
-      "score": 0.295678,
+      "score": 0.292085,
       "rank": 58,
       "week": "2026-W52",
-      "score_explanation": "score=0.2957: recency=0.235 (age 4d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.061 (1 keyword hits, embedding similarity to 12 seeds)",
+      "score_explanation": "score=0.2921: recency=0.231 (age 5d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.061 (1 keyword hits, embedding similarity to 12 seeds)",
       "factors": [
         {
           "name": "recency",
-          "raw": 0.9402466140861618,
+          "raw": 0.9258747122872905,
           "weight": 0.25,
-          "contribution": 0.23506165352154046,
-          "explanation": "age 4d, half-life 45d"
+          "contribution": 0.23146867807182261,
+          "explanation": "age 5d, half-life 45d"
         },
         {
           "name": "citation_velocity",
@@ -34359,153 +34359,6 @@
       "prototype": null
     },
     {
-      "id": "2612.40768",
-      "slug": "2612-40768",
-      "title": "A Tropical Linear Approximation Framework and the Tropical Inversion Problem",
-      "authors": [
-        "Ioannis Kordonis",
-        "Petros Maragos"
-      ],
-      "abstract": "This paper presents a unified framework for several approximation problems involving data described by tropical mappings, viewed as vectors of tropical polynomials. At the center of the framework is the Tropical Inversion Problem (TIP). We first derive necessary conditions for exact solvability and identify several classes for which sufficient conditions can be established. We then show that a number of important problems can be reduced to TIP, including Bellman equations arising in dynamic programming, Tropical Matrix Factorization (TMF), and convex piecewise-linear fitting. After establishing that TIP is NP-hard, we develop several algorithms for approximate inversion. Numerical examples illustrate the theoretical results and the behavior of the proposed methods. Finally, we present some applications in latent road-network state estimation from noisy shortest-path measurements and recommendation systems.",
-      "published": "2026-12-24",
-      "updated": "2026-12-24",
-      "url": "https://arxiv.org/abs/2612.40768v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.40768v1",
-      "venue": null,
-      "license": null,
-      "source": "arxiv",
-      "arxiv_id": "2612.40768v1",
-      "doi": null,
-      "citation_count": 0,
-      "influential_citations": 0,
-      "citation_velocity": 0.0,
-      "has_code": false,
-      "code_urls": [],
-      "datasets": [],
-      "categories": [
-        "math.OC",
-        "cs.LG",
-        "math.AG"
-      ],
-      "score": 0.294662,
-      "rank": 59,
-      "week": "2026-W52",
-      "score_explanation": "score=0.2947: recency=0.246 (age 1d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.048 (0 keyword hits, embedding similarity to 12 seeds)",
-      "factors": [
-        {
-          "name": "recency",
-          "raw": 0.9847147529344312,
-          "weight": 0.25,
-          "contribution": 0.2461786882336078,
-          "explanation": "age 1d, half-life 45d"
-        },
-        {
-          "name": "citation_velocity",
-          "raw": 0.0,
-          "weight": 0.15,
-          "contribution": 0.0,
-          "explanation": "0.0 cites/yr, 0 total"
-        },
-        {
-          "name": "author_signal",
-          "raw": 0.0,
-          "weight": 0.1,
-          "contribution": 0.0,
-          "explanation": "0% match to configured author signals"
-        },
-        {
-          "name": "venue_signal",
-          "raw": 0.0,
-          "weight": 0.1,
-          "contribution": 0.0,
-          "explanation": "venue=unknown"
-        },
-        {
-          "name": "code_data",
-          "raw": 0.0,
-          "weight": 0.15,
-          "contribution": 0.0,
-          "explanation": "code=False, datasets=0"
-        },
-        {
-          "name": "domain_relevance",
-          "raw": 0.1939326947935549,
-          "weight": 0.25,
-          "contribution": 0.048483173698388726,
-          "explanation": "0 keyword hits, embedding similarity to 12 seeds"
-        }
-      ],
-      "summary": {
-        "paper_id": "2612.40768",
-        "problem": "This paper presents a unified framework for several approximation problems involving data described by tropical mappings, viewed as vectors of tropical polynomials.",
-        "method": "This paper presents a unified framework for several approximation problems involving data described by tropical mappings, viewed as vectors of tropical polynomials.",
-        "key_result": "We then show that a number of important problems can be reduced to TIP, including Bellman equations arising in dynamic programming, Tropical Matrix Factorization (TMF), and convex piecewise-linear fitting.",
-        "key_numbers": [],
-        "assumptions": [
-          "Not explicitly stated in the abstract."
-        ],
-        "limitations": [
-          "Not explicitly stated in the abstract."
-        ],
-        "datasets": [],
-        "equations": [],
-        "claimed_novelty": "We first derive necessary conditions for exact solvability and identify several classes for which sufficient conditions can be established.",
-        "confidence": 0.75,
-        "unsupported_claims": [],
-        "source_url": "https://arxiv.org/abs/2612.40768v1",
-        "model": "mock-summarizer-v1",
-        "prompt_version": "v2",
-        "generated_at": "2026-12-25T13:49:34.338223Z"
-      },
-      "topics": [
-        {
-          "id": "guidance-navigation-control",
-          "name": "Guidance, Navigation & Control",
-          "confidence": 0.237
-        },
-        {
-          "id": "aerodynamics-cfd",
-          "name": "Aerodynamics & CFD",
-          "confidence": 0.229
-        }
-      ],
-      "primary_topic": {
-        "id": "guidance-navigation-control",
-        "name": "Guidance, Navigation & Control",
-        "confidence": 0.237
-      },
-      "buildability": {
-        "paper_id": "2612.40768",
-        "method_family": "kalman_navigation",
-        "algorithm_steps": [
-          "This paper presents a unified framework for several approximation problems involving data described by tropical mappings, viewed as vectors of tropical polynomials.",
-          "We first derive necessary conditions for exact solvability and identify several classes for which sufficient conditions can be established.",
-          "We then show that a number of important problems can be reduced to TIP, including Bellman equations arising in dynamic programming, Tropical Matrix Factorization (TMF), and convex piecewise-linear fitting.",
-          "After establishing that TIP is NP-hard, we develop several algorithms for approximate inversion.",
-          "Finally, we present some applications in latent road-network state estimation from noisy shortest-path measurements and recommendation systems."
-        ],
-        "inputs": [
-          "paper abstract and metadata",
-          "toy/synthetic inputs per template kalman_navigation"
-        ],
-        "outputs": [
-          "measured properties / benchmark results",
-          "REPRODUCTION_REPORT.md"
-        ],
-        "existing_code": [],
-        "datasets": [],
-        "compute_needs": "CPU-sufficient prototype; original compute not fully specified in the abstract.",
-        "hyperparameters": {},
-        "reproducibility_difficulty": 4,
-        "reproducibility_reason": "baseline: method requires re-implementation from the abstract; +1: no code link found; -1: matches a domain prototype template (kalman_navigation); +1: no reported numeric results in the abstract",
-        "application_potential": 4,
-        "application_reason": "baseline: potential for adaptation is plausible but unverified; +1: aligned with a practical prototype template (kalman_navigation); +1: practical cues: application",
-        "reported_results": [],
-        "source_url": "https://arxiv.org/abs/2612.40768v1"
-      },
-      "prototype": null
-    },
-    {
       "id": "2612.39109",
       "slug": "2612-39109",
       "title": "Learning-Guided ALNS for Guillotine Container Loading with Practical Constraints",
@@ -34661,6 +34514,153 @@
           }
         ],
         "source_url": "https://arxiv.org/abs/2612.39109v1"
+      },
+      "prototype": null
+    },
+    {
+      "id": "2612.40768",
+      "slug": "2612-40768",
+      "title": "A Tropical Linear Approximation Framework and the Tropical Inversion Problem",
+      "authors": [
+        "Ioannis Kordonis",
+        "Petros Maragos"
+      ],
+      "abstract": "This paper presents a unified framework for several approximation problems involving data described by tropical mappings, viewed as vectors of tropical polynomials. At the center of the framework is the Tropical Inversion Problem (TIP). We first derive necessary conditions for exact solvability and identify several classes for which sufficient conditions can be established. We then show that a number of important problems can be reduced to TIP, including Bellman equations arising in dynamic programming, Tropical Matrix Factorization (TMF), and convex piecewise-linear fitting. After establishing that TIP is NP-hard, we develop several algorithms for approximate inversion. Numerical examples illustrate the theoretical results and the behavior of the proposed methods. Finally, we present some applications in latent road-network state estimation from noisy shortest-path measurements and recommendation systems.",
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.40768v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40768v1",
+      "venue": null,
+      "license": null,
+      "source": "arxiv",
+      "arxiv_id": "2612.40768v1",
+      "doi": null,
+      "citation_count": 0,
+      "influential_citations": 0,
+      "citation_velocity": 0.0,
+      "has_code": false,
+      "code_urls": [],
+      "datasets": [],
+      "categories": [
+        "cs.LG",
+        "math.AG",
+        "math.OC"
+      ],
+      "score": 0.290899,
+      "rank": 59,
+      "week": "2026-W52",
+      "score_explanation": "score=0.2909: recency=0.242 (age 2d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.048 (0 keyword hits, embedding similarity to 12 seeds)",
+      "factors": [
+        {
+          "name": "recency",
+          "raw": 0.969663144646718,
+          "weight": 0.25,
+          "contribution": 0.2424157861616795,
+          "explanation": "age 2d, half-life 45d"
+        },
+        {
+          "name": "citation_velocity",
+          "raw": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0,
+          "explanation": "0.0 cites/yr, 0 total"
+        },
+        {
+          "name": "author_signal",
+          "raw": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0,
+          "explanation": "0% match to configured author signals"
+        },
+        {
+          "name": "venue_signal",
+          "raw": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0,
+          "explanation": "venue=unknown"
+        },
+        {
+          "name": "code_data",
+          "raw": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0,
+          "explanation": "code=False, datasets=0"
+        },
+        {
+          "name": "domain_relevance",
+          "raw": 0.1939326947935549,
+          "weight": 0.25,
+          "contribution": 0.048483173698388726,
+          "explanation": "0 keyword hits, embedding similarity to 12 seeds"
+        }
+      ],
+      "summary": {
+        "paper_id": "2612.40768",
+        "problem": "This paper presents a unified framework for several approximation problems involving data described by tropical mappings, viewed as vectors of tropical polynomials.",
+        "method": "This paper presents a unified framework for several approximation problems involving data described by tropical mappings, viewed as vectors of tropical polynomials.",
+        "key_result": "We then show that a number of important problems can be reduced to TIP, including Bellman equations arising in dynamic programming, Tropical Matrix Factorization (TMF), and convex piecewise-linear fitting.",
+        "key_numbers": [],
+        "assumptions": [
+          "Not explicitly stated in the abstract."
+        ],
+        "limitations": [
+          "Not explicitly stated in the abstract."
+        ],
+        "datasets": [],
+        "equations": [],
+        "claimed_novelty": "We first derive necessary conditions for exact solvability and identify several classes for which sufficient conditions can be established.",
+        "confidence": 0.75,
+        "unsupported_claims": [],
+        "source_url": "https://arxiv.org/abs/2612.40768v1",
+        "model": "mock-summarizer-v1",
+        "prompt_version": "v2",
+        "generated_at": "2026-12-26T13:04:34.385576Z"
+      },
+      "topics": [
+        {
+          "id": "guidance-navigation-control",
+          "name": "Guidance, Navigation & Control",
+          "confidence": 0.237
+        },
+        {
+          "id": "aerodynamics-cfd",
+          "name": "Aerodynamics & CFD",
+          "confidence": 0.229
+        }
+      ],
+      "primary_topic": {
+        "id": "guidance-navigation-control",
+        "name": "Guidance, Navigation & Control",
+        "confidence": 0.237
+      },
+      "buildability": {
+        "paper_id": "2612.40768",
+        "method_family": "kalman_navigation",
+        "algorithm_steps": [
+          "This paper presents a unified framework for several approximation problems involving data described by tropical mappings, viewed as vectors of tropical polynomials.",
+          "We first derive necessary conditions for exact solvability and identify several classes for which sufficient conditions can be established.",
+          "We then show that a number of important problems can be reduced to TIP, including Bellman equations arising in dynamic programming, Tropical Matrix Factorization (TMF), and convex piecewise-linear fitting.",
+          "After establishing that TIP is NP-hard, we develop several algorithms for approximate inversion.",
+          "Finally, we present some applications in latent road-network state estimation from noisy shortest-path measurements and recommendation systems."
+        ],
+        "inputs": [
+          "paper abstract and metadata",
+          "toy/synthetic inputs per template kalman_navigation"
+        ],
+        "outputs": [
+          "measured properties / benchmark results",
+          "REPRODUCTION_REPORT.md"
+        ],
+        "existing_code": [],
+        "datasets": [],
+        "compute_needs": "CPU-sufficient prototype; original compute not fully specified in the abstract.",
+        "hyperparameters": {},
+        "reproducibility_difficulty": 4,
+        "reproducibility_reason": "baseline: method requires re-implementation from the abstract; +1: no code link found; -1: matches a domain prototype template (kalman_navigation); +1: no reported numeric results in the abstract",
+        "application_potential": 4,
+        "application_reason": "baseline: potential for adaptation is plausible but unverified; +1: aligned with a practical prototype template (kalman_navigation); +1: practical cues: application",
+        "reported_results": [],
+        "source_url": "https://arxiv.org/abs/2612.40768v1"
       },
       "prototype": null
     },
@@ -35262,172 +35262,6 @@
       "prototype": null
     },
     {
-      "id": "2612.40767",
-      "slug": "2612-40767",
-      "title": "Acceptance of Autonomous Mobile and Humanoid Service Robots in Application Contexts: The Role of Trust, Perceived Safety, and Intention to Use",
-      "authors": [
-        "Michael Danner",
-        "Jan Weber",
-        "Bakir Hadžić",
-        "Wenjing Cao",
-        "Matthias Rätsch"
-      ],
-      "abstract": "Service robots are increasingly deployed in human-shared environments to provide orientation, information, and guidance. Their successful integration depends not only on technical performance, but also on human acceptance, particularly trust, perceived safety and security, and intention to use. This paper examines students' acceptance of autonomous mobile and humanoid service robots using a scenario-based online survey. A $2 \\times 3$ within-subject design combined two robot types with three application contexts: a university campus, a railway station, and a hospital. Across all scenarios, the robots performed comparable orientation and guidance tasks while navigating autonomously in shared environments. The analysis included 58 complete student responses. Mobile service robots received significantly higher ratings than humanoid robots for trust and perceived safety and security. Application context also affected both constructs, with campus scenarios rated more positively than railway-station scenarios. No significant effects of robot type or context were found for intention to use. Trust showed the strongest positive association with intention to use, indicating that perceived reliability and predictability are central to students' willingness to interact with service robots. The findings highlight the importance of robot embodiment, contextual appropriateness, and trust-oriented design for service robots in public and semi-public environments.",
-      "published": "2026-12-24",
-      "updated": "2026-12-24",
-      "url": "https://arxiv.org/abs/2612.40767v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.40767v1",
-      "venue": null,
-      "license": null,
-      "source": "arxiv",
-      "arxiv_id": "2612.40767v1",
-      "doi": null,
-      "citation_count": 0,
-      "influential_citations": 0,
-      "citation_velocity": 0.0,
-      "has_code": false,
-      "code_urls": [],
-      "datasets": [],
-      "categories": [
-        "cs.RO"
-      ],
-      "score": 0.294457,
-      "rank": 60,
-      "week": "2026-W52",
-      "score_explanation": "score=0.2945: recency=0.246 (age 1d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.048 (0 keyword hits, embedding similarity to 12 seeds)",
-      "factors": [
-        {
-          "name": "recency",
-          "raw": 0.9847147529344312,
-          "weight": 0.25,
-          "contribution": 0.2461786882336078,
-          "explanation": "age 1d, half-life 45d"
-        },
-        {
-          "name": "citation_velocity",
-          "raw": 0.0,
-          "weight": 0.15,
-          "contribution": 0.0,
-          "explanation": "0.0 cites/yr, 0 total"
-        },
-        {
-          "name": "author_signal",
-          "raw": 0.0,
-          "weight": 0.1,
-          "contribution": 0.0,
-          "explanation": "0% match to configured author signals"
-        },
-        {
-          "name": "venue_signal",
-          "raw": 0.0,
-          "weight": 0.1,
-          "contribution": 0.0,
-          "explanation": "venue=unknown"
-        },
-        {
-          "name": "code_data",
-          "raw": 0.0,
-          "weight": 0.15,
-          "contribution": 0.0,
-          "explanation": "code=False, datasets=0"
-        },
-        {
-          "name": "domain_relevance",
-          "raw": 0.19311496169316367,
-          "weight": 0.25,
-          "contribution": 0.04827874042329092,
-          "explanation": "0 keyword hits, embedding similarity to 12 seeds"
-        }
-      ],
-      "summary": {
-        "paper_id": "2612.40767",
-        "problem": "Service robots are increasingly deployed in human-shared environments to provide orientation, information, and guidance.",
-        "method": "This paper examines students' acceptance of autonomous mobile and humanoid service robots using a scenario-based online survey.",
-        "key_result": "A $2 \\times 3$ within-subject design combined two robot types with three application contexts: a university campus, a railway station, and a hospital.",
-        "key_numbers": [
-          {
-            "value": "58",
-            "metric": "reported value",
-            "dataset": "",
-            "context": "The analysis included 58 complete student responses.",
-            "source_url": "https://arxiv.org/abs/2612.40767v1"
-          }
-        ],
-        "assumptions": [
-          "Not explicitly stated in the abstract."
-        ],
-        "limitations": [
-          "Not explicitly stated in the abstract."
-        ],
-        "datasets": [],
-        "equations": [
-          "2 \\times 3"
-        ],
-        "claimed_novelty": "Novelty is not explicitly claimed in the abstract.",
-        "confidence": 0.908,
-        "unsupported_claims": [
-          "claimed_novelty: little lexical support in abstract"
-        ],
-        "source_url": "https://arxiv.org/abs/2612.40767v1",
-        "model": "mock-summarizer-v1",
-        "prompt_version": "v2",
-        "generated_at": "2026-12-25T13:49:34.348012Z"
-      },
-      "topics": [
-        {
-          "id": "guidance-navigation-control",
-          "name": "Guidance, Navigation & Control",
-          "confidence": 0.244
-        },
-        {
-          "id": "uav-autonomy",
-          "name": "UAV & Autonomy",
-          "confidence": 0.235
-        }
-      ],
-      "primary_topic": {
-        "id": "guidance-navigation-control",
-        "name": "Guidance, Navigation & Control",
-        "confidence": 0.244
-      },
-      "buildability": {
-        "paper_id": "2612.40767",
-        "method_family": "trajectory_optimizer",
-        "algorithm_steps": [
-          "Service robots are increasingly deployed in human-shared environments to provide orientation, information, and guidance.",
-          "Their successful integration depends not only on technical performance, but also on human acceptance, particularly trust, perceived safety and security, and intention to use.",
-          "This paper examines students' acceptance of autonomous mobile and humanoid service robots using a scenario-based online survey."
-        ],
-        "inputs": [
-          "paper abstract and metadata",
-          "toy/synthetic inputs per template trajectory_optimizer"
-        ],
-        "outputs": [
-          "measured properties / benchmark results",
-          "REPRODUCTION_REPORT.md"
-        ],
-        "existing_code": [],
-        "datasets": [],
-        "compute_needs": "CPU sufficient for the prototype; original may use larger numerical studies.",
-        "hyperparameters": {},
-        "reproducibility_difficulty": 3,
-        "reproducibility_reason": "baseline: method requires re-implementation from the abstract; +1: no code link found; -1: matches a domain prototype template (trajectory_optimizer)",
-        "application_potential": 4,
-        "application_reason": "baseline: potential for adaptation is plausible but unverified; +1: aligned with a practical prototype template (trajectory_optimizer); +1: practical cues: design, deploy, application",
-        "reported_results": [
-          {
-            "metric": "reported value",
-            "value": "58",
-            "dataset": "",
-            "source_url": "https://arxiv.org/abs/2612.40767v1",
-            "context": "The analysis included 58 complete student responses."
-          }
-        ],
-        "source_url": "https://arxiv.org/abs/2612.40767v1"
-      },
-      "prototype": null
-    },
-    {
       "id": "2612.39178",
       "slug": "2612-39178",
       "title": "Geometry-Generalizable Generative Implicit Neural Representation for Multi-Field Reconstruction from Sparse Velocity Measurements",
@@ -35653,6 +35487,172 @@
           }
         ],
         "source_url": "https://arxiv.org/abs/2612.39178v1"
+      },
+      "prototype": null
+    },
+    {
+      "id": "2612.40767",
+      "slug": "2612-40767",
+      "title": "Acceptance of Autonomous Mobile and Humanoid Service Robots in Application Contexts: The Role of Trust, Perceived Safety, and Intention to Use",
+      "authors": [
+        "Michael Danner",
+        "Jan Weber",
+        "Bakir Hadžić",
+        "Wenjing Cao",
+        "Matthias Rätsch"
+      ],
+      "abstract": "Service robots are increasingly deployed in human-shared environments to provide orientation, information, and guidance. Their successful integration depends not only on technical performance, but also on human acceptance, particularly trust, perceived safety and security, and intention to use. This paper examines students' acceptance of autonomous mobile and humanoid service robots using a scenario-based online survey. A $2 \\times 3$ within-subject design combined two robot types with three application contexts: a university campus, a railway station, and a hospital. Across all scenarios, the robots performed comparable orientation and guidance tasks while navigating autonomously in shared environments. The analysis included 58 complete student responses. Mobile service robots received significantly higher ratings than humanoid robots for trust and perceived safety and security. Application context also affected both constructs, with campus scenarios rated more positively than railway-station scenarios. No significant effects of robot type or context were found for intention to use. Trust showed the strongest positive association with intention to use, indicating that perceived reliability and predictability are central to students' willingness to interact with service robots. The findings highlight the importance of robot embodiment, contextual appropriateness, and trust-oriented design for service robots in public and semi-public environments.",
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.40767v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40767v1",
+      "venue": null,
+      "license": null,
+      "source": "arxiv",
+      "arxiv_id": "2612.40767v1",
+      "doi": null,
+      "citation_count": 0,
+      "influential_citations": 0,
+      "citation_velocity": 0.0,
+      "has_code": false,
+      "code_urls": [],
+      "datasets": [],
+      "categories": [
+        "cs.RO"
+      ],
+      "score": 0.290695,
+      "rank": 60,
+      "week": "2026-W52",
+      "score_explanation": "score=0.2907: recency=0.242 (age 2d, half-life 45d); citation_velocity=0.000 (0.0 cites/yr, 0 total); author_signal=0.000 (0% match to configured author signals); venue_signal=0.000 (venue=unknown); code_data=0.000 (code=False, datasets=0); domain_relevance=0.048 (0 keyword hits, embedding similarity to 12 seeds)",
+      "factors": [
+        {
+          "name": "recency",
+          "raw": 0.969663144646718,
+          "weight": 0.25,
+          "contribution": 0.2424157861616795,
+          "explanation": "age 2d, half-life 45d"
+        },
+        {
+          "name": "citation_velocity",
+          "raw": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0,
+          "explanation": "0.0 cites/yr, 0 total"
+        },
+        {
+          "name": "author_signal",
+          "raw": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0,
+          "explanation": "0% match to configured author signals"
+        },
+        {
+          "name": "venue_signal",
+          "raw": 0.0,
+          "weight": 0.1,
+          "contribution": 0.0,
+          "explanation": "venue=unknown"
+        },
+        {
+          "name": "code_data",
+          "raw": 0.0,
+          "weight": 0.15,
+          "contribution": 0.0,
+          "explanation": "code=False, datasets=0"
+        },
+        {
+          "name": "domain_relevance",
+          "raw": 0.19311496169316367,
+          "weight": 0.25,
+          "contribution": 0.04827874042329092,
+          "explanation": "0 keyword hits, embedding similarity to 12 seeds"
+        }
+      ],
+      "summary": {
+        "paper_id": "2612.40767",
+        "problem": "Service robots are increasingly deployed in human-shared environments to provide orientation, information, and guidance.",
+        "method": "This paper examines students' acceptance of autonomous mobile and humanoid service robots using a scenario-based online survey.",
+        "key_result": "A $2 \\times 3$ within-subject design combined two robot types with three application contexts: a university campus, a railway station, and a hospital.",
+        "key_numbers": [
+          {
+            "value": "58",
+            "metric": "reported value",
+            "dataset": "",
+            "context": "The analysis included 58 complete student responses.",
+            "source_url": "https://arxiv.org/abs/2612.40767v1"
+          }
+        ],
+        "assumptions": [
+          "Not explicitly stated in the abstract."
+        ],
+        "limitations": [
+          "Not explicitly stated in the abstract."
+        ],
+        "datasets": [],
+        "equations": [
+          "2 \\times 3"
+        ],
+        "claimed_novelty": "Novelty is not explicitly claimed in the abstract.",
+        "confidence": 0.908,
+        "unsupported_claims": [
+          "claimed_novelty: little lexical support in abstract"
+        ],
+        "source_url": "https://arxiv.org/abs/2612.40767v1",
+        "model": "mock-summarizer-v1",
+        "prompt_version": "v2",
+        "generated_at": "2026-12-25T13:49:34.348012Z"
+      },
+      "topics": [
+        {
+          "id": "guidance-navigation-control",
+          "name": "Guidance, Navigation & Control",
+          "confidence": 0.244
+        },
+        {
+          "id": "uav-autonomy",
+          "name": "UAV & Autonomy",
+          "confidence": 0.235
+        }
+      ],
+      "primary_topic": {
+        "id": "guidance-navigation-control",
+        "name": "Guidance, Navigation & Control",
+        "confidence": 0.244
+      },
+      "buildability": {
+        "paper_id": "2612.40767",
+        "method_family": "trajectory_optimizer",
+        "algorithm_steps": [
+          "Service robots are increasingly deployed in human-shared environments to provide orientation, information, and guidance.",
+          "Their successful integration depends not only on technical performance, but also on human acceptance, particularly trust, perceived safety and security, and intention to use.",
+          "This paper examines students' acceptance of autonomous mobile and humanoid service robots using a scenario-based online survey."
+        ],
+        "inputs": [
+          "paper abstract and metadata",
+          "toy/synthetic inputs per template trajectory_optimizer"
+        ],
+        "outputs": [
+          "measured properties / benchmark results",
+          "REPRODUCTION_REPORT.md"
+        ],
+        "existing_code": [],
+        "datasets": [],
+        "compute_needs": "CPU sufficient for the prototype; original may use larger numerical studies.",
+        "hyperparameters": {},
+        "reproducibility_difficulty": 3,
+        "reproducibility_reason": "baseline: method requires re-implementation from the abstract; +1: no code link found; -1: matches a domain prototype template (trajectory_optimizer)",
+        "application_potential": 4,
+        "application_reason": "baseline: potential for adaptation is plausible but unverified; +1: aligned with a practical prototype template (trajectory_optimizer); +1: practical cues: design, deploy, application",
+        "reported_results": [
+          {
+            "metric": "reported value",
+            "value": "58",
+            "dataset": "",
+            "source_url": "https://arxiv.org/abs/2612.40767v1",
+            "context": "The analysis included 58 complete student responses."
+          }
+        ],
+        "source_url": "https://arxiv.org/abs/2612.40767v1"
       },
       "prototype": null
     },
@@ -40084,8 +40084,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.RO",
         "cs.LG",
+        "cs.RO",
         "eess.SY"
       ],
       "score": 0.0,
@@ -40129,8 +40129,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.RO",
-        "cs.AI"
+        "cs.AI",
+        "cs.RO"
       ],
       "score": 0.0,
       "rank": 0,
@@ -40209,8 +40209,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "math.OC",
-        "cs.CV"
+        "cs.CV",
+        "math.OC"
       ],
       "score": 0.0,
       "rank": 0,
@@ -40250,8 +40250,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "gr-qc",
-        "astro-ph.IM"
+        "astro-ph.IM",
+        "gr-qc"
       ],
       "score": 0.0,
       "rank": 0,
@@ -40289,8 +40289,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "physics.flu-dyn",
-        "physics.comp-ph"
+        "physics.comp-ph",
+        "physics.flu-dyn"
       ],
       "score": 0.0,
       "rank": 0,
@@ -40376,8 +40376,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.RO",
-        "cs.CV"
+        "cs.CV",
+        "cs.RO"
       ],
       "score": 0.0,
       "rank": 0,
@@ -40476,7 +40476,7 @@
       "updated": "2026-12-24",
       "url": "https://arxiv.org/abs/2612.40995v1",
       "pdf_url": "https://arxiv.org/pdf/2612.40995v1",
-      "venue": null,
+      "venue": "Research in Astronomy and Astrophysics",
       "license": null,
       "source": "arxiv",
       "arxiv_id": "2612.40995v1",
@@ -40488,8 +40488,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "astro-ph.IM",
-        "astro-ph.HE"
+        "astro-ph.HE",
+        "astro-ph.IM"
       ],
       "score": 0.0,
       "rank": 0,
@@ -40526,8 +40526,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "math.OC",
-        "eess.SY"
+        "eess.SY",
+        "math.OC"
       ],
       "score": 0.0,
       "rank": 0,
@@ -40568,8 +40568,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.RO",
-        "cs.AI"
+        "cs.AI",
+        "cs.RO"
       ],
       "score": 0.0,
       "rank": 0,
@@ -40684,8 +40684,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cond-mat.soft",
         "cond-mat.mtrl-sci",
+        "cond-mat.soft",
         "physics.chem-ph",
         "physics.flu-dyn",
         "physics.geo-ph"
@@ -40932,9 +40932,9 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "physics.flu-dyn",
         "math-ph",
-        "math.AP"
+        "math.AP",
+        "physics.flu-dyn"
       ],
       "score": 0.0,
       "rank": 0,
@@ -40976,8 +40976,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.RO",
-        "cs.CV"
+        "cs.CV",
+        "cs.RO"
       ],
       "score": 0.0,
       "rank": 0,
@@ -41042,9 +41042,9 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.RO",
         "cs.AI",
-        "cs.CV"
+        "cs.CV",
+        "cs.RO"
       ],
       "score": 0.0,
       "rank": 0,
@@ -41284,8 +41284,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "math.OC",
-        "cs.DS"
+        "cs.DS",
+        "math.OC"
       ],
       "score": 0.0,
       "rank": 0,
@@ -41402,8 +41402,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "math.OC",
         "cs.LG",
+        "math.OC",
         "math.PR"
       ],
       "score": 0.0,
@@ -41489,8 +41489,8 @@
       "code_urls": [],
       "datasets": [],
       "categories": [
-        "cs.RO",
-        "cs.CV"
+        "cs.CV",
+        "cs.RO"
       ],
       "score": 0.0,
       "rank": 0,

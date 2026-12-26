@@ -4,7 +4,7 @@
 - Authors: Umair Ahmed, Robert Stewart Cant
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #36 · Score: 0.3202
+- Rank: #36 · Score: 0.3164
 - Topics: Aerodynamics & CFD, Guidance, Navigation & Control, Structures & Composites
 
 ## Abstract

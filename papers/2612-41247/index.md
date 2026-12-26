@@ -4,7 +4,7 @@
 - Authors: Wenxuan Ma, Jens Beißwenger, Anna Manasyan, Georg Martius, Wieland Brendel
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #51 · Score: 0.2993
+- Rank: #51 · Score: 0.2956
 - Topics: Guidance, Navigation & Control, Aerodynamics & CFD
 
 ## Abstract

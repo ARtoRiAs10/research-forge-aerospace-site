@@ -4,7 +4,7 @@
 - Authors: Minghua Liu, Bingqing Zhao, Han Yu, Yuchen Huang, Yifan Wang, LingTak Chung, Jintao Xu, Xinzhou Wang
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #6 · Score: 0.3919
+- Rank: #6 · Score: 0.3882
 - Topics: Guidance, Navigation & Control, Aerodynamics & CFD
 
 ## Abstract

@@ -4,7 +4,7 @@
 - Authors: Kristofher Sergio Muñoz Rojas, Sergio Francisco Aguilera Marinovic, Enrique Antonio Lorca Ponce
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #15 · Score: 0.3794
+- Rank: #15 · Score: 0.3757
 - Topics: Guidance, Navigation & Control
 
 ## Abstract

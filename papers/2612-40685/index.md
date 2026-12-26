@@ -4,7 +4,7 @@
 - Authors: Francesco Amadori, Paolo Giacobbe, Matteo Brogi, Patricio E. Cubillos, Alessia di Paola, Mario Basilicata, Federico Biassoni, Aldo Stefano Bonomo, Francesco Borsa, Mattia Claudio D'Arpa, Gloria Guilluy, Michael R. Line, Monica Rainer, Peter C. B. Smith, Alessandro Sozzetti, Tiziano Zingales
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #22 · Score: 0.3388
+- Rank: #22 · Score: 0.3350
 - Topics: Orbital Mechanics, Guidance, Navigation & Control, Aerodynamics & CFD, Structures & Composites
 
 ## Abstract

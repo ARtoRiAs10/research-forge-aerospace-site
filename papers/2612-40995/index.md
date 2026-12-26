@@ -2,7 +2,7 @@
 
 - Paper: [2612.40995](https://arxiv.org/abs/2612.40995v1)
 - Authors: Jiayi Chen, Haiwu Pan, Huaqing Cheng, Chen Zhang, Donghua Zhao, Wenxin Wang, Jiejia Liu, Zhixing Ling, Junjie Mao, Weimin Yuan
-- Published: 2026-12-24 · Venue: unknown
+- Published: 2026-12-24 · Venue: Research in Astronomy and Astrophysics
 - Citations: 0 (0 influential)
 - Rank: #0 · Score: 0.0000
 - Topics: none

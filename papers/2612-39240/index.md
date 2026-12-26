@@ -4,7 +4,7 @@
 - Authors: Seung-Woo Ko, Chang-Jun Yun, Jae-Min Hwang, Yunmo Yang, Jihong Park, Younggun Cho, Inwook Shim
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #45 · Score: 0.3072
+- Rank: #45 · Score: 0.3035
 - Topics: Aerodynamics & CFD, Guidance, Navigation & Control
 
 ## Abstract

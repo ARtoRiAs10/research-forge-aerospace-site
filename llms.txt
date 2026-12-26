@@ -24,11 +24,11 @@ Counts: 308 papers, 9 topics, 10 prototypes, 18 repositories, 1 issue(s).
 
 ## Top papers
 
-- [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](/research-forge-aerospace-site/papers/2612-41437/index.md) — score 0.435, 0 citations
-- [Exploiting Continuous and Morphological Symmetries for Learning Quadrotor Dynamics](/research-forge-aerospace-site/papers/2612-39153/index.md) — score 0.422, 0 citations
-- [Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance](/research-forge-aerospace-site/papers/2612-39707/index.md) — score 0.416, 0 citations
-- [Attention-Guided Multimodal Physiological Signal Fusion Network for Driver Cognitive Workload Recognition](/research-forge-aerospace-site/papers/2612-40852/index.md) — score 0.399, 0 citations
-- [WAM Beats VLA on Most Tasks in a Controlled Comparison](/research-forge-aerospace-site/papers/2612-41454/index.md) — score 0.392, 0 citations
+- [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](/research-forge-aerospace-site/papers/2612-41437/index.md) — score 0.431, 0 citations
+- [Exploiting Continuous and Morphological Symmetries for Learning Quadrotor Dynamics](/research-forge-aerospace-site/papers/2612-39153/index.md) — score 0.418, 0 citations
+- [Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance](/research-forge-aerospace-site/papers/2612-39707/index.md) — score 0.413, 0 citations
+- [Attention-Guided Multimodal Physiological Signal Fusion Network for Driver Cognitive Workload Recognition](/research-forge-aerospace-site/papers/2612-40852/index.md) — score 0.395, 0 citations
+- [WAM Beats VLA on Most Tasks in a Controlled Comparison](/research-forge-aerospace-site/papers/2612-41454/index.md) — score 0.388, 0 citations
 
 ## Prototypes
 

@@ -4,7 +4,7 @@
 - Authors: Cheng Chen, Xiangwei Zhou, Xugui Zhou
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #39 · Score: 0.3115
+- Rank: #39 · Score: 0.3078
 - Topics: UAV & Autonomy, Guidance, Navigation & Control, Aerodynamics & CFD
 
 ## Abstract

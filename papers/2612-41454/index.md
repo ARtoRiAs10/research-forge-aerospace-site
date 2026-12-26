@@ -4,7 +4,7 @@
 - Authors: Ying Wu, Boxuan Dong, Heshuai Li, Xuanchen Liu, Yuanhao Guo, Junyi Hu, Weijia Wu, Zhenxiong Tan, Weihao Yu
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #5 · Score: 0.3920
+- Rank: #5 · Score: 0.3882
 - Topics: Aerodynamics & CFD, Orbital Mechanics, Guidance, Navigation & Control
 
 ## Abstract

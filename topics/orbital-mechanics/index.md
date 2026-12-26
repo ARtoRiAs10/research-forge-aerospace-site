@@ -8,11 +8,11 @@ Astrodynamics, orbit determination, transfer design, constellation.
 - [STORM: Semantic Topological Object Retrieval and Mapping using Vision-Language Models](/research-forge-aerospace-site/papers/2612-35226/index.md) — score 0.289
 - [Sparse Identification of Nonlinear Dynamics with Depth-Adaptive Libraries of Composed Elementary Functions](/research-forge-aerospace-site/papers/2612-37400/index.md) — score 0.288
 - [Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model](/research-forge-aerospace-site/papers/2612-37544/index.md) — score 0.288
-- [Validating Gaia's Cold Jupiters around Hot Stars with Pulsation Timing](/research-forge-aerospace-site/papers/2612-37695/index.md) — score 0.308
-- [LatentBFM: A Latent-Predictive Behavioral Foundation Model for Zero-Shot Humanoid Whole-Body Control](/research-forge-aerospace-site/papers/2612-39159/index.md) — score 0.329
-- [Subgradient Methods for a Class of Simple Bilevel Fractional Programs](/research-forge-aerospace-site/papers/2612-39451/index.md) — score 0.306
-- [False-positive microlensing free-floating planets](/research-forge-aerospace-site/papers/2612-39456/index.md) — score 0.322
-- [GUIBRUSHR - A comprehensive tool to characterize exoplanet atmospheres at different spectroscopic resolutions and with a multi-instrument approach](/research-forge-aerospace-site/papers/2612-40685/index.md) — score 0.339
-- [Radio Pulsar Navigation Systems: System Architecture and Design Considerations](/research-forge-aerospace-site/papers/2612-40859/index.md) — score 0.327
-- [Degree theory and its applications: zeros of continuous maps under a boundary sign condition](/research-forge-aerospace-site/papers/2612-41146/index.md) — score 0.324
-- [WAM Beats VLA on Most Tasks in a Controlled Comparison](/research-forge-aerospace-site/papers/2612-41454/index.md) — score 0.392
+- [Validating Gaia's Cold Jupiters around Hot Stars with Pulsation Timing](/research-forge-aerospace-site/papers/2612-37695/index.md) — score 0.305
+- [LatentBFM: A Latent-Predictive Behavioral Foundation Model for Zero-Shot Humanoid Whole-Body Control](/research-forge-aerospace-site/papers/2612-39159/index.md) — score 0.325
+- [Subgradient Methods for a Class of Simple Bilevel Fractional Programs](/research-forge-aerospace-site/papers/2612-39451/index.md) — score 0.302
+- [False-positive microlensing free-floating planets](/research-forge-aerospace-site/papers/2612-39456/index.md) — score 0.318
+- [GUIBRUSHR - A comprehensive tool to characterize exoplanet atmospheres at different spectroscopic resolutions and with a multi-instrument approach](/research-forge-aerospace-site/papers/2612-40685/index.md) — score 0.335
+- [Radio Pulsar Navigation Systems: System Architecture and Design Considerations](/research-forge-aerospace-site/papers/2612-40859/index.md) — score 0.324
+- [Degree theory and its applications: zeros of continuous maps under a boundary sign condition](/research-forge-aerospace-site/papers/2612-41146/index.md) — score 0.320
+- [WAM Beats VLA on Most Tasks in a Controlled Comparison](/research-forge-aerospace-site/papers/2612-41454/index.md) — score 0.388
