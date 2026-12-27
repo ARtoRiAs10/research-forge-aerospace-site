@@ -4,7 +4,7 @@
 - Authors: Caleb Lammers, Joshua N. Winn
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #43 · Score: 0.3046
+- Rank: #43 · Score: 0.3010
 - Topics: Orbital Mechanics, Guidance, Navigation & Control
 
 ## Abstract

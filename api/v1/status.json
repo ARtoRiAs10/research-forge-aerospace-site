@@ -1,7 +1,7 @@
 {
   "domain": "aerospace",
-  "generated_at": "2026-12-26T13:04:34.553043+00:00",
-  "updated": "2026-12-26",
+  "generated_at": "2026-12-27T13:15:33.020054+00:00",
+  "updated": "2026-12-27",
   "week": "2026-W52",
   "counts": {
     "papers": 308,
@@ -14,8 +14,8 @@
     "domain": "aerospace",
     "cadence": "daily",
     "week": "2026-W52",
-    "run_id": "aerospace-2026-W52-20261226T130045-c69d74",
-    "started_at": "2026-12-26T13:00:45.722042+00:00",
+    "run_id": "aerospace-2026-W52-20261227T131530-54c220",
+    "started_at": "2026-12-27T13:15:30.716811+00:00",
     "finished_at": null,
     "since": null,
     "papers_new": 0,

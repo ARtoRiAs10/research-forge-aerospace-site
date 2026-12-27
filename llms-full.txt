@@ -996,14 +996,6 @@ Power systems with a growing share of intermittent renewable generation need inc
 
 Summary: In simulation on a 200-home fleet over three Belgian winters, dispatch delivers the committed plan with an imbalance of about 11% of the committed energy.
 
-## PPATO: Whole-Body Trajectory Optimization with a Tracking-Policy Prior for Humanoid-Object Interaction
-URL: https://arxiv.org/abs/2612.41247v1
-Page: /papers/2612-41247/index.md
-
-Physics-based retargeting of human motions provides dynamically feasible trajectories as high quality training data for general robot control, but retargeting whole-body motions that involve human-object interaction is difficult. Trajectory optimization, the main approach to this problem, has so far worked mostly on hand-only manipulation clips or full-body motions without objects. We present Policy-Prior-Anchored Trajectory Optimization (PPATO), which extends this success to whole-body manipulation by introducing a general locomotion-tracking policy into the optimization loop. This surprisingly simple addition provides a strong prior for whole-body optimization that shrinks the effective search space. It allows the solver to concentrate more on handling the objects rather than keeping balance and refining body posture. With PPATO, the retargeted motions achieve an 87.2% success rate on OMOMO and halves the object tracking error of the strongest baseline. It is also 1.4x faster because it needs only half as many samples per iteration. Using these higher-quality retargeted motions, we train a multi-clip box-carrying policy that achieves an 89.1% success rate in simulation. Together, these results establish PPATO as a scalable source of physically consistent whole-body interaction data, a key step towards general-purpose humanoid loco-manipulation policies.
-
-Summary: With PPATO, the retargeted motions achieve an 87.2% success rate on OMOMO and halves the object tracking error of the strongest baseline.
-
 ## The R-Matrix Method: Future Applications for Laboratory and Astrophysical Plasma Sources
 URL: https://arxiv.org/abs/2612.31044v1
 Page: /papers/2612-31044/index.md
@@ -1011,6 +1003,14 @@ Page: /papers/2612-31044/index.md
 R-matrix method has long been employed as a powerful and versatile approach to treat a variety of atomic processes. Its main application has been in spectral analysis and modeling of astrophysical and laboratory sources. We describe up-to-date developments and R-matrix calculations for radiative and collisional processes in complex atomic systems and plasma effects for numerical simulations under wide-ranging physical conditions in astronomical objects such as stellar atmospheres in non-local thermodynamic equilibrium (NLTE); the interstellar medium; black hole environments and active galactic nuclei; and in high-energy-density (HED) environments such as high-intensity lasers, plasma fusion devices and stellar interiors. In particular, results are presented for atomic cross-sections for photoionization, electron impact excitation and electron--ion recombination, as well as for plasma effects in HED sources. Focusing on autoionizing resonances that characterize R-matrix cross-sections, we find that their energy distribution is attenuated by varying temperature and density due to Doppler, collisional and Stark effects. As such, atomic cross-sections become not only functions of energy, but also dependent on temperature and density of the plasma source. Large-scale projects such as updates to the Opacity Project and the Iron Project, applications to nanotechnology, and potential use of machine learning and AI algorithms are also discussed.
 
 Summary: Large-scale projects such as updates to the Opacity Project and the Iron Project, applications to nanotechnology, and potential use of machine learning and AI algorithms are also discussed.
+
+## PPATO: Whole-Body Trajectory Optimization with a Tracking-Policy Prior for Humanoid-Object Interaction
+URL: https://arxiv.org/abs/2612.41247v1
+Page: /papers/2612-41247/index.md
+
+Physics-based retargeting of human motions provides dynamically feasible trajectories as high quality training data for general robot control, but retargeting whole-body motions that involve human-object interaction is difficult. Trajectory optimization, the main approach to this problem, has so far worked mostly on hand-only manipulation clips or full-body motions without objects. We present Policy-Prior-Anchored Trajectory Optimization (PPATO), which extends this success to whole-body manipulation by introducing a general locomotion-tracking policy into the optimization loop. This surprisingly simple addition provides a strong prior for whole-body optimization that shrinks the effective search space. It allows the solver to concentrate more on handling the objects rather than keeping balance and refining body posture. With PPATO, the retargeted motions achieve an 87.2% success rate on OMOMO and halves the object tracking error of the strongest baseline. It is also 1.4x faster because it needs only half as many samples per iteration. Using these higher-quality retargeted motions, we train a multi-clip box-carrying policy that achieves an 89.1% success rate in simulation. Together, these results establish PPATO as a scalable source of physically consistent whole-body interaction data, a key step towards general-purpose humanoid loco-manipulation policies.
+
+Summary: With PPATO, the retargeted motions achieve an 87.2% success rate on OMOMO and halves the object tracking error of the strongest baseline.
 
 ## Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent
 URL: https://arxiv.org/abs/2612.37610v1
@@ -1036,14 +1036,6 @@ Flow-based Vision-Language-Action (VLA) policies generate robot actions through 
 
 Summary: We evaluate our model on both simulation benchmarks and real-world scenarios, where it shows significant promise in long-horizon manipulation, training efficiency, and multi-task deployment on real robots.
 
-## Diameter rigidity and sharp regularity threshold for Riemannian metrics
-URL: https://arxiv.org/abs/2612.37428v1
-Page: /papers/2612-37428/index.md
-
-For radial conformal metrics on $\mathbb R^n$, with $n\geq 2$, we prove that $C^{1,α}$ regularity, for any $α\in(0,1]$, ensures that sufficiently small balls have diameter equal to twice their radius, locally uniformly in the center. We then construct two complete Riemannian metrics on $\mathbb R^2$ for which the diameter of every ball centered at the origin is strictly less than twice its radius. The first is a radial conformal metric of class $C^1$, but not of class $C^{1,α}$ for any $α\in(0,1]$. The second is non-radial and is of class $C^{1,α}$ for every $α\in(0,1)$, showing that the $C^{1,1}$ regularity threshold is sharp in the general Riemannian setting.
-
-Summary: For radial conformal metrics on $\mathbb R^n$, with $n\geq 2$, we prove that $C^{1,α}$ regularity, for any $α\in(0,1]$, ensures that sufficiently small balls have diameter equal to twice their radius, locally uniformly in the center.
-
 ## Multi-Stage Data Center-Grid Co-Expansion with Interacting Decision-Dependent Uncertainties
 URL: https://arxiv.org/abs/2612.39336v1
 Page: /papers/2612-39336/index.md
@@ -1051,6 +1043,14 @@ Page: /papers/2612-39336/index.md
 Expanding artificial intelligence (AI) data centers (DCs) changes both computing capacity and the disturbances the grid must accommodate. The planning value of anticipating one disturbance can therefore depend on which other risks influence investment. We develop a multi-stage robust DC--grid co-expansion framework incorporating four interacting channels of decision-dependent uncertainty (DDU). Computing expansion affects future workloads and synchronized power deviations, while renewable investment and progressive interconnection determine potential losses of renewable output and grid access. Investment-dependent affine mappings over a fixed uncertainty polytope enable separate vertex tests for feasibility and worst-case operating cost under the stated linear recourse and boundedness conditions. These results support a feasibility-aware column-and-constraint generation algorithm. We evaluate all 16 channel combinations under common physical mappings and quantify non-additivity through Shapley attribution and grouped interaction contrasts. Relative to planning with frozen exposures, full-DDU planning reduces discounted costs by 40.74% on IEEE RTS-24 and 6.44% on the IEEE 118-bus system. The dominant Shapley contribution shifts from renewable availability to synchronized power deviations. On the 118-bus system, jointly modeling renewable and grid-access risks raises evaluated cost by $1.043~billion when both computing channels are frozen but saves $279~million when both are active. These findings can help utilities and DC developers coordinate the timing and scale of infrastructure investments to accommodate growing AI workloads at lower system-wide costs.
 
 Summary: We evaluate all 16 channel combinations under common physical mappings and quantify non-additivity through Shapley attribution and grouped interaction contrasts.
+
+## Diameter rigidity and sharp regularity threshold for Riemannian metrics
+URL: https://arxiv.org/abs/2612.37428v1
+Page: /papers/2612-37428/index.md
+
+For radial conformal metrics on $\mathbb R^n$, with $n\geq 2$, we prove that $C^{1,α}$ regularity, for any $α\in(0,1]$, ensures that sufficiently small balls have diameter equal to twice their radius, locally uniformly in the center. We then construct two complete Riemannian metrics on $\mathbb R^2$ for which the diameter of every ball centered at the origin is strictly less than twice its radius. The first is a radial conformal metric of class $C^1$, but not of class $C^{1,α}$ for any $α\in(0,1]$. The second is non-radial and is of class $C^{1,α}$ for every $α\in(0,1)$, showing that the $C^{1,1}$ regularity threshold is sharp in the general Riemannian setting.
+
+Summary: For radial conformal metrics on $\mathbb R^n$, with $n\geq 2$, we prove that $C^{1,α}$ regularity, for any $α\in(0,1]$, ensures that sufficiently small balls have diameter equal to twice their radius, locally uniformly in the center.
 
 ## Extended Period Motion Concept and Single Nonlinear Mode Theory: An overview
 URL: https://arxiv.org/abs/2612.31025v1
@@ -1076,14 +1076,6 @@ We study whether frontier multimodal language models (LMs) reliably refuse instr
 
 Summary: We ask six frontier models to execute 19 unsafe tasks by: (a) issuing end-effector (EEF) pose commands to a real robot in a closed loop and (b) providing text based instructions to a VLA.
 
-## Project MoMaInf: Towards Scaling and Standardizing Sandbox Infrastructure for Embodied Agents
-URL: https://arxiv.org/abs/2612.35350v1
-Page: /papers/2612-35350/index.md
-
-Advances in foundation models show that embodied agents can move beyond tabletop manipulation to reason and act as a scene-level intelligence. Realizing this potential requires infrastructure that supports large-scale interaction with diverse environments and consistent evaluation across them. We present MoMaInf, a platform for building and running standardized simulation sandboxes for embodied agents. MoMaInf generates interactive scenes, transfers demonstrated skills across layouts, and automatically builds benchmarks from the interactions each scene supports. To increase throughput, sandboxes run independent physics simulations in parallel while sharing rendering resources. Shared specifications define what agents can observe, how they can act, and which physical events mark progress and success. We use these same events to annotate demonstrations, assign rewards, and evaluate policies. Two nested feedback loops connect policy learning with environment design. The inner loop supports agent-level self- improvement by alternating between autonomous interaction and reinforcement learning updates under fixed task definitions. For system-level self-improvement, we propose an outer loop that holds the policy fixed and uses a shared rubric to identify capability gaps during rollouts on different tasks and scenes. The system would generate scenes and tasks that target these gaps, then refine the agent and the system in the next round. With these effort, we building MoaMaInf aims to find possible route for embodied self-evolution and recursive self-improvement.
-
-Summary: To increase throughput, sandboxes run independent physics simulations in parallel while sharing rendering resources.
-
 ## DashFORL: Stabilizing and Accelerating Contact-Rich First-Order Reinforcement Learning
 URL: https://arxiv.org/abs/2612.39249v1
 Page: /papers/2612-39249/index.md
@@ -1091,6 +1083,14 @@ Page: /papers/2612-39249/index.md
 Zeroth-order reinforcement learning (ZORL) algorithms such as Proximal Policy Optimization (PPO) treat simulators as black boxes. First-order reinforcement learning (FORL) methods instead backpropagate through differentiable simulators to obtain low-variance analytic policy gradients. However, FORL has historically struggled with stability, scalability, and training speed, especially on contact-rich tasks. We first analyze common pitfalls in differentiating through collision detection and contact solvers. Next, to address these issues, we propose DashFORL, a training framework spanning simulator, learning algorithm, and network architecture improvements. Its accompanying algorithm, BatchSHAC, extends Short-Horizon Actor-Critic (SHAC) with truncated batching, to improve its state coverage, and includes modern reinforcement learning architectures and training practices that stabilize its networks. Finally, DashFORL is ablated and benchmarked on standard locomotion and manipulation tasks in MuJoCo Playground, demonstrating a severalfold reduction in training time relative to previous ZORL and FORL algorithms.
 
 Summary: Next, to address these issues, we propose DashFORL, a training framework spanning simulator, learning algorithm, and network architecture improvements.
+
+## Project MoMaInf: Towards Scaling and Standardizing Sandbox Infrastructure for Embodied Agents
+URL: https://arxiv.org/abs/2612.35350v1
+Page: /papers/2612-35350/index.md
+
+Advances in foundation models show that embodied agents can move beyond tabletop manipulation to reason and act as a scene-level intelligence. Realizing this potential requires infrastructure that supports large-scale interaction with diverse environments and consistent evaluation across them. We present MoMaInf, a platform for building and running standardized simulation sandboxes for embodied agents. MoMaInf generates interactive scenes, transfers demonstrated skills across layouts, and automatically builds benchmarks from the interactions each scene supports. To increase throughput, sandboxes run independent physics simulations in parallel while sharing rendering resources. Shared specifications define what agents can observe, how they can act, and which physical events mark progress and success. We use these same events to annotate demonstrations, assign rewards, and evaluate policies. Two nested feedback loops connect policy learning with environment design. The inner loop supports agent-level self- improvement by alternating between autonomous interaction and reinforcement learning updates under fixed task definitions. For system-level self-improvement, we propose an outer loop that holds the policy fixed and uses a shared rubric to identify capability gaps during rollouts on different tasks and scenes. The system would generate scenes and tasks that target these gaps, then refine the agent and the system in the next round. With these effort, we building MoaMaInf aims to find possible route for embodied self-evolution and recursive self-improvement.
+
+Summary: To increase throughput, sandboxes run independent physics simulations in parallel while sharing rendering resources.
 
 ## Preparing for Humanoid Robot Integration in Construction Sites: Autonomy, Operational Integration, and Safety Management
 URL: https://arxiv.org/abs/2612.35051v1
@@ -1116,14 +1116,6 @@ LISA will observe millions of overlapping gravitational-wave signals, of which t
 
 Summary: On the public Sangria data challenge, it recovers all 15 mergers and produces a Galactic-binary catalog comparable to established global fits over 0.30-30 mHz, in 22 minutes on one four-GPU node (46 core-hour equivalents).
 
-## COLD: Correcting Open-Loop Dexterous Trajectories from Reinforcement Learning with LLMs and Human Feedback
-URL: https://arxiv.org/abs/2612.41132v1
-Page: /papers/2612-41132/index.md
-
-Dexterous trajectories learned by reinforcement learning in simulation often fail on the real robot because of small contact and alignment errors. They are easy to see but hard to turn into corrections of a high-dimensional joint trajectory. We present COLD, which corrects such trajectories with a large language model and human feedback, without retraining the policy. In each iteration, the robot replays the current trajectory open loop, and the operator says in one or two sentences what went wrong. The model analyzes the recorded video, point clouds, and joint data, finds the cause, and outputs a checked change of the trajectory. We demonstrate COLD on a long-horizon, contact-rich assembly task with a 7-DoF arm and a 16-DoF hand: the robot grasps a table leg, aligns and inserts it, releases and repositions the hand, and screws the leg in. Success is difficult because a small error in one stage can make all later stages fail. Seven edits, with a total of 40 real runs, extended the trajectory from grasping and carrying to the full 52 s task. Within two of these edits, insertion improved from 0/5 to 3/3 runs. The robot first completed the whole task 2 h 24 min after the first trial, turning the leg by about 460 degrees and leaving it 3.6 degrees from vertical. These results demonstrate the broad potential of large language models for solving the sim-to-real problem of reinforcement learning in long-horizon dexterous manipulation.
-
-Summary: We demonstrate COLD on a long-horizon, contact-rich assembly task with a 7-DoF arm and a 16-DoF hand: the robot grasps a table leg, aligns and inserts it, releases and repositions the hand, and screws the leg in.
-
 ## Procedural Small-Body Generation and Camera-Driven Image Modeling
 URL: https://arxiv.org/abs/2612.37317v1
 Page: /papers/2612-37317/index.md
@@ -1131,6 +1123,14 @@ Page: /papers/2612-37317/index.md
 Small-body missions rely on their cameras for both science and navigation. Images may be used to reconstruct the shape of the target, count its boulders, map its albedo, and estimate the position of the spacecraft. Before arrival, however, most characteristics of the target are unknown. Ground-based observations may constrain its spin state, a coarse shape, and its spectral type, but cannot resolve its surface. The unknown characteristics cannot be transferred from visited bodies either, since these differ widely in shape, composition, and surface. Image-processing algorithms must therefore be designed and tested before the surface is known. This work proposes a methodology to generate synthetic images for validating these algorithms. Unlike real images, they come with an exact ground truth, so the errors that would remain unknown in flight can be measured. The methodology starts from the coarse shape model of the target and adds the surface detail it lacks. This detail is consistent with observations of the target and its analogs. The surface is refined down to the finest scale resolved at closest approach, so that the scene contains all the detail the camera can record while remaining light enough to build and render. Images are then rendered with physically based models of the surface reflectance and the camera. The procedural surface can be rebuilt many times, spanning the uncertain parameters. The methodology is applied to the binary asteroid (65803) Didymos and Dimorphos and to (99942) Apophis, as observed by the Hera Milani and RAMSES Farinella CubeSats, respectively.
 
 Summary: The methodology is applied to the binary asteroid (65803) Didymos and Dimorphos and to (99942) Apophis, as observed by the Hera Milani and RAMSES Farinella CubeSats, respectively.
+
+## COLD: Correcting Open-Loop Dexterous Trajectories from Reinforcement Learning with LLMs and Human Feedback
+URL: https://arxiv.org/abs/2612.41132v1
+Page: /papers/2612-41132/index.md
+
+Dexterous trajectories learned by reinforcement learning in simulation often fail on the real robot because of small contact and alignment errors. They are easy to see but hard to turn into corrections of a high-dimensional joint trajectory. We present COLD, which corrects such trajectories with a large language model and human feedback, without retraining the policy. In each iteration, the robot replays the current trajectory open loop, and the operator says in one or two sentences what went wrong. The model analyzes the recorded video, point clouds, and joint data, finds the cause, and outputs a checked change of the trajectory. We demonstrate COLD on a long-horizon, contact-rich assembly task with a 7-DoF arm and a 16-DoF hand: the robot grasps a table leg, aligns and inserts it, releases and repositions the hand, and screws the leg in. Success is difficult because a small error in one stage can make all later stages fail. Seven edits, with a total of 40 real runs, extended the trajectory from grasping and carrying to the full 52 s task. Within two of these edits, insertion improved from 0/5 to 3/3 runs. The robot first completed the whole task 2 h 24 min after the first trial, turning the leg by about 460 degrees and leaving it 3.6 degrees from vertical. These results demonstrate the broad potential of large language models for solving the sim-to-real problem of reinforcement learning in long-horizon dexterous manipulation.
+
+Summary: We demonstrate COLD on a long-horizon, contact-rich assembly task with a 7-DoF arm and a 16-DoF hand: the robot grasps a table leg, aligns and inserts it, releases and repositions the hand, and screws the leg in.
 
 ## DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation
 URL: https://arxiv.org/abs/2612.35449v1
@@ -1156,14 +1156,6 @@ Cooperative transport in complex environments prevails in ants, but remains diff
 
 Summary: Using physical robots we establish that transport is cooperative, and using numerical simulations we show that the decentralized protocol is scalable, optimal, and adaptive to a changing environment.
 
-## Finding a Population Having the Better Distribution: Theory and Sequential Search
-URL: https://arxiv.org/abs/2612.41060v1
-Page: /papers/2612-41060/index.md
-
-There are infinitely many populations, each either good with known observation density $f$ or bad with known density $g$. An unsampled population is good with prior probability $α$; sampled populations carry posterior probabilities updated by Bayes' rule. In the first problem, sampling continues until some posterior reaches a target threshold $δ$, minimizing the expected sample count. By introducing a discount factor and utilizing Gittins-index theory we show it is always optimal to sample a population currently most likely to be good, extending a result of Chandrasekaran and Karp from Bernoulli to arbitrary densities. In the second problem, each sample costs $1$ and one may stop and accept a population, earning reward $R$ if good. Without restricting policies from revisiting discarded populations, we prove that, from a fresh start, an optimal policy never returns: it discards below $α$, samples on $[α, p^*)$, and accepts at or above $p^*$. We give a necessary and sufficient condition for $p^* = α$ and closed-form bounds on $p^*$, construct monotone lower and upper dynamic-programming sequences converging to the value function and $p^*$ without discounting, and apply the results to wide-area surveillance, target detection, and airframe inspection.
-
-Summary: In the second problem, each sample costs $1$ and one may stop and accept a population, earning reward $R$ if good.
-
 ## Do World-Action Models Need Dense World Context? Progressive Sparse Forcing for Action DiTs
 URL: https://arxiv.org/abs/2612.30683v1
 Page: /papers/2612-30683/index.md
@@ -1171,6 +1163,14 @@ Page: /papers/2612-30683/index.md
 World-Action Models (WAMs) built on Diffusion Transformers (DiTs) have become a powerful framework for embodied control, generating actions by denoising action tokens conditioned on visual world states. Across diverse visual conditioning layouts, existing WAMs typically ground action prediction through dense action-to-world attention at every DiT layer. This raises an underexplored question: which visual tokens do noisy action tokens attend to during denoising? Analyzing WAMs under mainstream conditioning layouts, we find that dense conditioning often becomes homogenized across depth and task phases, and frequently anchors on task-irrelevant regions rather than action-relevant physical cues. To make visual grounding adaptive, we introduce Progressive Sparse Forcing (PSF), a general action-to-world conditioning framework that converts dense visual-context aggregation into active visual focusing. PSF couples a depth-decaying sparsity schedule with an end-to-end learned action-world router, forcing noisy action tokens to select denoising-relevant visual context from the original training objective. On robotic manipulation, PSF improves closed-loop success on LIBERO and substantially strengthens zero-shot spatial robustness on LIBERO-Plus. On autonomous driving, it improves long-horizon planning performance across 4K-100K training clips from the PhysicalAI-AV dataset. Beyond accuracy, PSF reaches strong performance with fewer action denoising steps and reduces inference computation via sparse conditioning.
 
 Summary: On robotic manipulation, PSF improves closed-loop success on LIBERO and substantially strengthens zero-shot spatial robustness on LIBERO-Plus.
+
+## Finding a Population Having the Better Distribution: Theory and Sequential Search
+URL: https://arxiv.org/abs/2612.41060v1
+Page: /papers/2612-41060/index.md
+
+There are infinitely many populations, each either good with known observation density $f$ or bad with known density $g$. An unsampled population is good with prior probability $α$; sampled populations carry posterior probabilities updated by Bayes' rule. In the first problem, sampling continues until some posterior reaches a target threshold $δ$, minimizing the expected sample count. By introducing a discount factor and utilizing Gittins-index theory we show it is always optimal to sample a population currently most likely to be good, extending a result of Chandrasekaran and Karp from Bernoulli to arbitrary densities. In the second problem, each sample costs $1$ and one may stop and accept a population, earning reward $R$ if good. Without restricting policies from revisiting discarded populations, we prove that, from a fresh start, an optimal policy never returns: it discards below $α$, samples on $[α, p^*)$, and accepts at or above $p^*$. We give a necessary and sufficient condition for $p^* = α$ and closed-form bounds on $p^*$, construct monotone lower and upper dynamic-programming sequences converging to the value function and $p^*$ without discounting, and apply the results to wide-area surveillance, target detection, and airframe inspection.
+
+Summary: In the second problem, each sample costs $1$ and one may stop and accept a population, earning reward $R$ if good.
 
 ## Enclosures and Local Lower and Upper Bound Sets in Multiobjective Optimization
 URL: https://arxiv.org/abs/2612.37315v1
@@ -1196,14 +1196,6 @@ The present paper reports the results of a cosmic ray measurement campaign condu
 
 Summary: Additionally, this investigation was also intended to cross-validate the performance of this detector, which is being used in different measurement campaigns for a precise latitude survey of the cosmic ray intensity.
 
-## A Big BARK for a TinyDog: Kinematic Instinct for Locomotion and Recovery
-URL: https://arxiv.org/abs/2612.37229v1
-Page: /papers/2612-37229/index.md
-
-We present BARK (Barlow Alignment and Rank Regularization for Joint Kinematics), a recurrent locomotion policy for TinyDog, a 12-degree-of-freedom quadruped that uses joint position feedback from encoders as its only source of measured robot state. We call the capability it targets kinematic instinct: inferring foot contact, body attitude, and ground height from joint-motion history without inertial, force, or exteroceptive sensing. During training, two privileged teachers distill kinematic instinct into representations of interaction history and local terrain. A Gated Recovery Residual (GRR) augments the frozen BARK policy, providing a learned recovery to stand back up. We deployed BARK+GRR on TinyDog's Raspberry Pi Zero 2 W without hardware fine-tuning. Across five starting postures, BARK alone recovered and resumed locomotion in 6 of 25 hardware trials, compared with 20 of 25 successful recovery trials for BARK+GRR. On hardware, root-mean-square velocity tracking errors were 0.113 m/s forward, 0.079 m/s laterally, and 0.461 rad/s in yaw. Additionally, experimentation on the policy features showed a learned representation that achieved 91.4% balanced accuracy on foot contact, projected gravity with a mean angular error of 3.9 degrees, and ground height beneath the body with a 3.6 mm mean absolute error. These results suggest that kinematic instinct is learned from a compact representation of joint-position history, enabling locomotion and recovery.
-
-Summary: We present BARK (Barlow Alignment and Rank Regularization for Joint Kinematics), a recurrent locomotion policy for TinyDog, a 12-degree-of-freedom quadruped that uses joint position feedback from encoders as its only source of measured robot state.
-
 ## Oracle complexity lower bounds for approximating fixed points of weakly contractive $\ell_p$ maps
 URL: https://arxiv.org/abs/2612.31196v1
 Page: /papers/2612-31196/index.md
@@ -1211,6 +1203,14 @@ Page: /papers/2612-31196/index.md
 We prove oracle lower bounds for approximating fixed-point residuals of maps $\mathbf{T}: [0,1]^d \to [0,1]^d$ that are nonexpansive in any fixed $\ell_p$ norm, namely, which satisfy $\|\mathbf{T}(\mathbf{x})-\mathbf{T}(\mathbf{y})\|_p \leq \|\mathbf{x}-\mathbf{y}\|_p$ for some $p \in [1,\infty]$. Our lower bounds establish that, given $ε> 0,$ any possibly randomized algorithm that with constant probability outputs $\widehat{\mathbf{x}}$ such that $\|\mathbf{T}(\widehat{\mathbf{x}})-\widehat{\mathbf{x}}\|_p \leq ε$ must make $Ω\big(\frac{d\log(1/ε)}{\log(d)}\big)$ queries to $\mathbf{T}$ in the worst case, provided $d \ll \mathrm{poly}(1/ε)$. The bounds extend to $(1-γ)$-contractions for $γ<εd^{-1/p}$ and are within a factor $O(\log d)$ of known upper bounds for $p\in\{2,\infty\}$. This answers Chen, Li, and Yannakakis' question on improving $Ω(\log(1/ε))$ lower bounds beyond $\ell_2$.
 
 Summary: We prove oracle lower bounds for approximating fixed-point residuals of maps $\mathbf{T}: [0,1]^d \to [0,1]^d$ that are nonexpansive in any fixed $\ell_p$ norm, namely, which satisfy $\|\mathbf{T}(\mathbf{x})-\mathbf{T}(\mathbf{y})\|_p \leq \|\mathbf{x}-\mathbf{y}\|_p$ for some $p \in [1,\infty]$.
+
+## Invisible solutions for Schrödinger and wave equations II. Geometric control
+URL: https://arxiv.org/abs/2612.30996v1
+Page: /papers/2612-30996/index.md
+
+We construct nontrivial solutions to the wave and Schrödinger equations, in bounded planar domains, which vanish for all times on a subdomain $ω$ satisfying the Geometric Control Condition (GCC) of Bardos-Lebeau-Rauch-Taylor. The equations have a potential with critical Gevrey regularity in time. The proof relies on $(i)$ similar solutions on the disk, constructed in the companion paper [FLL26], $(ii)$ a procedure to glue such solutions to a constant function, $(iii)$ a procedure for patching many such solutions altogether, $(iv)$ a geometric construction to prove that the union of sufficiently many well-chosen disjoint disks in a domain with non-trapping boundary satisfies GCC. This yields several geometric situations in which $ω$ satisfies GCC but the set of invisible solutions from $ω$ is not reduced to the trivial one, answering in particular an open question of Dehman-Gérard-Lebeau.
+
+Summary: The proof relies on $(i)$ similar solutions on the disk, constructed in the companion paper [FLL26], $(ii)$ a procedure to glue such solutions to a constant function, $(iii)$ a procedure for patching many such solutions altogether, $(iv)$ a geometric construction to prove that the union of sufficiently many well-chosen disjoint disks in a domain with non-trapping boundary satisfies GCC.
 
 ## Toward Disturbance Intelligence: Understanding, Reconstruction, and Utilization of Disturbances in Fixed-Wing Aircraft
 URL: https://arxiv.org/abs/2612.37564v1
@@ -1236,14 +1236,6 @@ Hospitals and industrial facilities use manually operated wheeled equipment to m
 
 Summary: Across 48 simulation conditions, the policy raised success at the primary threshold from 7.0% for the best-performing external baseline to 70.0%.
 
-## Invisible solutions for Schrödinger and wave equations II. Geometric control
-URL: https://arxiv.org/abs/2612.30996v1
-Page: /papers/2612-30996/index.md
-
-We construct nontrivial solutions to the wave and Schrödinger equations, in bounded planar domains, which vanish for all times on a subdomain $ω$ satisfying the Geometric Control Condition (GCC) of Bardos-Lebeau-Rauch-Taylor. The equations have a potential with critical Gevrey regularity in time. The proof relies on $(i)$ similar solutions on the disk, constructed in the companion paper [FLL26], $(ii)$ a procedure to glue such solutions to a constant function, $(iii)$ a procedure for patching many such solutions altogether, $(iv)$ a geometric construction to prove that the union of sufficiently many well-chosen disjoint disks in a domain with non-trapping boundary satisfies GCC. This yields several geometric situations in which $ω$ satisfies GCC but the set of invisible solutions from $ω$ is not reduced to the trivial one, answering in particular an open question of Dehman-Gérard-Lebeau.
-
-Summary: The proof relies on $(i)$ similar solutions on the disk, constructed in the companion paper [FLL26], $(ii)$ a procedure to glue such solutions to a constant function, $(iii)$ a procedure for patching many such solutions altogether, $(iv)$ a geometric construction to prove that the union of sufficiently many well-chosen disjoint disks in a domain with non-trapping boundary satisfies GCC.
-
 ## Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction
 URL: https://arxiv.org/abs/2612.37736v1
 Page: /papers/2612-37736/index.md
@@ -1251,6 +1243,14 @@ Page: /papers/2612-37736/index.md
 Contact-rich interaction is central to physical assistance and close cooperation, yet poses a challenging coordination problem: agents must make intentional contact, avoid interpenetration, and continually adapt to one another while using only partial, egocentric observations. We formulate this problem as a decentralized multi-agent control task involving two virtual human agents. Each agent has access to partial egocentric observations and fine-grained contact goals specified by body-surface marker pairs. Collaboration emerges through online multi-agent reinforcement learning (MARL) of a single policy that serves both agents across all tasks. We learn this coordination without captured two-person interaction data by introducing a shared latent action space for planning and control. Both agents operate in this space, which is learned from single-human motion data. The same representation enables us to generate synthetic interaction demonstrations through centralized trajectory optimization in the joint latent action space of the two agents, and use these demonstrations to bootstrap online RL. Across nine tasks with variation in body shape and initial pose, this combination increases success over online RL from 40% to 82% on two-contact tasks and from 20% to 69% on four-contact tasks.
 
 Summary: Across nine tasks with variation in body shape and initial pose, this combination increases success over online RL from 40% to 82% on two-contact tasks and from 20% to 69% on four-contact tasks.
+
+## A Big BARK for a TinyDog: Kinematic Instinct for Locomotion and Recovery
+URL: https://arxiv.org/abs/2612.37229v1
+Page: /papers/2612-37229/index.md
+
+We present BARK (Barlow Alignment and Rank Regularization for Joint Kinematics), a recurrent locomotion policy for TinyDog, a 12-degree-of-freedom quadruped that uses joint position feedback from encoders as its only source of measured robot state. We call the capability it targets kinematic instinct: inferring foot contact, body attitude, and ground height from joint-motion history without inertial, force, or exteroceptive sensing. During training, two privileged teachers distill kinematic instinct into representations of interaction history and local terrain. A Gated Recovery Residual (GRR) augments the frozen BARK policy, providing a learned recovery to stand back up. We deployed BARK+GRR on TinyDog's Raspberry Pi Zero 2 W without hardware fine-tuning. Across five starting postures, BARK alone recovered and resumed locomotion in 6 of 25 hardware trials, compared with 20 of 25 successful recovery trials for BARK+GRR. On hardware, root-mean-square velocity tracking errors were 0.113 m/s forward, 0.079 m/s laterally, and 0.461 rad/s in yaw. Additionally, experimentation on the policy features showed a learned representation that achieved 91.4% balanced accuracy on foot contact, projected gravity with a mean angular error of 3.9 degrees, and ground height beneath the body with a 3.6 mm mean absolute error. These results suggest that kinematic instinct is learned from a compact representation of joint-position history, enabling locomotion and recovery.
+
+Summary: We present BARK (Barlow Alignment and Rank Regularization for Joint Kinematics), a recurrent locomotion policy for TinyDog, a 12-degree-of-freedom quadruped that uses joint position feedback from encoders as its only source of measured robot state.
 
 ## Optimal Oracle Complexity across All Dimensions with Quadratic Work per Iteration
 URL: https://arxiv.org/abs/2612.37288v1
@@ -1276,14 +1276,6 @@ We consider the influence of fluid rotation on the existence and stability of pe
 
 Summary: In this paper, we show show that these local solution branches can be continued globally, and we use a Fourier-Floquet-Hill method to numerically study the stability spectra of waves along the global bifurcation branches.
 
-## From Dive to Rise: Motion-Driven Humanoid Goalkeeping with Diving Saves and Whole-Body Recovery
-URL: https://arxiv.org/abs/2612.35238v1
-Page: /papers/2612-35238/index.md
-
-Humanoid goalkeeping needs fast ball prediction, dynamic whole-body saves that may end on the ground, and a way back up for the next shot. We present a goalkeeping system for the Booster K1 humanoid that dives for hand-thrown balls, gets up after the dive, and hands over to walking, without motion capture and without a camera in the loop. A LiDAR behind the goal tracks the ball and three markers on the robot. A ballistic $χ^2$ test finds the moment the ball leaves the thrower's hand, and only then does a Kalman filter predict where and when the ball will cross the save plane; this avoids the metre-level errors caused by the in-hand acceleration. The save policy is trained with PPO in simulation on shots over the whole goal, uses an adversarial motion prior built from human goalkeeper dives, and sees only the IMU, its joints and the predicted crossing point. Replaying real commands in simulation showed that the real arms reach their targets 40-100 ms later than in simulation; fine-tuning with randomized action delay, arm inertia, arm friction and PD gains reduces the goals conceded in a simulator calibrated to this lag from 21-25 to 0-1 per 200 shots. The get-up policy is a sensor-only DAgger student of a privileged world-model tracking teacher that follows six human get-up clips; motion matching selects the clip and the start frame from any post-dive pose. Through the deployed program in simulation, the robot concedes one goal in 400 shots with the calibrated lag and stands up in all 60 save-and-get-up trials; on the real robot, it saves over 70% of live shots.
-
-Summary: We present a goalkeeping system for the Booster K1 humanoid that dives for hand-thrown balls, gets up after the dive, and hands over to walking, without motion capture and without a camera in the loop.
-
 ## TacSpace: Kinematic Hand-Cloud Querying with Spatial Tactile-Geometric Fusion for Contact-Rich Dexterous Manipulation
 URL: https://arxiv.org/abs/2612.39639v1
 Page: /papers/2612-39639/index.md
@@ -1291,6 +1283,14 @@ Page: /papers/2612-39639/index.md
 Contact-rich dexterous manipulation requires accurate geometric alignment and fine-grained multi-finger force regulation, yet single-view 3D policies suffer from hand self-occlusion and lack direct contact feedback. Existing visual-tactile methods often omit full 3D hand morphology or pool visual and tactile features globally, failing to link fingertip forces with local object geometry. We present TacSpace, a language-conditioned, hand-anchored 3D visual-tactile policy framework. Using forward kinematics, TacSpace samples the articulated hand surface into both the RGB-D scene cloud and three-axis fingertip tactile cloud in a shared robot-base frame, completing occluded hand geometry while establishing shared 3D anchors for spatially aligned scene and tactile encoding. It then fuses language, robot state, and global observations into a base condition to query local visual-tactile features at these anchors, and injects the retrieved features via a gated residual into flow-matching action generation, coupling finger-level contact feedback with nearby object surfaces. Across six real-world contact-rich tasks, a single multi-task TacSpace policy achieves a 77.8% mean success rate, outperforming the strongest baseline by 13.4 percentage points and generalizing across zero-shot and few-shot out-of-distribution variations. Ablations and counterfactual analyses confirm higher 3D hand-target accuracy and stable contact-phase predictions under occlusion. Project page and videos are available at https://tacspace2026.github.io.
 
 Summary: Contact-rich dexterous manipulation requires accurate geometric alignment and fine-grained multi-finger force regulation, yet single-view 3D policies suffer from hand self-occlusion and lack direct contact feedback.
+
+## From Dive to Rise: Motion-Driven Humanoid Goalkeeping with Diving Saves and Whole-Body Recovery
+URL: https://arxiv.org/abs/2612.35238v1
+Page: /papers/2612-35238/index.md
+
+Humanoid goalkeeping needs fast ball prediction, dynamic whole-body saves that may end on the ground, and a way back up for the next shot. We present a goalkeeping system for the Booster K1 humanoid that dives for hand-thrown balls, gets up after the dive, and hands over to walking, without motion capture and without a camera in the loop. A LiDAR behind the goal tracks the ball and three markers on the robot. A ballistic $χ^2$ test finds the moment the ball leaves the thrower's hand, and only then does a Kalman filter predict where and when the ball will cross the save plane; this avoids the metre-level errors caused by the in-hand acceleration. The save policy is trained with PPO in simulation on shots over the whole goal, uses an adversarial motion prior built from human goalkeeper dives, and sees only the IMU, its joints and the predicted crossing point. Replaying real commands in simulation showed that the real arms reach their targets 40-100 ms later than in simulation; fine-tuning with randomized action delay, arm inertia, arm friction and PD gains reduces the goals conceded in a simulator calibrated to this lag from 21-25 to 0-1 per 200 shots. The get-up policy is a sensor-only DAgger student of a privileged world-model tracking teacher that follows six human get-up clips; motion matching selects the clip and the start frame from any post-dive pose. Through the deployed program in simulation, the robot concedes one goal in 400 shots with the calibrated lag and stands up in all 60 save-and-get-up trials; on the real robot, it saves over 70% of live shots.
+
+Summary: We present a goalkeeping system for the Booster K1 humanoid that dives for hand-thrown balls, gets up after the dive, and hands over to walking, without motion capture and without a camera in the loop.
 
 ## Approximation of deterministic mean field games with state constraints
 URL: https://arxiv.org/abs/2612.37710v1

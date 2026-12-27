@@ -4,7 +4,7 @@
     {
       "week": "2026-W52",
       "title": "Weekly Letter — 2026-W52",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "paper_ids": [
         "2612.41437",
         "2612.39153",
@@ -61,8 +61,8 @@
         "2612.35350",
         "2612.41132",
         "2612.41060",
-        "2612.37229",
         "2612.30996",
+        "2612.37229",
         "2612.35238",
         "2612.40768",
         "2612.40767"
@@ -72,7 +72,7 @@
           "paper_id": "2612.41437",
           "rank": 1,
           "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
-          "score": 0.430979,
+          "score": 0.427274,
           "topics": [
             "uav-autonomy",
             "aerodynamics-cfd",
@@ -85,7 +85,7 @@
           "paper_id": "2612.39153",
           "rank": 2,
           "title": "Exploiting Continuous and Morphological Symmetries for Learning Quadrotor Dynamics",
-          "score": 0.418153,
+          "score": 0.414505,
           "topics": [
             "uav-autonomy",
             "guidance-navigation-control",
@@ -97,7 +97,7 @@
           "paper_id": "2612.39707",
           "rank": 3,
           "title": "Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance",
-          "score": 0.412666,
+          "score": 0.409017,
           "topics": [
             "guidance-navigation-control",
             "uav-autonomy",

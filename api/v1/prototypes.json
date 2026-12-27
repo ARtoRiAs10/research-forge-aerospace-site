@@ -2101,6 +2101,111 @@
       ]
     },
     {
+      "slug": "2612-31044",
+      "paper_id": "2612.31044",
+      "title": "The R-Matrix Method: Future Applications for Laboratory and Astrophysical Plasma Sources",
+      "template": "airfoil_surrogate",
+      "status": "not_attempted",
+      "difficulty": 4,
+      "potential": 4,
+      "readme": "",
+      "report_md": "",
+      "report_json": null,
+      "validation": {
+        "paper_id": "2612.31044",
+        "prototype_path": "/home/runner/work/research-forge-aerospace-site/research-forge-aerospace-site/source/prototypes/2612-31044",
+        "status": "not_attempted",
+        "checks": [
+          {
+            "name": "test_zero_alpha_gives_zero_lift",
+            "passed": true,
+            "detail": "At zero angle of attack the thin-airfoil lift and surrogate are zero"
+          },
+          {
+            "name": "test_small_alpha_slope_is_two_pi",
+            "passed": true,
+            "detail": "Thin-airfoil lift slope approaches 2*pi per radian as alpha -> 0"
+          },
+          {
+            "name": "test_surrogate_fits_training_data",
+            "passed": true,
+            "detail": "Cubic surrogate reproduces thin-airfoil lift within 1% on the training range"
+          },
+          {
+            "name": "test_drag_positive_and_symmetric",
+            "passed": true,
+            "detail": "Zero-lift drag is positive and drag is symmetric in alpha"
+          },
+          {
+            "name": "determinism_check",
+            "passed": true,
+            "detail": "Same seed and inputs produce identical measurements"
+          },
+          {
+            "name": "audit:evidence_paths_exist",
+            "passed": true,
+            "detail": "all evidence paths exist"
+          },
+          {
+            "name": "audit:verdict_consistency",
+            "passed": true,
+            "detail": "verdicts consistent with tolerance rules"
+          },
+          {
+            "name": "audit:no_promotional_language",
+            "passed": true,
+            "detail": "none found"
+          },
+          {
+            "name": "audit:markdown_from_json",
+            "passed": true,
+            "detail": "required sections present and claim values match JSON"
+          },
+          {
+            "name": "audit:reproduce_commands_status_stated",
+            "passed": true,
+            "detail": "stated"
+          },
+          {
+            "name": "audit:no_self_report_of_tuning",
+            "passed": true,
+            "detail": "tuning (if any) is logged and downgraded"
+          },
+          {
+            "name": "audit:sidecar_schema",
+            "passed": true,
+            "detail": "sidecar JSON validates against schema"
+          }
+        ],
+        "matched": [],
+        "not_matched": [
+          "C1: NOT ATTEMPTED"
+        ],
+        "notes": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "seed": 0,
+        "duration_seconds": 0.721,
+        "log_path": "/home/runner/work/research-forge-aerospace-site/research-forge-aerospace-site/source/prototypes/2612-31044/logs/validation.log",
+        "ran_at": "2026-12-21T13:49:02.920288Z"
+      },
+      "files": [
+        "README.md",
+        "benchmark.py",
+        "demo.ipynb",
+        "requirements.txt",
+        "src/method.py",
+        "tests/test_method.py"
+      ],
+      "implementation_code": "",
+      "tests_code": "",
+      "benchmark_code": "",
+      "requirements": "",
+      "run_commands": [
+        "cd /home/runner/work/research-forge-aerospace-site/research-forge-aerospace-site/source/prototypes/2612-31044",
+        "PYTHONPATH=src python -m pytest tests -q",
+        "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+      ]
+    },
+    {
       "slug": "2612-41247",
       "paper_id": "2612.41247",
       "title": "PPATO: Whole-Body Trajectory Optimization with a Tracking-Policy Prior for Humanoid-Object Interaction",
@@ -2365,111 +2470,6 @@
       "requirements": "numpy>=2.0\npytest>=8.0\n",
       "run_commands": [
         "cd /home/runner/work/research-forge-aerospace-site/research-forge-aerospace-site/source/prototypes/2612-41247",
-        "PYTHONPATH=src python -m pytest tests -q",
-        "PYTHONPATH=src python benchmark.py --out results/measurements.json"
-      ]
-    },
-    {
-      "slug": "2612-31044",
-      "paper_id": "2612.31044",
-      "title": "The R-Matrix Method: Future Applications for Laboratory and Astrophysical Plasma Sources",
-      "template": "airfoil_surrogate",
-      "status": "not_attempted",
-      "difficulty": 4,
-      "potential": 4,
-      "readme": "",
-      "report_md": "",
-      "report_json": null,
-      "validation": {
-        "paper_id": "2612.31044",
-        "prototype_path": "/home/runner/work/research-forge-aerospace-site/research-forge-aerospace-site/source/prototypes/2612-31044",
-        "status": "not_attempted",
-        "checks": [
-          {
-            "name": "test_zero_alpha_gives_zero_lift",
-            "passed": true,
-            "detail": "At zero angle of attack the thin-airfoil lift and surrogate are zero"
-          },
-          {
-            "name": "test_small_alpha_slope_is_two_pi",
-            "passed": true,
-            "detail": "Thin-airfoil lift slope approaches 2*pi per radian as alpha -> 0"
-          },
-          {
-            "name": "test_surrogate_fits_training_data",
-            "passed": true,
-            "detail": "Cubic surrogate reproduces thin-airfoil lift within 1% on the training range"
-          },
-          {
-            "name": "test_drag_positive_and_symmetric",
-            "passed": true,
-            "detail": "Zero-lift drag is positive and drag is symmetric in alpha"
-          },
-          {
-            "name": "determinism_check",
-            "passed": true,
-            "detail": "Same seed and inputs produce identical measurements"
-          },
-          {
-            "name": "audit:evidence_paths_exist",
-            "passed": true,
-            "detail": "all evidence paths exist"
-          },
-          {
-            "name": "audit:verdict_consistency",
-            "passed": true,
-            "detail": "verdicts consistent with tolerance rules"
-          },
-          {
-            "name": "audit:no_promotional_language",
-            "passed": true,
-            "detail": "none found"
-          },
-          {
-            "name": "audit:markdown_from_json",
-            "passed": true,
-            "detail": "required sections present and claim values match JSON"
-          },
-          {
-            "name": "audit:reproduce_commands_status_stated",
-            "passed": true,
-            "detail": "stated"
-          },
-          {
-            "name": "audit:no_self_report_of_tuning",
-            "passed": true,
-            "detail": "tuning (if any) is logged and downgraded"
-          },
-          {
-            "name": "audit:sidecar_schema",
-            "passed": true,
-            "detail": "sidecar JSON validates against schema"
-          }
-        ],
-        "matched": [],
-        "not_matched": [
-          "C1: NOT ATTEMPTED"
-        ],
-        "notes": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
-        "seed": 0,
-        "duration_seconds": 0.721,
-        "log_path": "/home/runner/work/research-forge-aerospace-site/research-forge-aerospace-site/source/prototypes/2612-31044/logs/validation.log",
-        "ran_at": "2026-12-21T13:49:02.920288Z"
-      },
-      "files": [
-        "README.md",
-        "benchmark.py",
-        "demo.ipynb",
-        "requirements.txt",
-        "src/method.py",
-        "tests/test_method.py"
-      ],
-      "implementation_code": "",
-      "tests_code": "",
-      "benchmark_code": "",
-      "requirements": "",
-      "run_commands": [
-        "cd /home/runner/work/research-forge-aerospace-site/research-forge-aerospace-site/source/prototypes/2612-31044",
         "PYTHONPATH=src python -m pytest tests -q",
         "PYTHONPATH=src python benchmark.py --out results/measurements.json"
       ]
