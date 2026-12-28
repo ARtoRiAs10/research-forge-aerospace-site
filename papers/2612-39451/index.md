@@ -4,7 +4,7 @@
 - Authors: Tipsuda Arunrat, Nimit Nimana
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #47 · Score: 0.2986
+- Rank: #48 · Score: 0.2950
 - Topics: Orbital Mechanics
 
 ## Abstract

@@ -2,6 +2,137 @@
   "domain": "aerospace",
   "issues": [
     {
+      "week": "2026-W53",
+      "title": "Weekly Letter — 2026-W53",
+      "date": "2026-12-28",
+      "paper_ids": [
+        "2612.41437",
+        "2612.39153",
+        "2612.39707",
+        "2612.40852",
+        "2612.41454",
+        "2612.41243",
+        "2612.39173",
+        "2612.39524",
+        "2612.30655",
+        "2612.37206",
+        "2612.37516",
+        "2612.39254",
+        "2612.37416",
+        "2612.37237",
+        "2612.41181",
+        "2612.40976",
+        "2612.37232",
+        "2612.30861",
+        "2612.35281",
+        "2612.35027",
+        "2612.31180",
+        "2612.40685",
+        "2612.39236",
+        "2612.35292",
+        "2612.37523",
+        "2612.39159",
+        "2612.40859",
+        "2612.39558",
+        "2612.39231",
+        "2612.37490",
+        "2612.41146",
+        "2612.37467",
+        "2612.39174",
+        "2612.39456",
+        "2612.37721",
+        "2612.41369",
+        "2612.35283",
+        "2612.39146",
+        "2612.39590",
+        "2612.31067",
+        "2612.39663",
+        "2612.40954",
+        "2612.37695",
+        "2612.37220",
+        "2612.39240",
+        "2612.39211",
+        "2612.30671",
+        "2612.39451",
+        "2612.30920",
+        "2612.30665",
+        "2612.41247",
+        "2612.37428",
+        "2612.35350",
+        "2612.41132",
+        "2612.41060",
+        "2612.30996",
+        "2612.37229",
+        "2612.35238",
+        "2612.40768",
+        "2612.40767"
+      ],
+      "top_picks": [
+        {
+          "paper_id": "2612.41437",
+          "rank": 1,
+          "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+          "score": 0.423625,
+          "topics": [
+            "uav-autonomy",
+            "aerodynamics-cfd",
+            "ml-flight-dynamics",
+            "guidance-navigation-control"
+          ],
+          "one_line": "Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variations in appearance, dynamics, and embodiment that complicate exploration and tr"
+        },
+        {
+          "paper_id": "2612.39153",
+          "rank": 2,
+          "title": "Exploiting Continuous and Morphological Symmetries for Learning Quadrotor Dynamics",
+          "score": 0.410912,
+          "topics": [
+            "uav-autonomy",
+            "guidance-navigation-control",
+            "aeroacoustics"
+          ],
+          "one_line": "Using established quotient reduction and finite-group averaging on a public real-flight benchmark, we reduce attitude error by up to 37% relative to the unconstrained learned baseline, and validate th"
+        },
+        {
+          "paper_id": "2612.39707",
+          "rank": 3,
+          "title": "Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance",
+          "score": 0.405424,
+          "topics": [
+            "guidance-navigation-control",
+            "uav-autonomy",
+            "ml-flight-dynamics",
+            "aerodynamics-cfd"
+          ],
+          "one_line": "This paper formulates the requirement as the set of CNS configurations for which the loss-of-separation (LoS) probability does not exceed $10^{-3}$ across a specified encounter domain."
+        }
+      ],
+      "rising_topics": [
+        {
+          "topic": "aerodynamics-cfd",
+          "count": 41
+        },
+        {
+          "topic": "guidance-navigation-control",
+          "count": 40
+        },
+        {
+          "topic": "uav-autonomy",
+          "count": 12
+        },
+        {
+          "topic": "ml-flight-dynamics",
+          "count": 9
+        },
+        {
+          "topic": "orbital-mechanics",
+          "count": 8
+        }
+      ],
+      "text": "Weekly Letter 2026-W53: 60 papers ranked. Top picks: #1 RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents; #2 Exploiting Continuous and Morphological Symmetries for Learning Quadrotor Dynamics; #3 Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance. Active topics: aerodynamics-cfd (41), guidance-navigation-control (40), uav-autonomy (12), ml-flight-dynamics (9), orbital-mechanics (8).",
+      "issue_number": 1
+    },
+    {
       "week": "2026-W52",
       "title": "Weekly Letter — 2026-W52",
       "date": "2026-12-27",

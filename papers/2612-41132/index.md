@@ -4,7 +4,7 @@
 - Authors: Xing Liu, Jun Wan, Haochen Liu, Zhenyu Zou, Yunlong Dong
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #54 · Score: 0.2906
+- Rank: #54 · Score: 0.2869
 - Topics: UAV & Autonomy, ML for Flight Dynamics, Guidance, Navigation & Control
 
 ## Abstract

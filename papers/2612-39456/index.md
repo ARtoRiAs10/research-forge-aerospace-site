@@ -4,7 +4,7 @@
 - Authors: M. O. Celiński, R. Poleski
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #34 · Score: 0.3142
+- Rank: #34 · Score: 0.3106
 - Topics: Orbital Mechanics
 
 ## Abstract

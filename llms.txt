@@ -4,11 +4,11 @@
 
 Weekly screened research for the Aerospace Engineering domain. Every page has a Markdown twin (append `index.md` to the route). JSON for everything: `/research-forge-aerospace-site/api/v1/index.json`.
 
-Counts: 308 papers, 9 topics, 10 prototypes, 18 repositories, 1 issue(s).
+Counts: 308 papers, 9 topics, 10 prototypes, 18 repositories, 2 issue(s).
 
 ## This week
 
-- [Weekly Letter — 2026-W52](/research-forge-aerospace-site/issues/2026-W52/index.md): Weekly Letter 2026-W52: 60 papers ranked. Top picks: #1 RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents; #2 Exploiting Continuous and Morphological Symmetries for Learning Quadrotor Dynamics; #3 Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance. Active topics: aerodynamics-cfd (41), guidance-navigation-control (40), uav-autonomy (12), ml-flight-dynamics (9), orbital-mechanics (8).
+- [Weekly Letter — 2026-W53](/research-forge-aerospace-site/issues/2026-W53/index.md): Weekly Letter 2026-W53: 60 papers ranked. Top picks: #1 RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents; #2 Exploiting Continuous and Morphological Symmetries for Learning Quadrotor Dynamics; #3 Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance. Active topics: aerodynamics-cfd (41), guidance-navigation-control (40), uav-autonomy (12), ml-flight-dynamics (9), orbital-mechanics (8).
 
 ## Topics
 
@@ -24,11 +24,11 @@ Counts: 308 papers, 9 topics, 10 prototypes, 18 repositories, 1 issue(s).
 
 ## Top papers
 
-- [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](/research-forge-aerospace-site/papers/2612-41437/index.md) — score 0.427, 0 citations
-- [Exploiting Continuous and Morphological Symmetries for Learning Quadrotor Dynamics](/research-forge-aerospace-site/papers/2612-39153/index.md) — score 0.415, 0 citations
-- [Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance](/research-forge-aerospace-site/papers/2612-39707/index.md) — score 0.409, 0 citations
-- [Attention-Guided Multimodal Physiological Signal Fusion Network for Driver Cognitive Workload Recognition](/research-forge-aerospace-site/papers/2612-40852/index.md) — score 0.391, 0 citations
-- [WAM Beats VLA on Most Tasks in a Controlled Comparison](/research-forge-aerospace-site/papers/2612-41454/index.md) — score 0.384, 0 citations
+- [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](/research-forge-aerospace-site/papers/2612-41437/index.md) — score 0.424, 0 citations
+- [Exploiting Continuous and Morphological Symmetries for Learning Quadrotor Dynamics](/research-forge-aerospace-site/papers/2612-39153/index.md) — score 0.411, 0 citations
+- [Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance](/research-forge-aerospace-site/papers/2612-39707/index.md) — score 0.405, 0 citations
+- [Attention-Guided Multimodal Physiological Signal Fusion Network for Driver Cognitive Workload Recognition](/research-forge-aerospace-site/papers/2612-40852/index.md) — score 0.388, 0 citations
+- [WAM Beats VLA on Most Tasks in a Controlled Comparison](/research-forge-aerospace-site/papers/2612-41454/index.md) — score 0.381, 0 citations
 
 ## Prototypes
 

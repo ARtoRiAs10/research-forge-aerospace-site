@@ -108,14 +108,6 @@ Massive black hole binaries (MBHBs) are one of the key target sources for the La
 
 Summary: The resulting posteriors are accurate, as confirmed by high importance-sampling efficiencies, close agreement with nested sampling, and rank-based coverage tests, both on a specific MBHB event in LDC1-1 (Radler) and 100 random injections.
 
-## When Should Robot-Use Agents Forget?
-URL: https://arxiv.org/abs/2612.41181v1
-Page: /papers/2612-41181/index.md
-
-Robot-use agents rely on dialogue history to track task progress, yet when the physical state changes mid-task, outdated dialogue contradicts reality and can hurt execution. Using grasp validity as a clean testbed to isolate when dialogue helps or hurts, we introduce counterfactual post-grasp branching, comparing retained versus cleared dialogue from identical states and fresh cameras when a grasp holds or slips. On a balanced mix of physics-driven slips and intact holds for our primary robot-use policy, clearing dialogue changes overall success by just 1.15 percentage points, masking a 44.3-point gain after slips and a 42.0-point loss on intact grasps. Across model scales and agent families, clearing stale dialogue improves pooled slip recovery for each evaluated policy, while its cost on intact grasps varies widely. Diagnostics reveal three mechanisms: retained dialogue keeps agents following stale plans instead of restarting from fresh views, biases visual checks toward holding despite informative frozen vision, and drains step budgets when clearing is delayed. Guided by these findings, Anchor Preemption uses frozen vision to halt motion and clear stale dialogue mid-move, raising closed-loop task success on scheduled slip episodes from 12.1% to 64.3%. Its Pure-Visual variant transfers zero-shot across larger model scales and distinct agent families without policy retraining. Auditing toolkit: https://github.com/yikise/RUA-Forget.
-
-Summary: On a balanced mix of physics-driven slips and intact holds for our primary robot-use policy, clearing dialogue changes overall success by just 1.15 percentage points, masking a 44.3-point gain after slips and a 42.0-point loss on intact grasps.
-
 ## Exploring Simple Emergent Intelligence through Organic Learning
 URL: https://arxiv.org/abs/2612.37237v1
 Page: /papers/2612-37237/index.md
@@ -123,6 +115,14 @@ Page: /papers/2612-37237/index.md
 The strongest AI models today use paradigms which result in optimized performances for a narrow scope, which hinders the potential of real world robotic applications, but real brains can achieve a wider scope of tasks with biological architectures. We explore if this concept of emergent biological capabilities is what allows an architecture to improve generalization and at what scale can we expect hints of emergence. We built a learner from the parts of a simple nervous system with a focus on the hearing and vision architecture of primitive species, simulated as a simple static robot head, born with movements initially uncalibrated and living in a simulated room where three targets walk and talk. After one hour of life or more, it accurately follows whoever is talking by coordinating hearing and vision with a gaze on target of 0.39 whereas a typical controller in similar settings would hold a steady 0.45 and an RL PPO agent scores 0.41. The main gain for a small performance decay in perfect settings can be seen in sense sabotage experiments: if vision is removed suddenly performance does not drop and if audio channels are swapped the performance recovers within two hours in ten lives out of ten, versus PPO that recovers within 12 hours and only half of the time (a classic controller would not recover at all). We also observed that this ability to adapt tracking is present at a scale of 244+ units similar to C. elegans (302), thus making it possible to scale complexity systematically according to generalization capabilities of bigger species as a feature moving forward.
 
 Summary: The strongest AI models today use paradigms which result in optimized performances for a narrow scope, which hinders the potential of real world robotic applications, but real brains can achieve a wider scope of tasks with biological architectures.
+
+## When Should Robot-Use Agents Forget?
+URL: https://arxiv.org/abs/2612.41181v1
+Page: /papers/2612-41181/index.md
+
+Robot-use agents rely on dialogue history to track task progress, yet when the physical state changes mid-task, outdated dialogue contradicts reality and can hurt execution. Using grasp validity as a clean testbed to isolate when dialogue helps or hurts, we introduce counterfactual post-grasp branching, comparing retained versus cleared dialogue from identical states and fresh cameras when a grasp holds or slips. On a balanced mix of physics-driven slips and intact holds for our primary robot-use policy, clearing dialogue changes overall success by just 1.15 percentage points, masking a 44.3-point gain after slips and a 42.0-point loss on intact grasps. Across model scales and agent families, clearing stale dialogue improves pooled slip recovery for each evaluated policy, while its cost on intact grasps varies widely. Diagnostics reveal three mechanisms: retained dialogue keeps agents following stale plans instead of restarting from fresh views, biases visual checks toward holding despite informative frozen vision, and drains step budgets when clearing is delayed. Guided by these findings, Anchor Preemption uses frozen vision to halt motion and clear stale dialogue mid-move, raising closed-loop task success on scheduled slip episodes from 12.1% to 64.3%. Its Pure-Visual variant transfers zero-shot across larger model scales and distinct agent families without policy retraining. Auditing toolkit: https://github.com/yikise/RUA-Forget.
+
+Summary: On a balanced mix of physics-driven slips and intact holds for our primary robot-use policy, clearing dialogue changes overall success by just 1.15 percentage points, masking a 44.3-point gain after slips and a 42.0-point loss on intact grasps.
 
 ## $η_0$: On the Emergence of Robot Use Capabilities in Agentic Models
 URL: https://arxiv.org/abs/2612.40976v1
@@ -628,13 +628,13 @@ Reconstructing cosmic fields from large-scale structure data is a key problem in
 
 Summary: Our results show that the method recovers the dominant structure of the ICs and reconstructs the corresponding present-day dark matter field with good fidelity, making it a promising step toward probabilistic reconstruction from sparse galaxy catalogs.
 
-## From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf
-URL: https://arxiv.org/abs/2612.40954v1
-Page: /papers/2612-40954/index.md
+## Screening Generator Exposure to Oscillating Data Center Loads: A Power Fluctuation Distribution Metric and Its Validity Limits
+URL: https://arxiv.org/abs/2612.39663v1
+Page: /papers/2612-39663/index.md
 
-Embodied AI policies are increasingly capable, but their growing computational demands strain robots' limited onboard compute and energy budgets. Improving efficiency requires a systematic understanding of execution costs and bottlenecks. Yet existing evaluations (1) lack comparable measurement, (2) overlook co-execution interference between high-level policies and low-level control, and (3) often use inference metrics as a proxy for task-level efficiency. As a result, published efficiency numbers are hard to compare and hide control delays and task costs. We present EmbodiedPerf, a benchmark suite and methodology for comparable, interference-aware, and task-grounded efficiency evaluation. It covers manipulation, whole-body control, and co-execution across diverse task suites, runtimes, and server and edge platforms. Its unified contract standardizes inference- and task-level latency and energy measurements alongside task outcomes. Characterizing these workloads reveals insights that guide two applications: a performance model linking operator- and inference-level costs to task efficiency, and Policy Backbone, a runtime that coordinates policies on a shared GPU. Given measured call and action counts, the model captures the effects of four optimizations with task-latency and energy errors within 11.2% and 3.1%. Relative to uncoordinated co-execution on the same backends, Policy Backbone reduces control P99 response time by up to $5.8\times$ on Jetson Thor, $3.0\times$ on H100, and $2.8\times$ on Jetson Orin, and raises a humanoid controller's landing success in closed-loop simulation from 28 to 47 of 50 trials. Together, EmbodiedPerf and its applications provide a common basis for measuring, understanding, and improving the efficiency of embodied AI systems. Project page: https://wan-research-group.github.io/EmbodiedPerf/.
+Cyclic loads from hyperscale data centers training large language models can excite torsional oscillations that accumulate fatigue on generator shafts. To take appropriate monitoring and mitigation actions, utilities need efficient methods to identify the units most exposed to load-induced power fluctuations. Screening metrics proposed in prior work (e.g., unit interaction factor and current-gain-based load sharing) were developed for closed-loop subsynchronous interactions or assume radial connections, and can underestimate the impact on generators in meshed networks. This paper proposes the power fluctuation distribution metric (PFDM), a closed-form estimate of the share of a load's active-power swing absorbed by synchronous generators in a meshed network. PFDM can be computed from a solved planning case using standard functions available in most commercial positive-sequence simulation platforms, which makes it practical for utility use. Validation against phasor-domain and EMT simulations on the IEEE 39-bus and WECC 240-bus systems shows that PFDM identifies generators most affected by oscillating data center loads and accurately predicts each unit's share of the power swing.
 
-Summary: Yet existing evaluations (1) lack comparable measurement, (2) overlook co-execution interference between high-level policies and low-level control, and (3) often use inference metrics as a proxy for task-level efficiency.
+Summary: Validation against phasor-domain and EMT simulations on the IEEE 39-bus and WECC 240-bus systems shows that PFDM identifies generators most affected by oscillating data center loads and accurately predicts each unit's share of the power swing.
 
 ## CooperTrace: Cooperative Multi-Modal End-to-End Motion Prediction via V2X Communication
 URL: https://arxiv.org/abs/2612.37560v1
@@ -660,13 +660,13 @@ In this paper, we study a continuous-time Kyle-Back model with a large number $N
 
 Summary: Moving to the finite-player game, we show that, for sufficiently large $N$, the induced strategy profile constitutes an $\varepsilon_N$-Nash equilibrium with respect to the identified pricing rule, and that the price induced by the limiting pricing rule is $δ_N$-rational with $\varepsilon_N + δ_N \to 0$ as $N \to \infty$.
 
-## Screening Generator Exposure to Oscillating Data Center Loads: A Power Fluctuation Distribution Metric and Its Validity Limits
-URL: https://arxiv.org/abs/2612.39663v1
-Page: /papers/2612-39663/index.md
+## From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf
+URL: https://arxiv.org/abs/2612.40954v1
+Page: /papers/2612-40954/index.md
 
-Cyclic loads from hyperscale data centers training large language models can excite torsional oscillations that accumulate fatigue on generator shafts. To take appropriate monitoring and mitigation actions, utilities need efficient methods to identify the units most exposed to load-induced power fluctuations. Screening metrics proposed in prior work (e.g., unit interaction factor and current-gain-based load sharing) were developed for closed-loop subsynchronous interactions or assume radial connections, and can underestimate the impact on generators in meshed networks. This paper proposes the power fluctuation distribution metric (PFDM), a closed-form estimate of the share of a load's active-power swing absorbed by synchronous generators in a meshed network. PFDM can be computed from a solved planning case using standard functions available in most commercial positive-sequence simulation platforms, which makes it practical for utility use. Validation against phasor-domain and EMT simulations on the IEEE 39-bus and WECC 240-bus systems shows that PFDM identifies generators most affected by oscillating data center loads and accurately predicts each unit's share of the power swing.
+Embodied AI policies are increasingly capable, but their growing computational demands strain robots' limited onboard compute and energy budgets. Improving efficiency requires a systematic understanding of execution costs and bottlenecks. Yet existing evaluations (1) lack comparable measurement, (2) overlook co-execution interference between high-level policies and low-level control, and (3) often use inference metrics as a proxy for task-level efficiency. As a result, published efficiency numbers are hard to compare and hide control delays and task costs. We present EmbodiedPerf, a benchmark suite and methodology for comparable, interference-aware, and task-grounded efficiency evaluation. It covers manipulation, whole-body control, and co-execution across diverse task suites, runtimes, and server and edge platforms. Its unified contract standardizes inference- and task-level latency and energy measurements alongside task outcomes. Characterizing these workloads reveals insights that guide two applications: a performance model linking operator- and inference-level costs to task efficiency, and Policy Backbone, a runtime that coordinates policies on a shared GPU. Given measured call and action counts, the model captures the effects of four optimizations with task-latency and energy errors within 11.2% and 3.1%. Relative to uncoordinated co-execution on the same backends, Policy Backbone reduces control P99 response time by up to $5.8\times$ on Jetson Thor, $3.0\times$ on H100, and $2.8\times$ on Jetson Orin, and raises a humanoid controller's landing success in closed-loop simulation from 28 to 47 of 50 trials. Together, EmbodiedPerf and its applications provide a common basis for measuring, understanding, and improving the efficiency of embodied AI systems. Project page: https://wan-research-group.github.io/EmbodiedPerf/.
 
-Summary: Validation against phasor-domain and EMT simulations on the IEEE 39-bus and WECC 240-bus systems shows that PFDM identifies generators most affected by oscillating data center loads and accurately predicts each unit's share of the power swing.
+Summary: Yet existing evaluations (1) lack comparable measurement, (2) overlook co-execution interference between high-level policies and low-level control, and (3) often use inference metrics as a proxy for task-level efficiency.
 
 ## Shape from Radar: Panoramic Point Splatting for 3D Geometry and Novel Views from Rotating mmWave Radar Apertures
 URL: https://arxiv.org/abs/2612.37699v1
@@ -796,14 +796,6 @@ Generalizing robotic tool-use skills across different tools remains challenging,
 
 Summary: Experiments on a real robot with six tongs (three held out) show that FAKP achieves higher success rates than image-only and image+tactile variants of the same policy, with the largest gains in zeroshot transfer to unseen tongs and to pick positions outside the training distribution.
 
-## Ground calibration and flight evaluation of a metal 3D-printed pre-collimator for stray light suppression on FOXSI-4
-URL: https://arxiv.org/abs/2612.39211v1
-Page: /papers/2612-39211/index.md
-
-In focusing X-ray telescopes, stray light from bright off-axis sources can contaminate faint targets. To suppress stray light, the Focusing Optics X-ray Solar Imager-4 (FOXSI-4) sounding rocket carried a metal 3D-printed honeycomb pre-collimator. Preflight ground calibration yielded an effective on-axis transmission of 40% and an effective cutoff angle of 12.2 arcmin. Two flight pointings placed the solar X-ray sources, including a flare, at different off-axis angles, producing distinct single-bounce ghost-ray patterns. Ray-tracing simulations incorporating the ground-calibrated pre-collimator model reproduced the observed ghost-ray patterns and the spatial variation in detected X-ray photon count-rate ratios between the two pointings more closely than simulations without the pre-collimator. Together with the ground-calibrated angular transmission, this flight comparison provides experimental evidence for angle-dependent ghost-ray suppression by metal 3D-printed pre-collimators in focusing solar X-ray telescopes.
-
-Summary: To suppress stray light, the Focusing Optics X-ray Solar Imager-4 (FOXSI-4) sounding rocket carried a metal 3D-printed honeycomb pre-collimator.
-
 ## Physics-Guided Wind Power Forecasting With Causal State Reconstruction Under Structured SCADA Outages
 URL: https://arxiv.org/abs/2612.39377v1
 Page: /papers/2612-39377/index.md
@@ -811,6 +803,14 @@ Page: /papers/2612-39377/index.md
 Prolonged outages in supervisory control and data acquisition (SCADA) streams remove the recent turbine-level observations required by data-driven wind power forecasters and limit the effectiveness of conventional imputation during extended data gaps. This paper proposes a physics-guided framework that exploits spatial information to compensate for missing temporal observations. Because inter-turbine wake interactions persist despite missing measurements, a differentiable Jensen-Park wake operator uses available observations to generate direction dependent, causal power estimates. Since these estimates are approximate, a physics-guided Kalman filter combines them with temporal predictions and available measurements through uncertainty-weighted updates to reconstruct missing power states and reduce measurement-noise effects. As reconstruction quality varies with gap duration and wake conditions, an adaptive reliability gate combines reconstructed and causally forward filled inputs to limit reliance on uncertain estimates and outdated observations. To capture inter-turbine dependencies beyond those represented by wake physics, a dual physical-data-driven graph combines wake interactions with learned spatial relationships. To account for variations in input confidence over time, a reliability weighted causal temporal encoder reduces the influence of low confidence time steps on multi-horizon forecasts. Evaluation on 18 months of operational data from a 42-turbine farm under random, block, and whole-turbine outages with missingness rates up to 80% demonstrates consistent reductions in forecasting error relative to the strongest imputation-based benchmark under structured outages across all evaluated horizons.
 
 Summary: Since these estimates are approximate, a physics-guided Kalman filter combines them with temporal predictions and available measurements through uncertainty-weighted updates to reconstruct missing power states and reduce measurement-noise effects.
+
+## Ground calibration and flight evaluation of a metal 3D-printed pre-collimator for stray light suppression on FOXSI-4
+URL: https://arxiv.org/abs/2612.39211v1
+Page: /papers/2612-39211/index.md
+
+In focusing X-ray telescopes, stray light from bright off-axis sources can contaminate faint targets. To suppress stray light, the Focusing Optics X-ray Solar Imager-4 (FOXSI-4) sounding rocket carried a metal 3D-printed honeycomb pre-collimator. Preflight ground calibration yielded an effective on-axis transmission of 40% and an effective cutoff angle of 12.2 arcmin. Two flight pointings placed the solar X-ray sources, including a flare, at different off-axis angles, producing distinct single-bounce ghost-ray patterns. Ray-tracing simulations incorporating the ground-calibrated pre-collimator model reproduced the observed ghost-ray patterns and the spatial variation in detected X-ray photon count-rate ratios between the two pointings more closely than simulations without the pre-collimator. Together with the ground-calibrated angular transmission, this flight comparison provides experimental evidence for angle-dependent ghost-ray suppression by metal 3D-printed pre-collimators in focusing solar X-ray telescopes.
+
+Summary: To suppress stray light, the Focusing Optics X-ray Solar Imager-4 (FOXSI-4) sounding rocket carried a metal 3D-printed honeycomb pre-collimator.
 
 ## STORM: Semantic Topological Object Retrieval and Mapping using Vision-Language Models
 URL: https://arxiv.org/abs/2612.35226v1
@@ -836,14 +836,6 @@ We study the first Dirichlet eigenvalue of $-\Div(|x-a|^\al\nabla u)$ as the deg
 
 Summary: We study the first Dirichlet eigenvalue of $-\Div(|x-a|^\al\nabla u)$ as the degeneracy point $a$ moves in the closure of a fixed bounded connected domain $\Om\subset\R^N$, where $N\geq2$ and $0<\al<2$.
 
-## Subgradient Methods for a Class of Simple Bilevel Fractional Programs
-URL: https://arxiv.org/abs/2612.39451v1
-Page: /papers/2612-39451/index.md
-
-In this paper, we consider a class of simple bilevel fractional optimization problems in which the outer-level objective is a fractional function with a convex numerator and a concave denominator, and the inner-level objective is convex. We introduce an iterative method that performs separate subgradient steps on the numerator and the denominator of the outer-level objective and on the inner-level objective, without solving any subproblem at each iteration. Under suitable assumptions, we show that a subsequence of the generated sequence converges to an optimal solution. Under additional assumptions, such as weak sharp minima of the inner-level problem or strong convexity of the outer-level problem, we further prove that the entire sequence converges, and we obtain an improved convergence rate for the inner-level function values. In the case where the numerator of the outer-level objective is strongly convex, we also obtain a tighter upper bound on the outer-level function values and show that, with a modified stepsize, the generated sequence converges to the unique solution without requiring the constraint set to be bounded. Moreover, we extend the proposed method to the finite-sum-of-ratios setting within a federated framework togeter with an incremental tecnique and derive upper bounds on the objective gaps at both levels. Finally, we present a numerical example to demonstrate the efficiency of the proposed method.
-
-Summary: Under additional assumptions, such as weak sharp minima of the inner-level problem or strong convexity of the outer-level problem, we further prove that the entire sequence converges, and we obtain an improved convergence rate for the inner-level function values.
-
 ## Port-Hamiltonian Electromagnetics: Interconnecting Circuits, Cables and Fields
 URL: https://arxiv.org/abs/2612.35039v1
 Page: /papers/2612-35039/index.md
@@ -851,6 +843,14 @@ Page: /papers/2612-35039/index.md
 We survey the port-Hamiltonian formulation and interconnection of electrical circuits, transmission lines and electromagnetic fields. The resulting models involve differential-algebraic equations, partial differential equations in different space dimensions and partial differential-algebraic equations. A common input-output framework allows us to describe the exchange of power between these systems and to establish energy balances for the coupled models. We illustrate this approach by circuit-line coupling, the interconnection of circuits with Maxwell's equations and their magnetoquasistatic approximation, and the interaction of radiating cables with electromagnetic fields. Particular attention is paid to passivity and well-posedness of the interconnected systems.
 
 Summary: Particular attention is paid to passivity and well-posedness of the interconnected systems.
+
+## Beam-weighted mirror surface representation using Hermite-Gauss functions: an alternative to Zernike polynomials
+URL: https://arxiv.org/abs/2612.30671v1
+Page: /papers/2612-30671/index.md
+
+High-resolution mirror surface maps are routinely incorporated into optical simulations of interferometers to predict scattering, optical loss, and higher-order mode generation, with particular relevance to the performance of gravitational-wave detectors such as the next-generation Einstein Telescope. These maps are commonly analysed using Zernike polynomials, whose orthogonality over the full mirror aperture does not reflect the Gaussian spatial profile of the cavity eigenmode. We introduce an alternative representation based on Hermite-Gauss modes, with expansion coefficients obtained from a Gaussian-weighted least-squares fit that prioritises the beam region while preserving the measured surface. The method introduces two physically motivated spatial scales: the Hermite-Gauss basis waist and the Gaussian weighting width. Their values are selected based on optical coupling accuracy and found to be robust across truncation orders and independent mirror maps. At fixed truncation order, the combined use of a Hermite-Gauss basis and weighted fitting reduces total optical coupling error in our models by up to five orders of magnitude compared with conventional, uniformly weighted Zernike fitting. It also reduces reconstruction errors within the beam region by approximately a factor of seven. These improvements are consistently observed for mirror maps from Virgo, LIGO, and ETpathfinder, using the simple parameter prescription $w_0=w_b$ and $w_{\mathrm{gauss}}\approx1.4w_b$. The proposed representation therefore provides a compact, physically motivated alternative for modelling mirror surface distortions in precision optical interferometers, particularly when accurate prediction of optical mode coupling is the primary objective.
+
+Summary: At fixed truncation order, the combined use of a Hermite-Gauss basis and weighted fitting reduces total optical coupling error in our models by up to five orders of magnitude compared with conventional, uniformly weighted Zernike fitting.
 
 ## Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model
 URL: https://arxiv.org/abs/2612.37544v1
@@ -876,13 +876,13 @@ Network functionality remains a critical yet understudied dimension in social ne
 
 Summary: Applications to the 9/11 covert network and the Madrid Metro network show that modelling network functionality provides a significantly richer evaluation of link importance than purely structural approaches.
 
-## Beam-weighted mirror surface representation using Hermite-Gauss functions: an alternative to Zernike polynomials
-URL: https://arxiv.org/abs/2612.30671v1
-Page: /papers/2612-30671/index.md
+## Subgradient Methods for a Class of Simple Bilevel Fractional Programs
+URL: https://arxiv.org/abs/2612.39451v1
+Page: /papers/2612-39451/index.md
 
-High-resolution mirror surface maps are routinely incorporated into optical simulations of interferometers to predict scattering, optical loss, and higher-order mode generation, with particular relevance to the performance of gravitational-wave detectors such as the next-generation Einstein Telescope. These maps are commonly analysed using Zernike polynomials, whose orthogonality over the full mirror aperture does not reflect the Gaussian spatial profile of the cavity eigenmode. We introduce an alternative representation based on Hermite-Gauss modes, with expansion coefficients obtained from a Gaussian-weighted least-squares fit that prioritises the beam region while preserving the measured surface. The method introduces two physically motivated spatial scales: the Hermite-Gauss basis waist and the Gaussian weighting width. Their values are selected based on optical coupling accuracy and found to be robust across truncation orders and independent mirror maps. At fixed truncation order, the combined use of a Hermite-Gauss basis and weighted fitting reduces total optical coupling error in our models by up to five orders of magnitude compared with conventional, uniformly weighted Zernike fitting. It also reduces reconstruction errors within the beam region by approximately a factor of seven. These improvements are consistently observed for mirror maps from Virgo, LIGO, and ETpathfinder, using the simple parameter prescription $w_0=w_b$ and $w_{\mathrm{gauss}}\approx1.4w_b$. The proposed representation therefore provides a compact, physically motivated alternative for modelling mirror surface distortions in precision optical interferometers, particularly when accurate prediction of optical mode coupling is the primary objective.
+In this paper, we consider a class of simple bilevel fractional optimization problems in which the outer-level objective is a fractional function with a convex numerator and a concave denominator, and the inner-level objective is convex. We introduce an iterative method that performs separate subgradient steps on the numerator and the denominator of the outer-level objective and on the inner-level objective, without solving any subproblem at each iteration. Under suitable assumptions, we show that a subsequence of the generated sequence converges to an optimal solution. Under additional assumptions, such as weak sharp minima of the inner-level problem or strong convexity of the outer-level problem, we further prove that the entire sequence converges, and we obtain an improved convergence rate for the inner-level function values. In the case where the numerator of the outer-level objective is strongly convex, we also obtain a tighter upper bound on the outer-level function values and show that, with a modified stepsize, the generated sequence converges to the unique solution without requiring the constraint set to be bounded. Moreover, we extend the proposed method to the finite-sum-of-ratios setting within a federated framework togeter with an incremental tecnique and derive upper bounds on the objective gaps at both levels. Finally, we present a numerical example to demonstrate the efficiency of the proposed method.
 
-Summary: At fixed truncation order, the combined use of a Hermite-Gauss basis and weighted fitting reduces total optical coupling error in our models by up to five orders of magnitude compared with conventional, uniformly weighted Zernike fitting.
+Summary: Under additional assumptions, such as weak sharp minima of the inner-level problem or strong convexity of the outer-level problem, we further prove that the entire sequence converges, and we obtain an improved convergence rate for the inner-level function values.
 
 ## OpenXNav: A Generalist Physical Agent for Any Open-World Navigation
 URL: https://arxiv.org/abs/2612.39195v1
@@ -916,14 +916,6 @@ The aim of this paper is to present an updated, in-depth radial-velocity (RV) an
 
 Summary: The aim of this paper is to present an updated, in-depth radial-velocity (RV) analysis and dynamical orbital solutions for the solar-mass, low-metallicity, evolved star HD 102272.
 
-## Positive bases of size $2n-1$ with maximal cosine measure
-URL: https://arxiv.org/abs/2612.30920v1
-Page: /papers/2612-30920/index.md
-
-Direct-search methods poll the objective along a set of directions. This set is usually a positive basis. A positive basis is a set that positively spans the space and has no redundant element. The cosine measure of the set provides worst-case guarantees for these methods. It is the cosine of the largest angle between a direction of the space and its nearest element of the set. A positive basis of $\mathbb{R}^n$ has between $n+1$ and $2n$ elements inclusively. The maximal cosine measure is known for the sizes $n+1$, $n+2$ and $2n$. In this paper, we determine the maximal cosine measure of a positive basis of size $2n-1$. It equals $1/\sqrt{n+2}$. Up to isometry, the only optimal configuration consists of three directions at equal angles in a plane and $n-2$ pairs of opposite directions, orthogonal to the plane and to each other. The proof combines a structure theorem for these positive bases with elementary geometry. For $n=3$, the result recovers the fact that the triangular bipyramid is the best positive basis of five vectors.
-
-Summary: A positive basis of $\mathbb{R}^n$ has between $n+1$ and $2n$ elements inclusively.
-
 ## Human-Inspired Perception Memory for Service Robots: Learning Places and Exit Views from a Single Guided Tour
 URL: https://arxiv.org/abs/2612.37427v1
 Page: /papers/2612-37427/index.md
@@ -931,6 +923,14 @@ Page: /papers/2612-37427/index.md
 A service robot should work like a new assistant: shown the workplace once, it remembers what is where and which door leads where, and afterwards needs only a short request such as "bring a glass of water". We present a perception memory that a robot learns in one guided tour. Each node is a 360-degree image set at a decision point with its name and a text file of visible objects and passages written by a vision-language model (VLM); each directed edge stores an exit view, the frame to face to leave toward the neighbour. Requests are grounded by text lookup and planned with Dijkstra's algorithm. Edges come from the tour order, exit views from a focus-of-expansion test and from depth, and the remaining cases from a VLM under a blind voting protocol. We validate the memory in three test scenarios. On 12 places of a building recorded with a smartphone, edge precision is 100%, recall 70.6%, and 94.4% of the decided exits are correct. On 27 places of a simulated house scanned by an RGB-D robot, precision is 100% with 94.4% of the exits within one frame, and 13 of 17 instructed goals were reached in closed loop. On 15 places recorded by a real Clearpath Husky A200 with an Intel RealSense D435i, view directions, focal length and the relations between places are recovered from images and depth without odometry. In three real environments of up to 200 x 140 m, 100 of 128 instructed tasks reached the goal (78.1%, SPL 0.68). The source code and dataset will be publicly available.
 
 Summary: Each node is a 360-degree image set at a decision point with its name and a text file of visible objects and passages written by a vision-language model (VLM); each directed edge stores an exit view, the frame to face to leave toward the neighbour.
+
+## Positive bases of size $2n-1$ with maximal cosine measure
+URL: https://arxiv.org/abs/2612.30920v1
+Page: /papers/2612-30920/index.md
+
+Direct-search methods poll the objective along a set of directions. This set is usually a positive basis. A positive basis is a set that positively spans the space and has no redundant element. The cosine measure of the set provides worst-case guarantees for these methods. It is the cosine of the largest angle between a direction of the space and its nearest element of the set. A positive basis of $\mathbb{R}^n$ has between $n+1$ and $2n$ elements inclusively. The maximal cosine measure is known for the sizes $n+1$, $n+2$ and $2n$. In this paper, we determine the maximal cosine measure of a positive basis of size $2n-1$. It equals $1/\sqrt{n+2}$. Up to isometry, the only optimal configuration consists of three directions at equal angles in a plane and $n-2$ pairs of opposite directions, orthogonal to the plane and to each other. The proof combines a structure theorem for these positive bases with elementary geometry. For $n=3$, the result recovers the fact that the triangular bipyramid is the best positive basis of five vectors.
+
+Summary: A positive basis of $\mathbb{R}^n$ has between $n+1$ and $2n$ elements inclusively.
 
 ## Adaptability-Aware Task and Motion Planning for Reliable Execution under Uncertainty
 URL: https://arxiv.org/abs/2612.35510v1
@@ -1204,14 +1204,6 @@ We prove oracle lower bounds for approximating fixed-point residuals of maps $\m
 
 Summary: We prove oracle lower bounds for approximating fixed-point residuals of maps $\mathbf{T}: [0,1]^d \to [0,1]^d$ that are nonexpansive in any fixed $\ell_p$ norm, namely, which satisfy $\|\mathbf{T}(\mathbf{x})-\mathbf{T}(\mathbf{y})\|_p \leq \|\mathbf{x}-\mathbf{y}\|_p$ for some $p \in [1,\infty]$.
 
-## Invisible solutions for Schrödinger and wave equations II. Geometric control
-URL: https://arxiv.org/abs/2612.30996v1
-Page: /papers/2612-30996/index.md
-
-We construct nontrivial solutions to the wave and Schrödinger equations, in bounded planar domains, which vanish for all times on a subdomain $ω$ satisfying the Geometric Control Condition (GCC) of Bardos-Lebeau-Rauch-Taylor. The equations have a potential with critical Gevrey regularity in time. The proof relies on $(i)$ similar solutions on the disk, constructed in the companion paper [FLL26], $(ii)$ a procedure to glue such solutions to a constant function, $(iii)$ a procedure for patching many such solutions altogether, $(iv)$ a geometric construction to prove that the union of sufficiently many well-chosen disjoint disks in a domain with non-trapping boundary satisfies GCC. This yields several geometric situations in which $ω$ satisfies GCC but the set of invisible solutions from $ω$ is not reduced to the trivial one, answering in particular an open question of Dehman-Gérard-Lebeau.
-
-Summary: The proof relies on $(i)$ similar solutions on the disk, constructed in the companion paper [FLL26], $(ii)$ a procedure to glue such solutions to a constant function, $(iii)$ a procedure for patching many such solutions altogether, $(iv)$ a geometric construction to prove that the union of sufficiently many well-chosen disjoint disks in a domain with non-trapping boundary satisfies GCC.
-
 ## Toward Disturbance Intelligence: Understanding, Reconstruction, and Utilization of Disturbances in Fixed-Wing Aircraft
 URL: https://arxiv.org/abs/2612.37564v1
 Page: /papers/2612-37564/index.md
@@ -1219,6 +1211,14 @@ Page: /papers/2612-37564/index.md
 A central question in control theory is how to reject disturbances. Because the same disturbance can hinder one task and help another, a broader question is which effects a controller should suppress and which it should exploit. This paper develops a framework for disturbance intelligence that integrates disturbance understanding, reconstruction and utilization for a class of discrete-time nonlinear multivariable systems. The observer estimates the difference between the equivalent disturbance acting on the system and the input that would produce the desired motion without control. The controller compensates only for this difference, allowing beneficial disturbance effects to contribute to reference tracking. The framework shows how to select sensors and represent disturbances so that this difference can be reconstructed even when disturbances and control inputs act through different channels. In fixed-wing aircraft simulations, the controller took advantage of favorable winds to reduce actuator demand while maintaining tracking accuracy.
 
 Summary: In fixed-wing aircraft simulations, the controller took advantage of favorable winds to reduce actuator demand while maintaining tracking accuracy.
+
+## Invisible solutions for Schrödinger and wave equations II. Geometric control
+URL: https://arxiv.org/abs/2612.30996v1
+Page: /papers/2612-30996/index.md
+
+We construct nontrivial solutions to the wave and Schrödinger equations, in bounded planar domains, which vanish for all times on a subdomain $ω$ satisfying the Geometric Control Condition (GCC) of Bardos-Lebeau-Rauch-Taylor. The equations have a potential with critical Gevrey regularity in time. The proof relies on $(i)$ similar solutions on the disk, constructed in the companion paper [FLL26], $(ii)$ a procedure to glue such solutions to a constant function, $(iii)$ a procedure for patching many such solutions altogether, $(iv)$ a geometric construction to prove that the union of sufficiently many well-chosen disjoint disks in a domain with non-trapping boundary satisfies GCC. This yields several geometric situations in which $ω$ satisfies GCC but the set of invisible solutions from $ω$ is not reduced to the trivial one, answering in particular an open question of Dehman-Gérard-Lebeau.
+
+Summary: The proof relies on $(i)$ similar solutions on the disk, constructed in the companion paper [FLL26], $(ii)$ a procedure to glue such solutions to a constant function, $(iii)$ a procedure for patching many such solutions altogether, $(iv)$ a geometric construction to prove that the union of sufficiently many well-chosen disjoint disks in a domain with non-trapping boundary satisfies GCC.
 
 ## CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models
 URL: https://arxiv.org/abs/2612.35237v1
@@ -1244,14 +1244,6 @@ Contact-rich interaction is central to physical assistance and close cooperation
 
 Summary: Across nine tasks with variation in body shape and initial pose, this combination increases success over online RL from 40% to 82% on two-contact tasks and from 20% to 69% on four-contact tasks.
 
-## A Big BARK for a TinyDog: Kinematic Instinct for Locomotion and Recovery
-URL: https://arxiv.org/abs/2612.37229v1
-Page: /papers/2612-37229/index.md
-
-We present BARK (Barlow Alignment and Rank Regularization for Joint Kinematics), a recurrent locomotion policy for TinyDog, a 12-degree-of-freedom quadruped that uses joint position feedback from encoders as its only source of measured robot state. We call the capability it targets kinematic instinct: inferring foot contact, body attitude, and ground height from joint-motion history without inertial, force, or exteroceptive sensing. During training, two privileged teachers distill kinematic instinct into representations of interaction history and local terrain. A Gated Recovery Residual (GRR) augments the frozen BARK policy, providing a learned recovery to stand back up. We deployed BARK+GRR on TinyDog's Raspberry Pi Zero 2 W without hardware fine-tuning. Across five starting postures, BARK alone recovered and resumed locomotion in 6 of 25 hardware trials, compared with 20 of 25 successful recovery trials for BARK+GRR. On hardware, root-mean-square velocity tracking errors were 0.113 m/s forward, 0.079 m/s laterally, and 0.461 rad/s in yaw. Additionally, experimentation on the policy features showed a learned representation that achieved 91.4% balanced accuracy on foot contact, projected gravity with a mean angular error of 3.9 degrees, and ground height beneath the body with a 3.6 mm mean absolute error. These results suggest that kinematic instinct is learned from a compact representation of joint-position history, enabling locomotion and recovery.
-
-Summary: We present BARK (Barlow Alignment and Rank Regularization for Joint Kinematics), a recurrent locomotion policy for TinyDog, a 12-degree-of-freedom quadruped that uses joint position feedback from encoders as its only source of measured robot state.
-
 ## Optimal Oracle Complexity across All Dimensions with Quadratic Work per Iteration
 URL: https://arxiv.org/abs/2612.37288v1
 Page: /papers/2612-37288/index.md
@@ -1259,6 +1251,14 @@ Page: /papers/2612-37288/index.md
 How many queries does convex minimization require when dimension and accuracy vary together? For an $L$-smooth convex function with a minimizer within distance $D$ of the start, let $K=D\sqrt{L/δ}$ for target error $δ$. We obtain matching bounds of order $1+n\log(1+K/n)$ for one plus the minimax query count. Under $μ$-strong convexity with $L/μ\ge2$, the dimension becomes $\min\{n,\sqrt{L/μ}\}$. A distribution on nested cubes gives the lower bounds for randomized algorithms receiving exact values and gradients. A deterministic cutting-plane method attains these rates with $O(n^2)$ arithmetic operations per internal iteration. We give corresponding results for separation and Lipschitz minimization, and analyze certificates, noisy cuts and exact value queries. For feasibility in $[-R,R]^n$ with target inradius $\varepsilon$, let $\ell=\log(R/\varepsilon)$. For $\ell\ge C_0\log n$, we propose a deterministic lower bound of $Ω(n^2\ell\min\{n,\ell\})$ on scalar work plus $n$ times the query count against a fixed separation oracle. With free preprocessing this online bound is tight. For $\ell\ge n$, the lower bound gives a partial resolution of the Jiang-Lee-Song-Wong conjecture in our scalar model.
 
 Summary: We obtain matching bounds of order $1+n\log(1+K/n)$ for one plus the minimax query count.
+
+## A Big BARK for a TinyDog: Kinematic Instinct for Locomotion and Recovery
+URL: https://arxiv.org/abs/2612.37229v1
+Page: /papers/2612-37229/index.md
+
+We present BARK (Barlow Alignment and Rank Regularization for Joint Kinematics), a recurrent locomotion policy for TinyDog, a 12-degree-of-freedom quadruped that uses joint position feedback from encoders as its only source of measured robot state. We call the capability it targets kinematic instinct: inferring foot contact, body attitude, and ground height from joint-motion history without inertial, force, or exteroceptive sensing. During training, two privileged teachers distill kinematic instinct into representations of interaction history and local terrain. A Gated Recovery Residual (GRR) augments the frozen BARK policy, providing a learned recovery to stand back up. We deployed BARK+GRR on TinyDog's Raspberry Pi Zero 2 W without hardware fine-tuning. Across five starting postures, BARK alone recovered and resumed locomotion in 6 of 25 hardware trials, compared with 20 of 25 successful recovery trials for BARK+GRR. On hardware, root-mean-square velocity tracking errors were 0.113 m/s forward, 0.079 m/s laterally, and 0.461 rad/s in yaw. Additionally, experimentation on the policy features showed a learned representation that achieved 91.4% balanced accuracy on foot contact, projected gravity with a mean angular error of 3.9 degrees, and ground height beneath the body with a 3.6 mm mean absolute error. These results suggest that kinematic instinct is learned from a compact representation of joint-position history, enabling locomotion and recovery.
+
+Summary: We present BARK (Barlow Alignment and Rank Regularization for Joint Kinematics), a recurrent locomotion policy for TinyDog, a 12-degree-of-freedom quadruped that uses joint position feedback from encoders as its only source of measured robot state.
 
 ## Simultaneous Estimation and Uncertainty Quantification for Physics-Constrained Machine Learning using Variational Inference
 URL: https://arxiv.org/abs/2612.35431v1
@@ -1284,14 +1284,6 @@ Contact-rich dexterous manipulation requires accurate geometric alignment and fi
 
 Summary: Contact-rich dexterous manipulation requires accurate geometric alignment and fine-grained multi-finger force regulation, yet single-view 3D policies suffer from hand self-occlusion and lack direct contact feedback.
 
-## From Dive to Rise: Motion-Driven Humanoid Goalkeeping with Diving Saves and Whole-Body Recovery
-URL: https://arxiv.org/abs/2612.35238v1
-Page: /papers/2612-35238/index.md
-
-Humanoid goalkeeping needs fast ball prediction, dynamic whole-body saves that may end on the ground, and a way back up for the next shot. We present a goalkeeping system for the Booster K1 humanoid that dives for hand-thrown balls, gets up after the dive, and hands over to walking, without motion capture and without a camera in the loop. A LiDAR behind the goal tracks the ball and three markers on the robot. A ballistic $χ^2$ test finds the moment the ball leaves the thrower's hand, and only then does a Kalman filter predict where and when the ball will cross the save plane; this avoids the metre-level errors caused by the in-hand acceleration. The save policy is trained with PPO in simulation on shots over the whole goal, uses an adversarial motion prior built from human goalkeeper dives, and sees only the IMU, its joints and the predicted crossing point. Replaying real commands in simulation showed that the real arms reach their targets 40-100 ms later than in simulation; fine-tuning with randomized action delay, arm inertia, arm friction and PD gains reduces the goals conceded in a simulator calibrated to this lag from 21-25 to 0-1 per 200 shots. The get-up policy is a sensor-only DAgger student of a privileged world-model tracking teacher that follows six human get-up clips; motion matching selects the clip and the start frame from any post-dive pose. Through the deployed program in simulation, the robot concedes one goal in 400 shots with the calibrated lag and stands up in all 60 save-and-get-up trials; on the real robot, it saves over 70% of live shots.
-
-Summary: We present a goalkeeping system for the Booster K1 humanoid that dives for hand-thrown balls, gets up after the dive, and hands over to walking, without motion capture and without a camera in the loop.
-
 ## Approximation of deterministic mean field games with state constraints
 URL: https://arxiv.org/abs/2612.37710v1
 Page: /papers/2612-37710/index.md
@@ -1299,6 +1291,14 @@ Page: /papers/2612-37710/index.md
 We develop a convergent, fully discrete scheme for time-dependent deterministic mean field games with state constraints. The scheme requires no structured spatial grid and applies to bounded domains with quasiconvex closures, including nonconvex domains with nonsmooth boundaries. By working directly with admissible trajectories, we prove uniform convergence of the discrete value functions and subsequential convergence of optimal trajectories without relying on a comparison principle for the constrained Hamilton-Jacobi equation. The entropy-regularized finite games admit equilibria, which are unique for separable costs under Lasry-Lions monotonicity. As the grids are refined and the entropy regularization vanishes at a suitable rate, the discrete equilibrium laws are relatively compact, and every limit is a constrained Lagrangian equilibrium. This also establishes existence for the continuous game. On convex domains, we prove uniqueness under a displacement monotonicity condition that allows for nonseparable running costs. The numerical tests include optimal motion along a cusp and an explicit equilibrium in which mass concentrates at the boundary.
 
 Summary: The numerical tests include optimal motion along a cusp and an explicit equilibrium in which mass concentrates at the boundary.
+
+## From Dive to Rise: Motion-Driven Humanoid Goalkeeping with Diving Saves and Whole-Body Recovery
+URL: https://arxiv.org/abs/2612.35238v1
+Page: /papers/2612-35238/index.md
+
+Humanoid goalkeeping needs fast ball prediction, dynamic whole-body saves that may end on the ground, and a way back up for the next shot. We present a goalkeeping system for the Booster K1 humanoid that dives for hand-thrown balls, gets up after the dive, and hands over to walking, without motion capture and without a camera in the loop. A LiDAR behind the goal tracks the ball and three markers on the robot. A ballistic $χ^2$ test finds the moment the ball leaves the thrower's hand, and only then does a Kalman filter predict where and when the ball will cross the save plane; this avoids the metre-level errors caused by the in-hand acceleration. The save policy is trained with PPO in simulation on shots over the whole goal, uses an adversarial motion prior built from human goalkeeper dives, and sees only the IMU, its joints and the predicted crossing point. Replaying real commands in simulation showed that the real arms reach their targets 40-100 ms later than in simulation; fine-tuning with randomized action delay, arm inertia, arm friction and PD gains reduces the goals conceded in a simulator calibrated to this lag from 21-25 to 0-1 per 200 shots. The get-up policy is a sensor-only DAgger student of a privileged world-model tracking teacher that follows six human get-up clips; motion matching selects the clip and the start frame from any post-dive pose. Through the deployed program in simulation, the robot concedes one goal in 400 shots with the calibrated lag and stands up in all 60 save-and-get-up trials; on the real robot, it saves over 70% of live shots.
+
+Summary: We present a goalkeeping system for the Booster K1 humanoid that dives for hand-thrown balls, gets up after the dive, and hands over to walking, without motion capture and without a camera in the loop.
 
 ## A Cross-Embodiment Agent for Humanoid Loco-Manipulation
 URL: https://arxiv.org/abs/2612.35138v1
@@ -1324,14 +1324,6 @@ The aim of the Single Container Loading Problem is to select and orthogonally ar
 
 Summary: The search temporarily permits infeasible solutions and progressively increases the penalties for constraint violations.
 
-## A Tropical Linear Approximation Framework and the Tropical Inversion Problem
-URL: https://arxiv.org/abs/2612.40768v1
-Page: /papers/2612-40768/index.md
-
-This paper presents a unified framework for several approximation problems involving data described by tropical mappings, viewed as vectors of tropical polynomials. At the center of the framework is the Tropical Inversion Problem (TIP). We first derive necessary conditions for exact solvability and identify several classes for which sufficient conditions can be established. We then show that a number of important problems can be reduced to TIP, including Bellman equations arising in dynamic programming, Tropical Matrix Factorization (TMF), and convex piecewise-linear fitting. After establishing that TIP is NP-hard, we develop several algorithms for approximate inversion. Numerical examples illustrate the theoretical results and the behavior of the proposed methods. Finally, we present some applications in latent road-network state estimation from noisy shortest-path measurements and recommendation systems.
-
-Summary: We then show that a number of important problems can be reduced to TIP, including Bellman equations arising in dynamic programming, Tropical Matrix Factorization (TMF), and convex piecewise-linear fitting.
-
 ## Data-Driven Sizing and Network Feasibility of Electric Regional Aircraft
 URL: https://arxiv.org/abs/2612.37420v1
 Page: /papers/2612-37420/index.md
@@ -1339,6 +1331,14 @@ Page: /papers/2612-37420/index.md
 Electric propulsion could reduce the environmental impact of short-haul air transport, but the low specific energy of current batteries remains the main obstacle to fully electric aircraft. This study examines how far battery-electric regional aircraft could serve Indian short-haul routes. We use 800 Automatic Dependent Surveillance-Broadcast (ADS-B) flight records from FlightRadar24 to model climb, cruise, and descent duration, cruise altitude, and rate of climb as functions of flight distance. These models give an operational mission for the ATR 72-600, which is compared with its reference mission in conventional and retrofit sizing. The ATR 72-600 and the Dornier 228 are then resized for their reference missions at the cruise range that maximizes the product of range and payload fraction. At a battery specific energy of 715 Wh/kg, an optimistic projection for around 2040, this range is about 549 km for the ATR 72-600 and 404 km for the Dornier 228, and the maximum take-off mass is about 76% and 45% higher than that of the conventional aircraft. With climb and descent included, the two aircraft can fly about 758 km and 477 km. Indian domestic routes shorter than 700 km make up 49% of all routes and carry 36% of the passengers, so many regional routes are within reach.
 
 Summary: Electric propulsion could reduce the environmental impact of short-haul air transport, but the low specific energy of current batteries remains the main obstacle to fully electric aircraft.
+
+## A Tropical Linear Approximation Framework and the Tropical Inversion Problem
+URL: https://arxiv.org/abs/2612.40768v1
+Page: /papers/2612-40768/index.md
+
+This paper presents a unified framework for several approximation problems involving data described by tropical mappings, viewed as vectors of tropical polynomials. At the center of the framework is the Tropical Inversion Problem (TIP). We first derive necessary conditions for exact solvability and identify several classes for which sufficient conditions can be established. We then show that a number of important problems can be reduced to TIP, including Bellman equations arising in dynamic programming, Tropical Matrix Factorization (TMF), and convex piecewise-linear fitting. After establishing that TIP is NP-hard, we develop several algorithms for approximate inversion. Numerical examples illustrate the theoretical results and the behavior of the proposed methods. Finally, we present some applications in latent road-network state estimation from noisy shortest-path measurements and recommendation systems.
+
+Summary: We then show that a number of important problems can be reduced to TIP, including Bellman equations arising in dynamic programming, Tropical Matrix Factorization (TMF), and convex piecewise-linear fitting.
 
 ## RoboVIF: Do Robots Follow What They Are Shown?
 URL: https://arxiv.org/abs/2612.35352v1
@@ -1364,14 +1364,6 @@ We introduce Geometry-Generalizable Generative Implicit Neural Representation (G
 
 Summary: We introduce Geometry-Generalizable Generative Implicit Neural Representation (G3INR) for reconstructing multiple flow fields on geometries unseen during training.
 
-## Acceptance of Autonomous Mobile and Humanoid Service Robots in Application Contexts: The Role of Trust, Perceived Safety, and Intention to Use
-URL: https://arxiv.org/abs/2612.40767v1
-Page: /papers/2612-40767/index.md
-
-Service robots are increasingly deployed in human-shared environments to provide orientation, information, and guidance. Their successful integration depends not only on technical performance, but also on human acceptance, particularly trust, perceived safety and security, and intention to use. This paper examines students' acceptance of autonomous mobile and humanoid service robots using a scenario-based online survey. A $2 \times 3$ within-subject design combined two robot types with three application contexts: a university campus, a railway station, and a hospital. Across all scenarios, the robots performed comparable orientation and guidance tasks while navigating autonomously in shared environments. The analysis included 58 complete student responses. Mobile service robots received significantly higher ratings than humanoid robots for trust and perceived safety and security. Application context also affected both constructs, with campus scenarios rated more positively than railway-station scenarios. No significant effects of robot type or context were found for intention to use. Trust showed the strongest positive association with intention to use, indicating that perceived reliability and predictability are central to students' willingness to interact with service robots. The findings highlight the importance of robot embodiment, contextual appropriateness, and trust-oriented design for service robots in public and semi-public environments.
-
-Summary: A $2 \times 3$ within-subject design combined two robot types with three application contexts: a university campus, a railway station, and a hospital.
-
 ## Measuring progress in embodied AI for autonomous scientific experimentation
 URL: https://arxiv.org/abs/2612.35038v1
 Page: /papers/2612-35038/index.md
@@ -1379,6 +1371,14 @@ Page: /papers/2612-35038/index.md
 Artificial intelligence advances scientific discovery along two disconnected tracks: computational AI scientists reasoning over literature and code, and self-driving laboratories built on bespoke automation. Can embodied agents execute a prescribed experiment and produce the evidence needed to answer its scientific question? Here we introduce LabAtlas, a physics-grounded benchmark of 45 reproducible simulated experiments across eight disciplines, pairing functional instruments, physical-chemical process models and diverse robots with independent verification. Evaluating eight frontier coding agents reveals a clear execution-evidence gap. The leading system completes 57.8% of protocols (26 of 45). On protocols requiring observations, 29.6% of trials meeting all object-handling and apparatus-control criteria lack at least one required observation. The gap persists in 20.0% of trials that also meet all applicable sample-processing criteria. Even trials with identical partial scores can differ in whether they yield the measurements needed to answer the scientific question. Pooling successes across all eight agents increases coverage from 26 to 29 protocols. Evaluating autonomous experimentation therefore requires tracking both the steps agents complete and the evidence their actions produce.
 
 Summary: Here we introduce LabAtlas, a physics-grounded benchmark of 45 reproducible simulated experiments across eight disciplines, pairing functional instruments, physical-chemical process models and diverse robots with independent verification.
+
+## Acceptance of Autonomous Mobile and Humanoid Service Robots in Application Contexts: The Role of Trust, Perceived Safety, and Intention to Use
+URL: https://arxiv.org/abs/2612.40767v1
+Page: /papers/2612-40767/index.md
+
+Service robots are increasingly deployed in human-shared environments to provide orientation, information, and guidance. Their successful integration depends not only on technical performance, but also on human acceptance, particularly trust, perceived safety and security, and intention to use. This paper examines students' acceptance of autonomous mobile and humanoid service robots using a scenario-based online survey. A $2 \times 3$ within-subject design combined two robot types with three application contexts: a university campus, a railway station, and a hospital. Across all scenarios, the robots performed comparable orientation and guidance tasks while navigating autonomously in shared environments. The analysis included 58 complete student responses. Mobile service robots received significantly higher ratings than humanoid robots for trust and perceived safety and security. Application context also affected both constructs, with campus scenarios rated more positively than railway-station scenarios. No significant effects of robot type or context were found for intention to use. Trust showed the strongest positive association with intention to use, indicating that perceived reliability and predictability are central to students' willingness to interact with service robots. The findings highlight the importance of robot embodiment, contextual appropriateness, and trust-oriented design for service robots in public and semi-public environments.
+
+Summary: A $2 \times 3$ within-subject design combined two robot types with three application contexts: a university campus, a railway station, and a hospital.
 
 ## Theory and simulation of polychromatic laser guide star return flux
 URL: https://arxiv.org/abs/2612.35026v1
