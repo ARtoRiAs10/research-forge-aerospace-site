@@ -5,7 +5,7 @@
       "id": "aerodynamics-cfd",
       "name": "Aerodynamics & CFD",
       "description": "Fluid dynamics, CFD methods, airfoils, wings and flow control.",
-      "count": 117,
+      "count": 130,
       "paper_ids": [
         "2612.30655",
         "2612.30665",
@@ -123,14 +123,27 @@
         "2612.41247",
         "2612.41369",
         "2612.41437",
-        "2612.41454"
+        "2612.41454",
+        "2612.44872",
+        "2612.44887",
+        "2612.44893",
+        "2612.44923",
+        "2612.44993",
+        "2612.45008",
+        "2612.45032",
+        "2612.45075",
+        "2612.45156",
+        "2612.45163",
+        "2612.45239",
+        "2612.45299",
+        "2612.45318"
       ]
     },
     {
       "id": "guidance-navigation-control",
       "name": "Guidance, Navigation & Control",
       "description": "GNC, state estimation, flight control, autopilots.",
-      "count": 118,
+      "count": 129,
       "paper_ids": [
         "2612.30655",
         "2612.30667",
@@ -249,14 +262,25 @@
         "2612.41247",
         "2612.41369",
         "2612.41437",
-        "2612.41454"
+        "2612.41454",
+        "2612.44872",
+        "2612.44887",
+        "2612.44893",
+        "2612.44923",
+        "2612.45008",
+        "2612.45032",
+        "2612.45075",
+        "2612.45170",
+        "2612.45193",
+        "2612.45299",
+        "2612.45318"
       ]
     },
     {
       "id": "orbital-mechanics",
       "name": "Orbital Mechanics",
       "description": "Astrodynamics, orbit determination, transfer design, constellation.",
-      "count": 14,
+      "count": 15,
       "paper_ids": [
         "2612.30673",
         "2612.30900",
@@ -271,14 +295,15 @@
         "2612.40685",
         "2612.40859",
         "2612.41146",
-        "2612.41454"
+        "2612.41454",
+        "2612.45146"
       ]
     },
     {
       "id": "structures-composites",
       "name": "Structures & Composites",
       "description": "Lightweight structures, composite materials, aeroelasticity, fatigue.",
-      "count": 21,
+      "count": 22,
       "paper_ids": [
         "2612.30640",
         "2612.30665",
@@ -300,14 +325,15 @@
         "2612.39377",
         "2612.39663",
         "2612.40685",
-        "2612.41369"
+        "2612.41369",
+        "2612.45163"
       ]
     },
     {
       "id": "uav-autonomy",
       "name": "UAV & Autonomy",
       "description": "Unmanned aerial vehicles, planning, perception and multi-agent autonomy.",
-      "count": 36,
+      "count": 38,
       "paper_ids": [
         "2612.30655",
         "2612.30665",
@@ -344,27 +370,30 @@
         "2612.39707",
         "2612.40767",
         "2612.41132",
-        "2612.41437"
+        "2612.41437",
+        "2612.44993",
+        "2612.45193"
       ]
     },
     {
       "id": "space-systems",
       "name": "Space Systems",
       "description": "Spacecraft systems, propulsion, thermal, operations and mission design.",
-      "count": 5,
+      "count": 6,
       "paper_ids": [
         "2612.30835",
         "2612.31039",
         "2612.37317",
         "2612.37420",
-        "2612.40859"
+        "2612.40859",
+        "2612.45163"
       ]
     },
     {
       "id": "hypersonics",
       "name": "Hypersonics",
       "description": "High-speed flows, scramjets, thermal protection and reentry.",
-      "count": 11,
+      "count": 14,
       "paper_ids": [
         "2612.30814",
         "2612.30883",
@@ -376,14 +405,17 @@
         "2612.37721",
         "2612.39173",
         "2612.39390",
-        "2612.39639"
+        "2612.39639",
+        "2612.44872",
+        "2612.44923",
+        "2612.45032"
       ]
     },
     {
       "id": "aeroacoustics",
       "name": "Aeroacoustics",
       "description": "Noise generation and propagation from aerodynamic flows and rotors.",
-      "count": 25,
+      "count": 27,
       "paper_ids": [
         "2612.30695",
         "2612.30973",
@@ -409,14 +441,16 @@
         "2612.39377",
         "2612.39524",
         "2612.39558",
-        "2612.40852"
+        "2612.40852",
+        "2612.44890",
+        "2612.45008"
       ]
     },
     {
       "id": "ml-flight-dynamics",
       "name": "ML for Flight Dynamics",
       "description": "Learned surrogates, system identification and RL for aerospace dynamics.",
-      "count": 24,
+      "count": 27,
       "paper_ids": [
         "2612.30665",
         "2612.30673",
@@ -441,7 +475,10 @@
         "2612.39249",
         "2612.39707",
         "2612.41132",
-        "2612.41437"
+        "2612.41437",
+        "2612.44993",
+        "2612.45008",
+        "2612.45163"
       ]
     }
   ]

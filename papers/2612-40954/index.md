@@ -4,7 +4,7 @@
 - Authors: Yichong Zhang, Jiayi Qian, Yanxiang Zhu, Zizhuo Wang, Jason Jabbour, Zishen Wan
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #42 · Score: 0.2986
+- Rank: #58 · Score: 0.2950
 - Topics: Guidance, Navigation & Control, Aerodynamics & CFD
 
 ## Abstract

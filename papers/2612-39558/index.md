@@ -4,7 +4,7 @@
 - Authors: Liviu Aolaritei, Benjamin Dupuis, Maxime Haddouche, Patrick Rebeschini
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #28 · Score: 0.3157
+- Rank: #38 · Score: 0.3122
 - Topics: Aerodynamics & CFD, Aeroacoustics
 
 ## Abstract

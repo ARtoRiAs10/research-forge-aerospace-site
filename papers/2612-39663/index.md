@@ -4,7 +4,7 @@
 - Authors: Shuchismita Biswas, Antos C. Varghese, Sameer Nekkalapu, Brett Ross
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #41 · Score: 0.2986
+- Rank: #57 · Score: 0.2951
 - Topics: Guidance, Navigation & Control, Aerodynamics & CFD, Structures & Composites
 
 ## Abstract

@@ -2,7 +2,7 @@
 
 Unmanned aerial vehicles, planning, perception and multi-agent autonomy.
 
-- [AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation](/research-forge-aerospace-site/papers/2612-30655/index.md) — score 0.376
+- [AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation](/research-forge-aerospace-site/papers/2612-30655/index.md) — score 0.373
 - [REPEAT: A Real-World Evaluation Platform for Extensive Autonomous Trials](/research-forge-aerospace-site/papers/2612-30665/index.md) — score 0.293
 - [Do World-Action Models Need Dense World Context? Progressive Sparse Forcing for Action DiTs](/research-forge-aerospace-site/papers/2612-30683/index.md) — score 0.292
 - [ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing](/research-forge-aerospace-site/papers/2612-30834/index.md) — score 0.280
@@ -16,7 +16,7 @@ Unmanned aerial vehicles, planning, perception and multi-agent autonomy.
 - [A Multi-Compartment Pickup and Delivery Problem: Parallel and Reinforcement Learning-Guided ALNS Approach](/research-forge-aerospace-site/papers/2612-31324/index.md) — score 0.286
 - [AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning](/research-forge-aerospace-site/papers/2612-31345/index.md) — score 0.275
 - [Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis](/research-forge-aerospace-site/papers/2612-31359/index.md) — score 0.273
-- [AgriVFMBench: Are Vision Foundation Models Ready for Agricultural Robots in the Field?](/research-forge-aerospace-site/papers/2612-35027/index.md) — score 0.346
+- [AgriVFMBench: Are Vision Foundation Models Ready for Agricultural Robots in the Field?](/research-forge-aerospace-site/papers/2612-35027/index.md) — score 0.342
 - [Measuring progress in embodied AI for autonomous scientific experimentation](/research-forge-aerospace-site/papers/2612-35038/index.md) — score 0.284
 - [Preparing for Humanoid Robot Integration in Construction Sites: Autonomy, Operational Integration, and Safety Management](/research-forge-aerospace-site/papers/2612-35051/index.md) — score 0.286
 - [Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration](/research-forge-aerospace-site/papers/2612-35284/index.md) — score 0.286
@@ -29,12 +29,14 @@ Unmanned aerial vehicles, planning, perception and multi-agent autonomy.
 - [Multimodal Unstructured Drive (MUDrive)](/research-forge-aerospace-site/papers/2612-37446/index.md) — score 0.294
 - [CooperTrace: Cooperative Multi-Modal End-to-End Motion Prediction via V2X Communication](/research-forge-aerospace-site/papers/2612-37560/index.md) — score 0.290
 - [Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction](/research-forge-aerospace-site/papers/2612-37736/index.md) — score 0.292
-- [Learning Multi-Style and Terrain-Aware Humanoid Locomotion via Adaptive Imitated Motion Primitives](/research-forge-aerospace-site/papers/2612-39146/index.md) — score 0.305
-- [Exploiting Continuous and Morphological Symmetries for Learning Quadrotor Dynamics](/research-forge-aerospace-site/papers/2612-39153/index.md) — score 0.411
-- [DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models](/research-forge-aerospace-site/papers/2612-39173/index.md) — score 0.379
+- [Learning Multi-Style and Terrain-Aware Humanoid Locomotion via Adaptive Imitated Motion Primitives](/research-forge-aerospace-site/papers/2612-39146/index.md) — score 0.302
+- [Exploiting Continuous and Morphological Symmetries for Learning Quadrotor Dynamics](/research-forge-aerospace-site/papers/2612-39153/index.md) — score 0.407
+- [DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models](/research-forge-aerospace-site/papers/2612-39173/index.md) — score 0.376
 - [DashFORL: Stabilizing and Accelerating Contact-Rich First-Order Reinforcement Learning](/research-forge-aerospace-site/papers/2612-39249/index.md) — score 0.293
-- [CPS-Aware Robustness Evaluation of Camera Perception in Autonomous Driving](/research-forge-aerospace-site/papers/2612-39590/index.md) — score 0.301
-- [Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance](/research-forge-aerospace-site/papers/2612-39707/index.md) — score 0.405
+- [CPS-Aware Robustness Evaluation of Camera Perception in Autonomous Driving](/research-forge-aerospace-site/papers/2612-39590/index.md) — score 0.297
+- [Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance](/research-forge-aerospace-site/papers/2612-39707/index.md) — score 0.402
 - [Acceptance of Autonomous Mobile and Humanoid Service Robots in Application Contexts: The Role of Trust, Perceived Safety, and Intention to Use](/research-forge-aerospace-site/papers/2612-40767/index.md) — score 0.283
 - [COLD: Correcting Open-Loop Dexterous Trajectories from Reinforcement Learning with LLMs and Human Feedback](/research-forge-aerospace-site/papers/2612-41132/index.md) — score 0.287
-- [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](/research-forge-aerospace-site/papers/2612-41437/index.md) — score 0.424
+- [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](/research-forge-aerospace-site/papers/2612-41437/index.md) — score 0.420
+- [PACT: Learning Perceptive Humanoid Traversal through Contact and Path Composition](/research-forge-aerospace-site/papers/2612-44993/index.md) — score 0.298
+- [ORA: A Controlled Study of Scaffolding and Action Abstraction for Open Robot-Use Agents](/research-forge-aerospace-site/papers/2612-45193/index.md) — score 0.399
