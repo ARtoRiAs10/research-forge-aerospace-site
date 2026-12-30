@@ -4,7 +4,7 @@
 - Authors: A. Molaeinezhad, M. Riello, N. A. Walton, R. Daniels, F. De Angeli, E. A. González-Solares, D. Bressan, G. D'Ago, L. Smith, T. Whitmarsh, P. Burgess
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #31 · Score: 0.3225
+- Rank: #38 · Score: 0.3191
 - Topics: Guidance, Navigation & Control, Aerodynamics & CFD, Structures & Composites
 
 ## Abstract

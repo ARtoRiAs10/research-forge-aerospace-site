@@ -4,7 +4,7 @@
 - Authors: Yi Zhang, Linseng Zhang, Xiqiao Xiong, Xiang Fan, Hongwei Du
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #18 · Score: 0.3649
+- Rank: #20 · Score: 0.3613
 - Topics: Aerodynamics & CFD
 
 ## Abstract

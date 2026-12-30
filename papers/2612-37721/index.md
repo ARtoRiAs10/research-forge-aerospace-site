@@ -4,7 +4,7 @@
 - Authors: Alejandro O. Chara, Sara E. Purdue, Elizabeth R. Lucas, Robert J. Webster, Lara F. Harvey
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #46 · Score: 0.3069
+- Rank: #55 · Score: 0.3035
 - Topics: Hypersonics
 
 ## Abstract

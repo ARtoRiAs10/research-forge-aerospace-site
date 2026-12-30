@@ -4,7 +4,7 @@
 - Authors: Duo Xu, Yilun Guan, Peter G. Martin, Joshua S. Speagle, Ye Zhu
 - Published: 2026-12-28 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #5 · Score: 0.3931
+- Rank: #7 · Score: 0.3893
 - Topics: Aerodynamics & CFD, Aeroacoustics, Guidance, Navigation & Control, ML for Flight Dynamics
 
 ## Abstract

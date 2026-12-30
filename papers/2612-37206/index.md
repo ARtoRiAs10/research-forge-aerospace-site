@@ -4,7 +4,7 @@
 - Authors: Chen Lin, Hongwei Wang, Yiyang Tu, Jiacheng Zhou, Shuangkang Fang, Bin Li
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #13 · Score: 0.3706
+- Rank: #15 · Score: 0.3671
 - Topics: Guidance, Navigation & Control, Aerodynamics & CFD
 
 ## Abstract

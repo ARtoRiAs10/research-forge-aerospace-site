@@ -4,7 +4,7 @@
 - Authors: Nguyen Nhat Huy, Doan Quang Tien
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #42 · Score: 0.3091
+- Rank: #50 · Score: 0.3055
 - Topics: Orbital Mechanics
 
 ## Abstract

@@ -4,7 +4,7 @@
 - Authors: Dmitrii Korotaev, Ilya Rogatov, Mikhail Sadovskiy, Alina Tomkevich, Anna Antipova, Artem Tarasov, Anna Shabanova
 - Published: 2026-12-28 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #47 · Score: 0.3064
+- Rank: #57 · Score: 0.3026
 - Topics: Aerodynamics & CFD, Guidance, Navigation & Control
 
 ## Abstract

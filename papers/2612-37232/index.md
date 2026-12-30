@@ -4,7 +4,7 @@
 - Authors: Ruotong Wang
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #21 · Score: 0.3494
+- Rank: #23 · Score: 0.3460
 - Topics: Guidance, Navigation & Control, Aerodynamics & CFD
 
 ## Abstract

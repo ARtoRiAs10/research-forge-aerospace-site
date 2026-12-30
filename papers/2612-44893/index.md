@@ -4,7 +4,7 @@
 - Authors: Qichao Wang, Daoyu Dong
 - Published: 2026-12-28 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #26 · Score: 0.3318
+- Rank: #30 · Score: 0.3281
 - Topics: Guidance, Navigation & Control, Aerodynamics & CFD
 
 ## Abstract
