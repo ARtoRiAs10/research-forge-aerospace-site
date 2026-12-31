@@ -4,7 +4,7 @@
 - Authors: Tingwei Chen, Yunxiao Shi, Pengshuo Li, Yingqi Wang, Min Xu
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #47 · Score: 0.3083
+- Rank: #59 · Score: 0.3048
 - Topics: Guidance, Navigation & Control, Aerodynamics & CFD
 
 ## Abstract

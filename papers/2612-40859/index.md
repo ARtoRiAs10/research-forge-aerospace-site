@@ -4,7 +4,7 @@
 - Authors: Raj Thilak Rajan, Jasmina Lazendic-Galloway, Richard Heusdens, Mark J. Bentum
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #45 · Score: 0.3092
+- Rank: #57 · Score: 0.3057
 - Topics: Guidance, Navigation & Control, Aerodynamics & CFD, Orbital Mechanics, Space Systems
 
 ## Abstract

@@ -4,7 +4,11 @@
     "datasets": [
       {
         "name": "MATH",
-        "count": 26
+        "count": 29
+      },
+      {
+        "name": "AG News",
+        "count": 1
       },
       {
         "name": "DR2full",
@@ -24,6 +28,10 @@
       },
       {
         "name": "MNIST",
+        "count": 1
+      },
+      {
+        "name": "MOVi",
         "count": 1
       },
       {

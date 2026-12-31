@@ -4,7 +4,7 @@
 - Authors: Haobo Li, Yanhong Zeng, Zeyu Lou, ZePeng Lin, Haoran Qian, Qin Zhao, Zhihao Xie, Zhipeng Zhang
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #12 · Score: 0.3723
+- Rank: #15 · Score: 0.3689
 - Topics: Aerodynamics & CFD, UAV & Autonomy, ML for Flight Dynamics, Hypersonics
 
 ## Abstract

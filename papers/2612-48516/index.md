@@ -1,0 +1,16 @@
+# Minimax Universal Encoder Libraries
+
+- Paper: [2612.48516](https://arxiv.org/abs/2612.48516v1)
+- Authors: Dier Tang, Zhekai Liu, Jiaxu Zhou, Xinjie Yuan
+- Published: 2026-12-30 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+The same data often serve many downstream tasks, yet under a limited information budget, an encoder trained for one task may discard information that another needs. We study universal encoder libraries, which hold a small number of encoders and use the best one when the task is revealed. Our objective is to minimize the worst-case excess log loss across tasks. Before training any encoder, we group the tasks by a sharing cost that bounds the added loss, and bound the number of encoders needed. Each encoder is then computed by linear programming with a provably vanishing optimality gap. A new task can reuse an encoder with a guaranteed probability. Otherwise, reweighting what the library has learned can serve exponentially more tasks than the encoders alone. Fine-tuning is needed only when both fail, and for i.i.d. tasks, the $n$-th new task requires it with probability $o(1/n)$ under a mild condition. Simulations validate our main theorems and closely match the theoretical predictions. On image and census data, our method reaches every target loss with the fewest encoders, on average $30\%$ and $26\%$ fewer than the best existing method. It serves $88\%$ of the new tasks without changing the library.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

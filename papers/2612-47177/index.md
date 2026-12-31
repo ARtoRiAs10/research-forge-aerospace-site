@@ -4,7 +4,7 @@
 - Authors: Anastasis Kratsios, Chong Liu, Giulia Livieri, Philipp Schmocker
 - Published: 2026-12-29 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #27 · Score: 0.3374
+- Rank: #32 · Score: 0.3337
 - Topics: Guidance, Navigation & Control, UAV & Autonomy, ML for Flight Dynamics
 
 ## Abstract

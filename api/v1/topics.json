@@ -5,7 +5,7 @@
       "id": "aerodynamics-cfd",
       "name": "Aerodynamics & CFD",
       "description": "Fluid dynamics, CFD methods, airfoils, wings and flow control.",
-      "count": 136,
+      "count": 145,
       "paper_ids": [
         "2612.30655",
         "2612.30665",
@@ -142,14 +142,23 @@
         "2612.47107",
         "2612.47108",
         "2612.47123",
-        "2612.47124"
+        "2612.47124",
+        "2612.48558",
+        "2612.48625",
+        "2612.48653",
+        "2612.48733",
+        "2612.48785",
+        "2612.49009",
+        "2612.49112",
+        "2612.49139",
+        "2612.49142"
       ]
     },
     {
       "id": "guidance-navigation-control",
       "name": "Guidance, Navigation & Control",
       "description": "GNC, state estimation, flight control, autopilots.",
-      "count": 135,
+      "count": 142,
       "paper_ids": [
         "2612.30655",
         "2612.30667",
@@ -285,14 +294,21 @@
         "2612.46933",
         "2612.47108",
         "2612.47124",
-        "2612.47177"
+        "2612.47177",
+        "2612.48558",
+        "2612.48619",
+        "2612.48625",
+        "2612.48653",
+        "2612.48733",
+        "2612.49009",
+        "2612.49119"
       ]
     },
     {
       "id": "orbital-mechanics",
       "name": "Orbital Mechanics",
       "description": "Astrodynamics, orbit determination, transfer design, constellation.",
-      "count": 18,
+      "count": 19,
       "paper_ids": [
         "2612.30673",
         "2612.30900",
@@ -311,14 +327,15 @@
         "2612.45146",
         "2612.46481",
         "2612.46865",
-        "2612.46950"
+        "2612.46950",
+        "2612.49139"
       ]
     },
     {
       "id": "structures-composites",
       "name": "Structures & Composites",
       "description": "Lightweight structures, composite materials, aeroelasticity, fatigue.",
-      "count": 24,
+      "count": 26,
       "paper_ids": [
         "2612.30640",
         "2612.30665",
@@ -343,14 +360,16 @@
         "2612.41369",
         "2612.45163",
         "2612.46933",
-        "2612.47108"
+        "2612.47108",
+        "2612.48733",
+        "2612.48790"
       ]
     },
     {
       "id": "uav-autonomy",
       "name": "UAV & Autonomy",
       "description": "Unmanned aerial vehicles, planning, perception and multi-agent autonomy.",
-      "count": 42,
+      "count": 43,
       "paper_ids": [
         "2612.30655",
         "2612.30665",
@@ -393,7 +412,8 @@
         "2612.46828",
         "2612.47123",
         "2612.47170",
-        "2612.47177"
+        "2612.47177",
+        "2612.49009"
       ]
     },
     {
@@ -415,7 +435,7 @@
       "id": "hypersonics",
       "name": "Hypersonics",
       "description": "High-speed flows, scramjets, thermal protection and reentry.",
-      "count": 15,
+      "count": 16,
       "paper_ids": [
         "2612.30814",
         "2612.30883",
@@ -431,7 +451,8 @@
         "2612.44872",
         "2612.44923",
         "2612.45032",
-        "2612.46950"
+        "2612.46950",
+        "2612.49112"
       ]
     },
     {
@@ -474,7 +495,7 @@
       "id": "ml-flight-dynamics",
       "name": "ML for Flight Dynamics",
       "description": "Learned surrogates, system identification and RL for aerospace dynamics.",
-      "count": 31,
+      "count": 33,
       "paper_ids": [
         "2612.30665",
         "2612.30673",
@@ -506,7 +527,9 @@
         "2612.46828",
         "2612.46933",
         "2612.46950",
-        "2612.47177"
+        "2612.47177",
+        "2612.48790",
+        "2612.49119"
       ]
     }
   ]

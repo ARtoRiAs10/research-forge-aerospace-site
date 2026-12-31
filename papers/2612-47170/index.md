@@ -4,7 +4,7 @@
 - Authors: Dongda Li, Senem Velipasalar
 - Published: 2026-12-29 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #5 · Score: 0.3942
+- Rank: #7 · Score: 0.3905
 - Topics: UAV & Autonomy
 
 ## Abstract

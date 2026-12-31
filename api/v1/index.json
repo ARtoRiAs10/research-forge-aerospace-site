@@ -2,14 +2,14 @@
   "name": "Research Forge — Aerospace",
   "domain": "aerospace",
   "description": "Aerospace research: aerodynamics and CFD, guidance/navigation/control, orbital mechanics, structures and composites, UAV autonomy, space systems, hypersonics, aeroacoustics, and machine learning for flight dynamics.",
-  "updated": "2026-12-30",
-  "build": "2026-12-30T14:22:35.918932+00:00",
+  "updated": "2026-12-31",
+  "build": "2026-12-31T14:38:02.633629+00:00",
   "counts": {
-    "papers": 428,
+    "papers": 488,
     "topics": 9,
-    "prototypes": 14,
+    "prototypes": 15,
     "issues": 2,
-    "repos": 24
+    "repos": 27
   },
   "endpoints": {
     "papers": "/research-forge-aerospace-site/api/v1/papers.json",

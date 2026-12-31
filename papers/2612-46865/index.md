@@ -4,7 +4,7 @@
 - Authors: You Wu, Jiao Li, Chao Liu
 - Published: 2026-12-29 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #28 · Score: 0.3343
+- Rank: #33 · Score: 0.3305
 - Topics: Aerodynamics & CFD, Orbital Mechanics, Guidance, Navigation & Control
 
 ## Abstract

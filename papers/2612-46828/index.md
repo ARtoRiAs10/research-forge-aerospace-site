@@ -4,7 +4,7 @@
 - Authors: Zijun Chen, Shengbo Wang, Zaiwei Chen, Nian Si
 - Published: 2026-12-29 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #39 · Score: 0.3178
+- Rank: #49 · Score: 0.3140
 - Topics: Guidance, Navigation & Control, ML for Flight Dynamics, UAV & Autonomy
 
 ## Abstract

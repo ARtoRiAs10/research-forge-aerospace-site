@@ -15,14 +15,16 @@ Lightweight structures, composite materials, aeroelasticity, fatigue.
 - [Sharing the Sidewalk by Design: Exploring Universal Design Principles for Last-Mile Delivery Robots with and for People of Diverse Abilities](/research-forge-aerospace-site/papers/2612-35364/index.md) — score 0.283
 - [AgenDexGrasp: Universal Dexterous Grasping with Agent-Learned Skills](/research-forge-aerospace-site/papers/2612-37328/index.md) — score 0.294
 - [Multimodal Unstructured Drive (MUDrive)](/research-forge-aerospace-site/papers/2612-37446/index.md) — score 0.294
-- [Conditional Gradient Methods with Weighted Averaged Gradients for Multiobjective Optimization](/research-forge-aerospace-site/papers/2612-37490/index.md) — score 0.307
+- [Conditional Gradient Methods with Weighted Averaged Gradients for Multiobjective Optimization](/research-forge-aerospace-site/papers/2612-37490/index.md) — score 0.303
 - [Approximation of deterministic mean field games with state constraints](/research-forge-aerospace-site/papers/2612-37710/index.md) — score 0.285
-- [CAMSPER: a governed agentic AI platform for data-intensive science](/research-forge-aerospace-site/papers/2612-39236/index.md) — score 0.319
+- [CAMSPER: a governed agentic AI platform for data-intensive science](/research-forge-aerospace-site/papers/2612-39236/index.md) — score 0.316
 - [Multi-Stage Data Center-Grid Co-Expansion with Interacting Decision-Dependent Uncertainties](/research-forge-aerospace-site/papers/2612-39336/index.md) — score 0.293
 - [Physics-Guided Wind Power Forecasting With Causal State Reconstruction Under Structured SCADA Outages](/research-forge-aerospace-site/papers/2612-39377/index.md) — score 0.296
 - [Screening Generator Exposure to Oscillating Data Center Loads: A Power Fluctuation Distribution Metric and Its Validity Limits](/research-forge-aerospace-site/papers/2612-39663/index.md) — score 0.295
-- [GUIBRUSHR - A comprehensive tool to characterize exoplanet atmospheres at different spectroscopic resolutions and with a multi-instrument approach](/research-forge-aerospace-site/papers/2612-40685/index.md) — score 0.321
+- [GUIBRUSHR - A comprehensive tool to characterize exoplanet atmospheres at different spectroscopic resolutions and with a multi-instrument approach](/research-forge-aerospace-site/papers/2612-40685/index.md) — score 0.317
 - [Flame-Wall Interaction of Lean Hydrogen Flames in Laminar Boundary Layers at Elevated Pressures](/research-forge-aerospace-site/papers/2612-41369/index.md) — score 0.302
 - [Benchmarking Methods for Linearizing BESS Degradation for Microgrids Optimal Operation](/research-forge-aerospace-site/papers/2612-45163/index.md) — score 0.300
-- [Neural Network Programming Across Architectures and Modalities](/research-forge-aerospace-site/papers/2612-46933/index.md) — score 0.391
+- [Neural Network Programming Across Architectures and Modalities](/research-forge-aerospace-site/papers/2612-46933/index.md) — score 0.387
 - [Time-optimal control of a rubber curing model](/research-forge-aerospace-site/papers/2612-47108/index.md) — score 0.303
+- [Optimal fillings and the $Γ$-limit of light structures](/research-forge-aerospace-site/papers/2612-48733/index.md) — score 0.327
+- [Heuristics Written by Language Models Rival Foundation Models for Galaxy Morphology](/research-forge-aerospace-site/papers/2612-48790/index.md) — score 0.383

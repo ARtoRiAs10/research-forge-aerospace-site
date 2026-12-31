@@ -4,7 +4,7 @@
 - Authors: Ian Tice
 - Published: 2026-12-29 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #31 · Score: 0.3265
+- Rank: #39 · Score: 0.3228
 - Topics: Aerodynamics & CFD
 
 ## Abstract

@@ -4,7 +4,7 @@
 - Authors: Henrique Reggiani, Roque Ruiz-Carmona, Vinicius Placco, Jeong-Eun Heo, Cinthya Rodriguez, Manuel Gomez-Jimenez, Emily Deibert, Eder Martioli, Venu Kalari, Joanna Thomas-Osip
 - Published: 2026-12-28 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #36 · Score: 0.3217
+- Rank: #45 · Score: 0.3180
 - Topics: Aeroacoustics
 
 ## Abstract

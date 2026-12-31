@@ -1,0 +1,16 @@
+# A semismooth Newton method with spectral correction for sparse nonlinear semidefinite programming
+
+- Paper: [2612.48822](https://arxiv.org/abs/2612.48822v1)
+- Authors: Hongjie Lin, Ziyan Luo, Shenglong Zhou
+- Published: 2026-12-30 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+We develop a semismooth Newton method with spectral correction for sparse nonlinear semidefinite programs. When the sparsity budget is slack, the same projected vector can correspond to several index sets, each defining a different Newton system. The method solves only one such system per iteration. We show that a primal-dual pair satisfies strong $τ$-Lagrangian stationarity if and only if it solves the Lagrangian equations for every index set admissible at that pair. We choose a generalized derivative of the positive semidefinite projector that vanishes on the zero-eigenspace block. Only the resulting element of each system's Bouligand Jacobian needs to be nonsingular. Under restricted constraint nondegeneracy on the support, a restricted weak second-order condition ensures that all these selected elements are nonsingular at the common zero. At a local minimizer satisfying the same nondegeneracy assumption, this second-order condition is also necessary. Spectral correction can change the ordering used in hard thresholding, so we apply it before selecting the indices. For a fixed positive correction radius below the spectral gap at the solution, the two restricted conditions yield a uniform bound on the inverses of the selected Newton matrices at nearby corrected points. With zero stopping tolerance, the corrected iterates converge locally Q-superlinearly for any sequence of admissible index sets. Convergence is Q-quadratic if the second derivatives are locally Lipschitz and the forcing exponent is one. Numerical experiments examine the effect of spectral correction and compare the method with existing solvers on sparse matrix approximation and sensor activation problems.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

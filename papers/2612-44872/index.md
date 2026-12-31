@@ -4,7 +4,7 @@
 - Authors: Zhiyi Cheng, Shun Cheng
 - Published: 2026-12-28 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #32 · Score: 0.3262
+- Rank: #41 · Score: 0.3225
 - Topics: Guidance, Navigation & Control, Hypersonics, Aerodynamics & CFD
 
 ## Abstract

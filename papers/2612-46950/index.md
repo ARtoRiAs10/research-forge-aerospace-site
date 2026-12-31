@@ -4,7 +4,7 @@
 - Authors: Samik Mitra, Aniket Nath, Ramananda Santra
 - Published: 2026-12-29 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #34 · Score: 0.3248
+- Rank: #43 · Score: 0.3210
 - Topics: Aerodynamics & CFD, ML for Flight Dynamics, Hypersonics, Orbital Mechanics
 
 ## Abstract

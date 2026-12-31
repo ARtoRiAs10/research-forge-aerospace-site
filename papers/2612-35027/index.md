@@ -4,7 +4,7 @@
 - Authors: Vasileios Tzouras, Paraskevas Pegios, Lazaros Nalpantidis
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #26 · Score: 0.3391
+- Rank: #31 · Score: 0.3358
 - Topics: UAV & Autonomy, Aerodynamics & CFD
 
 ## Abstract
