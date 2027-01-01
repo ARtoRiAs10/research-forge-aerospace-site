@@ -4,7 +4,7 @@
 - Authors: Sida He
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #6 · Score: 0.3906
+- Rank: #8 · Score: 0.3869
 - Topics: Guidance, Navigation & Control, Aerodynamics & CFD
 
 ## Abstract

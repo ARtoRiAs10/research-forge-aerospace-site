@@ -24,7 +24,10 @@ Lightweight structures, composite materials, aeroelasticity, fatigue.
 - [GUIBRUSHR - A comprehensive tool to characterize exoplanet atmospheres at different spectroscopic resolutions and with a multi-instrument approach](/research-forge-aerospace-site/papers/2612-40685/index.md) — score 0.317
 - [Flame-Wall Interaction of Lean Hydrogen Flames in Laminar Boundary Layers at Elevated Pressures](/research-forge-aerospace-site/papers/2612-41369/index.md) — score 0.302
 - [Benchmarking Methods for Linearizing BESS Degradation for Microgrids Optimal Operation](/research-forge-aerospace-site/papers/2612-45163/index.md) — score 0.300
-- [Neural Network Programming Across Architectures and Modalities](/research-forge-aerospace-site/papers/2612-46933/index.md) — score 0.387
+- [Neural Network Programming Across Architectures and Modalities](/research-forge-aerospace-site/papers/2612-46933/index.md) — score 0.384
 - [Time-optimal control of a rubber curing model](/research-forge-aerospace-site/papers/2612-47108/index.md) — score 0.303
-- [Optimal fillings and the $Γ$-limit of light structures](/research-forge-aerospace-site/papers/2612-48733/index.md) — score 0.327
-- [Heuristics Written by Language Models Rival Foundation Models for Galaxy Morphology](/research-forge-aerospace-site/papers/2612-48790/index.md) — score 0.383
+- [Optimal fillings and the $Γ$-limit of light structures](/research-forge-aerospace-site/papers/2612-48733/index.md) — score 0.323
+- [Heuristics Written by Language Models Rival Foundation Models for Galaxy Morphology](/research-forge-aerospace-site/papers/2612-48790/index.md) — score 0.379
+- [Optimal Oracle Complexity of Saddle-Point Problems with Nonlinear Coupling](/research-forge-aerospace-site/papers/2612-50851/index.md) — score 0.381
+- [Learning to Remove Interstellar Emission via Latent Space Alignment](/research-forge-aerospace-site/papers/2612-51035/index.md) — score 0.317
+- [Derived rigid bodies in global-coordinate multibody DAEs: hybrid relative-coordinate embedding and single-sweep analytical RNEA linearization](/research-forge-aerospace-site/papers/2612-51133/index.md) — score 0.346

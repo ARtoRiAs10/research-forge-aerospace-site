@@ -4,20 +4,27 @@
     {
       "week": "2026-W53",
       "title": "Weekly Letter — 2026-W53",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "paper_ids": [
         "2612.41437",
+        "2612.50734",
         "2612.39153",
         "2612.48653",
         "2612.39707",
+        "2612.50905",
         "2612.45193",
         "2612.48625",
         "2612.47170",
+        "2612.50728",
         "2612.46933",
         "2612.45008",
         "2612.45239",
+        "2612.50851",
+        "2612.51082",
         "2612.48790",
+        "2612.50623",
         "2612.40852",
+        "2612.50937",
         "2612.41454",
         "2612.41243",
         "2612.39173",
@@ -30,49 +37,42 @@
         "2612.37237",
         "2612.41181",
         "2612.40976",
+        "2612.51133",
         "2612.45032",
         "2612.49119",
         "2612.49009",
         "2612.37232",
         "2612.30861",
         "2612.35281",
+        "2612.51171",
         "2612.35027",
         "2612.47177",
+        "2612.50752",
         "2612.46865",
         "2612.48733",
         "2612.31180",
         "2612.44893",
         "2612.48785",
+        "2612.50733",
         "2612.48558",
+        "2612.51110",
         "2612.47107",
         "2612.49142",
         "2612.44872",
+        "2612.51120",
         "2612.45299",
+        "2612.51035",
         "2612.46950",
-        "2612.47124",
+        "2612.50588",
         "2612.44890",
-        "2612.40685",
-        "2612.39236",
-        "2612.49112",
-        "2612.46828",
-        "2612.48619",
-        "2612.35292",
-        "2612.37523",
-        "2612.49139",
-        "2612.45156",
-        "2612.39159",
-        "2612.45146",
-        "2612.40859",
-        "2612.39558",
-        "2612.39231",
-        "2612.37490"
+        "2612.47124"
       ],
       "top_picks": [
         {
           "paper_id": "2612.41437",
           "rank": 1,
           "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
-          "score": 0.41301,
+          "score": 0.40958,
           "topics": [
             "uav-autonomy",
             "aerodynamics-cfd",
@@ -82,52 +82,54 @@
           "one_line": "Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variations in appearance, dynamics, and embodiment that complicate exploration and tr"
         },
         {
-          "paper_id": "2612.39153",
+          "paper_id": "2612.50734",
           "rank": 2,
+          "title": "PolarFlow: World-Guided Reinforcement Learning via Attraction and Repulsion for One-Step Driving Policies",
+          "score": 0.399193,
+          "topics": [
+            "uav-autonomy",
+            "aerodynamics-cfd",
+            "aeroacoustics",
+            "guidance-navigation-control"
+          ],
+          "one_line": "Trained solely on NAVSIM, PolarFlow generates a single trajectory in one step, scoring 93.76 PDMS and 93.00 EPDMS on navtest."
+        },
+        {
+          "paper_id": "2612.39153",
+          "rank": 3,
           "title": "Exploiting Continuous and Morphological Symmetries for Learning Quadrotor Dynamics",
-          "score": 0.400459,
+          "score": 0.397081,
           "topics": [
             "uav-autonomy",
             "guidance-navigation-control",
             "aeroacoustics"
           ],
           "one_line": "Using established quotient reduction and finite-group averaging on a public real-flight benchmark, we reduce attitude error by up to 37% relative to the unconstrained learned baseline, and validate th"
-        },
-        {
-          "paper_id": "2612.48653",
-          "rank": 3,
-          "title": "Applications and Extensions of Heuristic Learning: Joint Optimization and Incremental Module Replacement in Robotics and Computer Vision",
-          "score": 0.398805,
-          "topics": [
-            "guidance-navigation-control",
-            "aerodynamics-cfd"
-          ],
-          "one_line": "On 17 indoor videos, we re-evaluated a 758-line geometric camera motion solver on two CPU cores against WildPose, a 1.045-billion-parameter network on an A10 GPU and four CPU cores."
         }
       ],
       "rising_topics": [
         {
           "topic": "aerodynamics-cfd",
-          "count": 43
+          "count": 44
         },
         {
           "topic": "guidance-navigation-control",
-          "count": 39
+          "count": 37
         },
         {
           "topic": "uav-autonomy",
+          "count": 12
+        },
+        {
+          "topic": "aeroacoustics",
           "count": 11
         },
         {
           "topic": "ml-flight-dynamics",
           "count": 10
-        },
-        {
-          "topic": "aeroacoustics",
-          "count": 9
         }
       ],
-      "text": "Weekly Letter 2026-W53: 60 papers ranked. Top picks: #1 RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents; #2 Exploiting Continuous and Morphological Symmetries for Learning Quadrotor Dynamics; #3 Applications and Extensions of Heuristic Learning: Joint Optimization and Incremental Module Replacement in Robotics and Computer Vision. Active topics: aerodynamics-cfd (43), guidance-navigation-control (39), uav-autonomy (11), ml-flight-dynamics (10), aeroacoustics (9).",
+      "text": "Weekly Letter 2026-W53: 60 papers ranked. Top picks: #1 RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents; #2 PolarFlow: World-Guided Reinforcement Learning via Attraction and Repulsion for One-Step Driving Policies; #3 Exploiting Continuous and Morphological Symmetries for Learning Quadrotor Dynamics. Active topics: aerodynamics-cfd (44), guidance-navigation-control (37), uav-autonomy (12), aeroacoustics (11), ml-flight-dynamics (10).",
       "issue_number": 1
     },
     {

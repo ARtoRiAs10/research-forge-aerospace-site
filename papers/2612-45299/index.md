@@ -4,7 +4,7 @@
 - Authors: Shuaiqi Zhang, Zhen-Qing Chen
 - Published: 2026-12-28 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #42 · Score: 0.3214
+- Rank: #55 · Score: 0.3177
 - Topics: Guidance, Navigation & Control, Aerodynamics & CFD
 
 ## Abstract

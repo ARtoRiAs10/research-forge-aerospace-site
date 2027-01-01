@@ -2,7 +2,7 @@
 
 ## Datasets mentioned
 
-- MATH (29 papers)
+- MATH (36 papers)
 - AG News (1 papers)
 - DR2full (1 papers)
 - GLUE (1 papers)

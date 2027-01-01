@@ -4,7 +4,7 @@
 - Authors: Yuanbo Yang, Yulun Wu, Shaoxiong Duan, Quanquan Peng, Junda Chen, Yi Sun, Siyi Chen, Zhaoning Wang, Yu-Yang Qian, Jun Gao, Hao Zhang
 - Published: 2026-12-28 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #5 · Score: 0.3911
+- Rank: #7 · Score: 0.3875
 - Topics: Guidance, Navigation & Control, UAV & Autonomy
 
 ## Abstract

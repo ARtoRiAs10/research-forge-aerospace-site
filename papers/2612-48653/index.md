@@ -4,7 +4,7 @@
 - Authors: Jiachen Zeng, Xiaoxiao Long
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #3 · Score: 0.3988
+- Rank: #4 · Score: 0.3950
 - Topics: Guidance, Navigation & Control, Aerodynamics & CFD
 
 ## Abstract

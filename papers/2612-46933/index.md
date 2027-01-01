@@ -4,7 +4,7 @@
 - Authors: Mohan Liu
 - Published: 2026-12-29 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #8 · Score: 0.3872
+- Rank: #11 · Score: 0.3835
 - Topics: ML for Flight Dynamics, Guidance, Navigation & Control, Structures & Composites
 
 ## Abstract

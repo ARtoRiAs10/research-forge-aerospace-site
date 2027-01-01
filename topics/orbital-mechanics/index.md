@@ -15,9 +15,10 @@ Astrodynamics, orbit determination, transfer design, constellation.
 - [GUIBRUSHR - A comprehensive tool to characterize exoplanet atmospheres at different spectroscopic resolutions and with a multi-instrument approach](/research-forge-aerospace-site/papers/2612-40685/index.md) — score 0.317
 - [Radio Pulsar Navigation Systems: System Architecture and Design Considerations](/research-forge-aerospace-site/papers/2612-40859/index.md) — score 0.306
 - [Degree theory and its applications: zeros of continuous maps under a boundary sign condition](/research-forge-aerospace-site/papers/2612-41146/index.md) — score 0.306
-- [WAM Beats VLA on Most Tasks in a Controlled Comparison](/research-forge-aerospace-site/papers/2612-41454/index.md) — score 0.370
+- [WAM Beats VLA on Most Tasks in a Controlled Comparison](/research-forge-aerospace-site/papers/2612-41454/index.md) — score 0.367
 - [The True Complexity of Gradient Descent](/research-forge-aerospace-site/papers/2612-45146/index.md) — score 0.307
 - [DistriMend: LLM Agents for Runtime Repair of Distributed Computing Services in Orbit](/research-forge-aerospace-site/papers/2612-46481/index.md) — score 0.302
-- [Empirical Chromaticity Templates for Gaia DR4 Epoch Astrometry: Calibration, Binary-Orbit Validation, and Software](/research-forge-aerospace-site/papers/2612-46865/index.md) — score 0.331
-- [Topology-aware machine learning of critical-point manifolds in black-hole accretion. I. Bondi and low-angular-momentum flows](/research-forge-aerospace-site/papers/2612-46950/index.md) — score 0.321
+- [Empirical Chromaticity Templates for Gaia DR4 Epoch Astrometry: Calibration, Binary-Orbit Validation, and Software](/research-forge-aerospace-site/papers/2612-46865/index.md) — score 0.327
+- [Topology-aware machine learning of critical-point manifolds in black-hole accretion. I. Bondi and low-angular-momentum flows](/research-forge-aerospace-site/papers/2612-46950/index.md) — score 0.317
 - [From Orbits to Observations: Predicting Planet Positions for Roman Coronagraph Reflected Light Imaging Using Gaia DR4 Astrometry](/research-forge-aerospace-site/papers/2612-49139/index.md) — score 0.309
+- [Optimal Task Assignment and Robust Tube-Based Formation Control for Multi-Agent Spacecraft Proximity Operations & Docking](/research-forge-aerospace-site/papers/2612-51120/index.md) — score 0.318

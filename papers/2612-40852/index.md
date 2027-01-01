@@ -4,7 +4,7 @@
 - Authors: Wenzhuo Liu, Yifan Duan, Qiannan Guo, Yunsheng Du, Zhaokun Chen, Zikun Zhou, Zirui Li, Chen Lv, Wenshuo Wang, Huaping Liu
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #12 · Score: 0.3771
+- Rank: #18 · Score: 0.3736
 - Topics: Aeroacoustics
 
 ## Abstract

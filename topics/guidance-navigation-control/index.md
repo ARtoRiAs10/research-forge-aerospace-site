@@ -2,7 +2,7 @@
 
 GNC, state estimation, flight control, autopilots.
 
-- [AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation](/research-forge-aerospace-site/papers/2612-30655/index.md) — score 0.367
+- [AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation](/research-forge-aerospace-site/papers/2612-30655/index.md) — score 0.364
 - [GaiaXPy: a Python package for Gaia XP spectra](/research-forge-aerospace-site/papers/2612-30667/index.md) — score 0.273
 - [Beam-weighted mirror surface representation using Hermite-Gauss functions: an alternative to Zernike polynomials](/research-forge-aerospace-site/papers/2612-30671/index.md) — score 0.295
 - [Do World-Action Models Need Dense World Context? Progressive Sparse Forcing for Action DiTs](/research-forge-aerospace-site/papers/2612-30683/index.md) — score 0.292
@@ -32,7 +32,7 @@ GNC, state estimation, flight control, autopilots.
 - [Scaling N-1 Topology Control by Area Decomposition with a Bounded Interaction](/research-forge-aerospace-site/papers/2612-31137/index.md) — score 0.279
 - [GFC: Geometry-First Corruption for Generative Imitation Learning](/research-forge-aerospace-site/papers/2612-31145/index.md) — score 0.282
 - [Globally Convergent Federated LQR for Heterogeneous Dynamics](/research-forge-aerospace-site/papers/2612-31165/index.md) — score 0.280
-- [Walking and Running on Yielding and Fluidizing Ground](/research-forge-aerospace-site/papers/2612-31180/index.md) — score 0.326
+- [Walking and Running on Yielding and Fluidizing Ground](/research-forge-aerospace-site/papers/2612-31180/index.md) — score 0.323
 - [Scheduling Independent Tasks on a Platform only Supplied by Solar Panels and a Battery](/research-forge-aerospace-site/papers/2612-31181/index.md) — score 0.275
 - [Oracle complexity lower bounds for approximating fixed points of weakly contractive $\ell_p$ maps](/research-forge-aerospace-site/papers/2612-31196/index.md) — score 0.292
 - [Refusal Does Not Reliably Generalize When Models Are Embodied](/research-forge-aerospace-site/papers/2612-31228/index.md) — score 0.269
@@ -70,15 +70,15 @@ GNC, state estimation, flight control, autopilots.
 - [Adaptability-Aware Task and Motion Planning for Reliable Execution under Uncertainty](/research-forge-aerospace-site/papers/2612-35510/index.md) — score 0.288
 - [Driving-LRM: 4D Large Reconstruction Model for Driving Scenes](/research-forge-aerospace-site/papers/2612-35513/index.md) — score 0.291
 - [Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots](/research-forge-aerospace-site/papers/2612-35514/index.md) — score 0.287
-- [When World Models Stall: Execution-Conditioned Planning in Latent Space](/research-forge-aerospace-site/papers/2612-37206/index.md) — score 0.364
+- [When World Models Stall: Execution-Conditioned Planning in Latent Space](/research-forge-aerospace-site/papers/2612-37206/index.md) — score 0.360
 - [A Big BARK for a TinyDog: Kinematic Instinct for Locomotion and Recovery](/research-forge-aerospace-site/papers/2612-37229/index.md) — score 0.285
-- [StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents](/research-forge-aerospace-site/papers/2612-37232/index.md) — score 0.343
-- [Exploring Simple Emergent Intelligence through Organic Learning](/research-forge-aerospace-site/papers/2612-37237/index.md) — score 0.358
+- [StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents](/research-forge-aerospace-site/papers/2612-37232/index.md) — score 0.339
+- [Exploring Simple Emergent Intelligence through Organic Learning](/research-forge-aerospace-site/papers/2612-37237/index.md) — score 0.355
 - [Optimal Oracle Complexity across All Dimensions with Quadratic Work per Iteration](/research-forge-aerospace-site/papers/2612-37288/index.md) — score 0.286
 - [Error analysis of PINNs for HJB equations via forward-backward splitting](/research-forge-aerospace-site/papers/2612-37292/index.md) — score 0.291
 - [Procedural Small-Body Generation and Camera-Driven Image Modeling](/research-forge-aerospace-site/papers/2612-37317/index.md) — score 0.292
 - [AgenDexGrasp: Universal Dexterous Grasping with Agent-Learned Skills](/research-forge-aerospace-site/papers/2612-37328/index.md) — score 0.294
-- [Distributed sequential simulation-based inference for massive black hole binaries](/research-forge-aerospace-site/papers/2612-37416/index.md) — score 0.359
+- [Distributed sequential simulation-based inference for massive black hole binaries](/research-forge-aerospace-site/papers/2612-37416/index.md) — score 0.355
 - [Data-Driven Sizing and Network Feasibility of Electric Regional Aircraft](/research-forge-aerospace-site/papers/2612-37420/index.md) — score 0.285
 - [Human-Inspired Perception Memory for Service Robots: Learning Places and Exit Views from a Single Guided Tour](/research-forge-aerospace-site/papers/2612-37427/index.md) — score 0.294
 - [Multimodal Unstructured Drive (MUDrive)](/research-forge-aerospace-site/papers/2612-37446/index.md) — score 0.294
@@ -94,7 +94,7 @@ GNC, state estimation, flight control, autopilots.
 - [Shape from Radar: Panoramic Point Splatting for 3D Geometry and Novel Views from Rotating mmWave Radar Apertures](/research-forge-aerospace-site/papers/2612-37699/index.md) — score 0.290
 - [Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction](/research-forge-aerospace-site/papers/2612-37736/index.md) — score 0.292
 - [Learning Multi-Style and Terrain-Aware Humanoid Locomotion via Adaptive Imitated Motion Primitives](/research-forge-aerospace-site/papers/2612-39146/index.md) — score 0.302
-- [Exploiting Continuous and Morphological Symmetries for Learning Quadrotor Dynamics](/research-forge-aerospace-site/papers/2612-39153/index.md) — score 0.400
+- [Exploiting Continuous and Morphological Symmetries for Learning Quadrotor Dynamics](/research-forge-aerospace-site/papers/2612-39153/index.md) — score 0.397
 - [LatentBFM: A Latent-Predictive Behavioral Foundation Model for Zero-Shot Humanoid Whole-Body Control](/research-forge-aerospace-site/papers/2612-39159/index.md) — score 0.307
 - [OpenXNav: A Generalist Physical Agent for Any Open-World Navigation](/research-forge-aerospace-site/papers/2612-39195/index.md) — score 0.294
 - [Ground calibration and flight evaluation of a metal 3D-printed pre-collimator for stray light suppression on FOXSI-4](/research-forge-aerospace-site/papers/2612-39211/index.md) — score 0.295
@@ -102,45 +102,53 @@ GNC, state estimation, flight control, autopilots.
 - [CAMSPER: a governed agentic AI platform for data-intensive science](/research-forge-aerospace-site/papers/2612-39236/index.md) — score 0.316
 - [Align to Cooperate: AI-RAN Coordination for Multi-Robot Spatial Alignment](/research-forge-aerospace-site/papers/2612-39240/index.md) — score 0.296
 - [DashFORL: Stabilizing and Accelerating Contact-Rich First-Order Reinforcement Learning](/research-forge-aerospace-site/papers/2612-39249/index.md) — score 0.293
-- [MV-JEPA: A World Model for Planning across Observation Conditions](/research-forge-aerospace-site/papers/2612-39254/index.md) — score 0.361
+- [MV-JEPA: A World Model for Planning across Observation Conditions](/research-forge-aerospace-site/papers/2612-39254/index.md) — score 0.358
 - [Physics-Guided Wind Power Forecasting With Causal State Reconstruction Under Structured SCADA Outages](/research-forge-aerospace-site/papers/2612-39377/index.md) — score 0.296
 - [SPM-Nav: Persistent Space--Portal Memory for Zero-Shot Object Navigation](/research-forge-aerospace-site/papers/2612-39390/index.md) — score 0.293
 - [CPS-Aware Robustness Evaluation of Camera Perception in Autonomous Driving](/research-forge-aerospace-site/papers/2612-39590/index.md) — score 0.297
 - [Screening Generator Exposure to Oscillating Data Center Loads: A Power Fluctuation Distribution Metric and Its Validity Limits](/research-forge-aerospace-site/papers/2612-39663/index.md) — score 0.295
-- [Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance](/research-forge-aerospace-site/papers/2612-39707/index.md) — score 0.395
+- [Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance](/research-forge-aerospace-site/papers/2612-39707/index.md) — score 0.392
 - [GUIBRUSHR - A comprehensive tool to characterize exoplanet atmospheres at different spectroscopic resolutions and with a multi-instrument approach](/research-forge-aerospace-site/papers/2612-40685/index.md) — score 0.317
 - [Acceptance of Autonomous Mobile and Humanoid Service Robots in Application Contexts: The Role of Trust, Perceived Safety, and Intention to Use](/research-forge-aerospace-site/papers/2612-40767/index.md) — score 0.283
 - [A Tropical Linear Approximation Framework and the Tropical Inversion Problem](/research-forge-aerospace-site/papers/2612-40768/index.md) — score 0.284
 - [Radio Pulsar Navigation Systems: System Architecture and Design Considerations](/research-forge-aerospace-site/papers/2612-40859/index.md) — score 0.306
 - [From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf](/research-forge-aerospace-site/papers/2612-40954/index.md) — score 0.295
-- [$η_0$: On the Emergence of Robot Use Capabilities in Agentic Models](/research-forge-aerospace-site/papers/2612-40976/index.md) — score 0.357
+- [$η_0$: On the Emergence of Robot Use Capabilities in Agentic Models](/research-forge-aerospace-site/papers/2612-40976/index.md) — score 0.353
 - [COLD: Correcting Open-Loop Dexterous Trajectories from Reinforcement Learning with LLMs and Human Feedback](/research-forge-aerospace-site/papers/2612-41132/index.md) — score 0.287
-- [YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations](/research-forge-aerospace-site/papers/2612-41243/index.md) — score 0.370
+- [YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations](/research-forge-aerospace-site/papers/2612-41243/index.md) — score 0.367
 - [PPATO: Whole-Body Trajectory Optimization with a Tracking-Policy Prior for Humanoid-Object Interaction](/research-forge-aerospace-site/papers/2612-41247/index.md) — score 0.288
 - [Flame-Wall Interaction of Lean Hydrogen Flames in Laminar Boundary Layers at Elevated Pressures](/research-forge-aerospace-site/papers/2612-41369/index.md) — score 0.302
-- [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](/research-forge-aerospace-site/papers/2612-41437/index.md) — score 0.413
-- [WAM Beats VLA on Most Tasks in a Controlled Comparison](/research-forge-aerospace-site/papers/2612-41454/index.md) — score 0.370
-- [Discrete-Time Energy-Tank Gating for Variable-Stiffness and Variable-Inertia Admittance Control](/research-forge-aerospace-site/papers/2612-44872/index.md) — score 0.322
+- [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](/research-forge-aerospace-site/papers/2612-41437/index.md) — score 0.410
+- [WAM Beats VLA on Most Tasks in a Controlled Comparison](/research-forge-aerospace-site/papers/2612-41454/index.md) — score 0.367
+- [Discrete-Time Energy-Tank Gating for Variable-Stiffness and Variable-Inertia Admittance Control](/research-forge-aerospace-site/papers/2612-44872/index.md) — score 0.319
 - [Safety Doesn't Translate: Cross-Lingual Safety Degradation in VLM-Controlled Robots](/research-forge-aerospace-site/papers/2612-44887/index.md) — score 0.303
-- [Fixed-order stabilization in the Belgian chocolate problem](/research-forge-aerospace-site/papers/2612-44893/index.md) — score 0.324
+- [Fixed-order stabilization in the Belgian chocolate problem](/research-forge-aerospace-site/papers/2612-44893/index.md) — score 0.321
 - [The Shipwrecked Sailor's Challenge: 15 Questions that Spatial Mapping Theories Should Support](/research-forge-aerospace-site/papers/2612-44923/index.md) — score 0.300
-- [Astro-DSB: Physics-Informed Generative Super-Resolution for Astronomical Imaging Surveys](/research-forge-aerospace-site/papers/2612-45008/index.md) — score 0.386
-- [Role Separation in Scientific Computing with Agentic AI: Splitting Human-Verified Baselines from Hardware-Specialized Accelerated Code](/research-forge-aerospace-site/papers/2612-45032/index.md) — score 0.347
+- [Astro-DSB: Physics-Informed Generative Super-Resolution for Astronomical Imaging Surveys](/research-forge-aerospace-site/papers/2612-45008/index.md) — score 0.382
+- [Role Separation in Scientific Computing with Agentic AI: Splitting Human-Verified Baselines from Hardware-Specialized Accelerated Code](/research-forge-aerospace-site/papers/2612-45032/index.md) — score 0.343
 - [Gamification Is All You Need](/research-forge-aerospace-site/papers/2612-45075/index.md) — score 0.294
 - [Regime-Adaptive Tensor Methods under Gradient-Dependent Higher-Order Smoothness](/research-forge-aerospace-site/papers/2612-45170/index.md) — score 0.307
-- [ORA: A Controlled Study of Scaffolding and Action Abstraction for Open Robot-Use Agents](/research-forge-aerospace-site/papers/2612-45193/index.md) — score 0.391
-- [Stochastic maximum principle for multi-dimensional sub-diffusions with general subordinators](/research-forge-aerospace-site/papers/2612-45299/index.md) — score 0.321
+- [ORA: A Controlled Study of Scaffolding and Action Abstraction for Open Robot-Use Agents](/research-forge-aerospace-site/papers/2612-45193/index.md) — score 0.387
+- [Stochastic maximum principle for multi-dimensional sub-diffusions with general subordinators](/research-forge-aerospace-site/papers/2612-45299/index.md) — score 0.318
 - [ABot-Sim 0: From Sim-Ready 3D Assets to Real-World Robotic Manipulation](/research-forge-aerospace-site/papers/2612-45318/index.md) — score 0.296
 - [Minimax-Optimal Average-Reward RL via $λ$-Targeted Q-Learning](/research-forge-aerospace-site/papers/2612-46828/index.md) — score 0.314
-- [Empirical Chromaticity Templates for Gaia DR4 Epoch Astrometry: Calibration, Binary-Orbit Validation, and Software](/research-forge-aerospace-site/papers/2612-46865/index.md) — score 0.331
-- [Neural Network Programming Across Architectures and Modalities](/research-forge-aerospace-site/papers/2612-46933/index.md) — score 0.387
+- [Empirical Chromaticity Templates for Gaia DR4 Epoch Astrometry: Calibration, Binary-Orbit Validation, and Software](/research-forge-aerospace-site/papers/2612-46865/index.md) — score 0.327
+- [Neural Network Programming Across Architectures and Modalities](/research-forge-aerospace-site/papers/2612-46933/index.md) — score 0.384
 - [Time-optimal control of a rubber curing model](/research-forge-aerospace-site/papers/2612-47108/index.md) — score 0.303
-- [Dynamic Programming Principle and Viscosity Solutions of Hamilton-Jacobi-Bellman Equations for Sub-Diffusions](/research-forge-aerospace-site/papers/2612-47124/index.md) — score 0.318
-- [Stochastic control without dynamic programming: direct optimization over combinations of path features](/research-forge-aerospace-site/papers/2612-47177/index.md) — score 0.334
-- [Can an Optimizer Correct Its Own Mistakes? Why Better Predictions Do Not Always Lead to Better Training](/research-forge-aerospace-site/papers/2612-48558/index.md) — score 0.323
+- [Dynamic Programming Principle and Viscosity Solutions of Hamilton-Jacobi-Bellman Equations for Sub-Diffusions](/research-forge-aerospace-site/papers/2612-47124/index.md) — score 0.314
+- [Stochastic control without dynamic programming: direct optimization over combinations of path features](/research-forge-aerospace-site/papers/2612-47177/index.md) — score 0.330
+- [Can an Optimizer Correct Its Own Mistakes? Why Better Predictions Do Not Always Lead to Better Training](/research-forge-aerospace-site/papers/2612-48558/index.md) — score 0.319
 - [Prediction Error Is Not Change: What Teaches a World Model to Notice That the World Changed](/research-forge-aerospace-site/papers/2612-48619/index.md) — score 0.311
-- [Beyond Raw Simulation FPS: Durable Multi-Solver Physics-State Production on Multi-GPU Nodes](/research-forge-aerospace-site/papers/2612-48625/index.md) — score 0.391
-- [Applications and Extensions of Heuristic Learning: Joint Optimization and Incremental Module Replacement in Robotics and Computer Vision](/research-forge-aerospace-site/papers/2612-48653/index.md) — score 0.399
-- [Optimal fillings and the $Γ$-limit of light structures](/research-forge-aerospace-site/papers/2612-48733/index.md) — score 0.327
-- [Cross-Layer Cooperative Intelligence in Assistive and Rehabilitative Robots- A Futuristic Perspective](/research-forge-aerospace-site/papers/2612-49009/index.md) — score 0.346
-- [GraphSim: A Library for GNN-based Rigid-Body Physics Prediction](/research-forge-aerospace-site/papers/2612-49119/index.md) — score 0.346
+- [Beyond Raw Simulation FPS: Durable Multi-Solver Physics-State Production on Multi-GPU Nodes](/research-forge-aerospace-site/papers/2612-48625/index.md) — score 0.387
+- [Applications and Extensions of Heuristic Learning: Joint Optimization and Incremental Module Replacement in Robotics and Computer Vision](/research-forge-aerospace-site/papers/2612-48653/index.md) — score 0.395
+- [Optimal fillings and the $Γ$-limit of light structures](/research-forge-aerospace-site/papers/2612-48733/index.md) — score 0.323
+- [Cross-Layer Cooperative Intelligence in Assistive and Rehabilitative Robots- A Futuristic Perspective](/research-forge-aerospace-site/papers/2612-49009/index.md) — score 0.342
+- [GraphSim: A Library for GNN-based Rigid-Body Physics Prediction](/research-forge-aerospace-site/papers/2612-49119/index.md) — score 0.342
+- [Initial-Trace and First-Layer Control Authority in Temporally Degenerate Parabolic Systems](/research-forge-aerospace-site/papers/2612-50588/index.md) — score 0.316
+- [PolarFlow: World-Guided Reinforcement Learning via Attraction and Repulsion for One-Step Driving Policies](/research-forge-aerospace-site/papers/2612-50734/index.md) — score 0.399
+- [Stages and features of the transient rise of a single bubble in a viscoelastic liquid](/research-forge-aerospace-site/papers/2612-50752/index.md) — score 0.329
+- [Optimal Oracle Complexity of Saddle-Point Problems with Nonlinear Coupling](/research-forge-aerospace-site/papers/2612-50851/index.md) — score 0.381
+- [Reversed Action Effects in Driving World Models](/research-forge-aerospace-site/papers/2612-50937/index.md) — score 0.371
+- [Learning to Remove Interstellar Emission via Latent Space Alignment](/research-forge-aerospace-site/papers/2612-51035/index.md) — score 0.317
+- [The Weight of Intelligence: How Many Experts Does a Robot Need?](/research-forge-aerospace-site/papers/2612-51082/index.md) — score 0.381
+- [Optimal Task Assignment and Robust Tube-Based Formation Control for Multi-Agent Spacecraft Proximity Operations & Docking](/research-forge-aerospace-site/papers/2612-51120/index.md) — score 0.318

@@ -4,7 +4,7 @@
 - Authors: Xingwu Zhang, Jingyi Zhang, Yuxi Wei, Fan Feng, Duanyang Du, Changxu Wei, Zhiyu Zheng, Dongzhou Cheng, Xiaojuan Qi, Jiangning Zhang, Jiaxing Huang
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #19 · Score: 0.3614
+- Rank: #26 · Score: 0.3580
 - Topics: Aerodynamics & CFD
 
 ## Abstract

@@ -4,7 +4,7 @@
 - Authors: Isabela G. Huckabee, Dmitry Savransky, Nikole K. Lewis, Sarah E. Moran, Mark S. Marley, Samantha N. Hasler, Aneesh Baburaj, Bruce Macintosh, Brianna Lacy, Óscar Carrión-González, Jorge Llop-Sayson, Vanessa P. Bailey, Ellis Bogat, Wolfgang Brandner, Julien H. Girard, Justin Hom, Clarissa Do Ó, Laurent Pueyo, Jason J. Wang, Schuyler Wolff
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #40 · Score: 0.3226
+- Rank: #52 · Score: 0.3188
 - Topics: Aerodynamics & CFD
 
 ## Abstract

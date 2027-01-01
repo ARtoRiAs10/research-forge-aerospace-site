@@ -4,7 +4,7 @@
 - Authors: Yixiang Zhu, Chenxi Xu, Jiangtao Xu, Yonghan Jiang, Ruilong Wu, Yusong Hu, Xinyu Chen
 - Published: 2026-12-28 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #10 · Score: 0.3855
+- Rank: #13 · Score: 0.3819
 - Topics: Aerodynamics & CFD
 
 ## Abstract

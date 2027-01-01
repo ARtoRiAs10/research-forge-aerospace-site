@@ -4,7 +4,7 @@
 - Authors: Johannes Hertrich, Erich Kobler, Lisa Krimbacher, Sebastian Neumayer
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #17 · Score: 0.3663
+- Rank: #24 · Score: 0.3629
 - Topics: Aeroacoustics
 
 ## Abstract

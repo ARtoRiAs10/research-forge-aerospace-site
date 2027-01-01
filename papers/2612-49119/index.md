@@ -4,7 +4,7 @@
 - Authors: Zongyao Yi, Joachim Hertzberg, Martin Atzmueller
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #26 · Score: 0.3458
+- Rank: #34 · Score: 0.3420
 - Topics: Guidance, Navigation & Control, ML for Flight Dynamics
 
 ## Abstract

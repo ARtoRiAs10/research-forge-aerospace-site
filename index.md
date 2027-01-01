@@ -2,15 +2,15 @@
 
 > Aerospace research: aerodynamics and CFD, guidance/navigation/control, orbital mechanics, structures and composites, UAV autonomy, space systems, hypersonics, aeroacoustics, and machine learning for flight dynamics.
 
-Week: 2026-W53 · Papers: 488 · Prototypes: 15 · Topics: 9
+Week: 2026-W53 · Papers: 548 · Prototypes: 17 · Topics: 9
 
 ## Top picks
 
-- [1. RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](/research-forge-aerospace-site/papers/2612-41437/index.md) — score 0.413
-- [2. Exploiting Continuous and Morphological Symmetries for Learning Quadrotor Dynamics](/research-forge-aerospace-site/papers/2612-39153/index.md) — score 0.400
-- [3. Applications and Extensions of Heuristic Learning: Joint Optimization and Incremental Module Replacement in Robotics and Computer Vision](/research-forge-aerospace-site/papers/2612-48653/index.md) — score 0.399
-- [4. Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance](/research-forge-aerospace-site/papers/2612-39707/index.md) — score 0.395
-- [5. ORA: A Controlled Study of Scaffolding and Action Abstraction for Open Robot-Use Agents](/research-forge-aerospace-site/papers/2612-45193/index.md) — score 0.391
+- [1. RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](/research-forge-aerospace-site/papers/2612-41437/index.md) — score 0.410
+- [2. PolarFlow: World-Guided Reinforcement Learning via Attraction and Repulsion for One-Step Driving Policies](/research-forge-aerospace-site/papers/2612-50734/index.md) — score 0.399
+- [3. Exploiting Continuous and Morphological Symmetries for Learning Quadrotor Dynamics](/research-forge-aerospace-site/papers/2612-39153/index.md) — score 0.397
+- [4. Applications and Extensions of Heuristic Learning: Joint Optimization and Incremental Module Replacement in Robotics and Computer Vision](/research-forge-aerospace-site/papers/2612-48653/index.md) — score 0.395
+- [5. Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance](/research-forge-aerospace-site/papers/2612-39707/index.md) — score 0.392
 
 ## Pages
 

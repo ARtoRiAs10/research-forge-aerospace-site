@@ -4,7 +4,7 @@
 - Authors: Benedikt Barthel Sorensen
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #37 · Score: 0.3240
+- Rank: #47 · Score: 0.3203
 - Topics: Aerodynamics & CFD
 
 ## Abstract

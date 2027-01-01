@@ -21,17 +21,18 @@ Learned surrogates, system identification and RL for aerospace dynamics.
 - [Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction](/research-forge-aerospace-site/papers/2612-37736/index.md) — score 0.292
 - [Learning-Guided ALNS for Guillotine Container Loading with Practical Constraints](/research-forge-aerospace-site/papers/2612-39109/index.md) — score 0.292
 - [Learning Multi-Style and Terrain-Aware Humanoid Locomotion via Adaptive Imitated Motion Primitives](/research-forge-aerospace-site/papers/2612-39146/index.md) — score 0.302
-- [DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models](/research-forge-aerospace-site/papers/2612-39173/index.md) — score 0.369
+- [DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models](/research-forge-aerospace-site/papers/2612-39173/index.md) — score 0.365
 - [DashFORL: Stabilizing and Accelerating Contact-Rich First-Order Reinforcement Learning](/research-forge-aerospace-site/papers/2612-39249/index.md) — score 0.293
-- [Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance](/research-forge-aerospace-site/papers/2612-39707/index.md) — score 0.395
+- [Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance](/research-forge-aerospace-site/papers/2612-39707/index.md) — score 0.392
 - [COLD: Correcting Open-Loop Dexterous Trajectories from Reinforcement Learning with LLMs and Human Feedback](/research-forge-aerospace-site/papers/2612-41132/index.md) — score 0.287
-- [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](/research-forge-aerospace-site/papers/2612-41437/index.md) — score 0.413
+- [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](/research-forge-aerospace-site/papers/2612-41437/index.md) — score 0.410
 - [PACT: Learning Perceptive Humanoid Traversal through Contact and Path Composition](/research-forge-aerospace-site/papers/2612-44993/index.md) — score 0.298
-- [Astro-DSB: Physics-Informed Generative Super-Resolution for Astronomical Imaging Surveys](/research-forge-aerospace-site/papers/2612-45008/index.md) — score 0.386
+- [Astro-DSB: Physics-Informed Generative Super-Resolution for Astronomical Imaging Surveys](/research-forge-aerospace-site/papers/2612-45008/index.md) — score 0.382
 - [Benchmarking Methods for Linearizing BESS Degradation for Microgrids Optimal Operation](/research-forge-aerospace-site/papers/2612-45163/index.md) — score 0.300
 - [Minimax-Optimal Average-Reward RL via $λ$-Targeted Q-Learning](/research-forge-aerospace-site/papers/2612-46828/index.md) — score 0.314
-- [Neural Network Programming Across Architectures and Modalities](/research-forge-aerospace-site/papers/2612-46933/index.md) — score 0.387
-- [Topology-aware machine learning of critical-point manifolds in black-hole accretion. I. Bondi and low-angular-momentum flows](/research-forge-aerospace-site/papers/2612-46950/index.md) — score 0.321
-- [Stochastic control without dynamic programming: direct optimization over combinations of path features](/research-forge-aerospace-site/papers/2612-47177/index.md) — score 0.334
-- [Heuristics Written by Language Models Rival Foundation Models for Galaxy Morphology](/research-forge-aerospace-site/papers/2612-48790/index.md) — score 0.383
-- [GraphSim: A Library for GNN-based Rigid-Body Physics Prediction](/research-forge-aerospace-site/papers/2612-49119/index.md) — score 0.346
+- [Neural Network Programming Across Architectures and Modalities](/research-forge-aerospace-site/papers/2612-46933/index.md) — score 0.384
+- [Topology-aware machine learning of critical-point manifolds in black-hole accretion. I. Bondi and low-angular-momentum flows](/research-forge-aerospace-site/papers/2612-46950/index.md) — score 0.317
+- [Stochastic control without dynamic programming: direct optimization over combinations of path features](/research-forge-aerospace-site/papers/2612-47177/index.md) — score 0.330
+- [Heuristics Written by Language Models Rival Foundation Models for Galaxy Morphology](/research-forge-aerospace-site/papers/2612-48790/index.md) — score 0.379
+- [GraphSim: A Library for GNN-based Rigid-Body Physics Prediction](/research-forge-aerospace-site/papers/2612-49119/index.md) — score 0.342
+- [Learning to Remove Interstellar Emission via Latent Space Alignment](/research-forge-aerospace-site/papers/2612-51035/index.md) — score 0.317

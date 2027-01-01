@@ -9,3 +9,4 @@ Spacecraft systems, propulsion, thermal, operations and mission design.
 - [Radio Pulsar Navigation Systems: System Architecture and Design Considerations](/research-forge-aerospace-site/papers/2612-40859/index.md) — score 0.306
 - [Benchmarking Methods for Linearizing BESS Degradation for Microgrids Optimal Operation](/research-forge-aerospace-site/papers/2612-45163/index.md) — score 0.300
 - [DistriMend: LLM Agents for Runtime Repair of Distributed Computing Services in Orbit](/research-forge-aerospace-site/papers/2612-46481/index.md) — score 0.302
+- [Optimal Task Assignment and Robust Tube-Based Formation Control for Multi-Agent Spacecraft Proximity Operations & Docking](/research-forge-aerospace-site/papers/2612-51120/index.md) — score 0.318

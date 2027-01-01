@@ -4,7 +4,7 @@
 - Authors: Adolfo Arroyo-Rabasa
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #34 · Score: 0.3266
+- Rank: #44 · Score: 0.3228
 - Topics: Guidance, Navigation & Control, Structures & Composites, Aerodynamics & CFD
 
 ## Abstract

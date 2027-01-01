@@ -4,7 +4,7 @@
 - Authors: Jiabin Lou, Chenxi Sang, Haobo Zhou, Yifan Chen, Yirong Yang, Haopeng Wang, Xinyu Liu, Wenjun Wu
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #16 · Score: 0.3668
+- Rank: #23 · Score: 0.3637
 - Topics: UAV & Autonomy, Guidance, Navigation & Control, Aerodynamics & CFD
 
 ## Abstract
